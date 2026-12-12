@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frituur 't Plenke | Frituur in Werchter</title>
+<meta name="description" content="Frituur 't Plenke in Werchter. Koken is zilver. Frituren is goud. Conceptwebsite, geen officiële site.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Arial Narrow',Arial,sans-serif;background:#fff6e3;color:#1d1710;line-height:1.65;padding-bottom:76px}
+a{color:inherit}h1,h2,h3{line-height:1.15;margin:.2em 0 .5em}h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.02em}h2{font-size:clamp(1.7rem,4vw,2.6rem)}p{margin:.6em 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}.narrow{max-width:780px}.muted{opacity:.78}
+.topbar{position:sticky;top:0;z-index:20;background:#1d1710;color:#fff6e3;box-shadow:0 2px 18px rgba(0,0,0,.25)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:1.05rem;text-decoration:none}.nav{display:flex;gap:16px;font-size:.95rem}.nav a{text-decoration:none;opacity:.9}.nav a:hover{opacity:1;text-decoration:underline}
+@media(max-width:720px){.nav{display:none}}
+.hero{background:#1d1710;color:#fff6e3;background-image:repeating-conic-gradient(#f6b73c22 0 25%, transparent 0 50%);background-size:44px 44px;padding:64px 0 72px;text-align:left}
+.hero .wrap{display:grid;gap:28px;align-items:center;grid-template-columns:1.25fr .75fr}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:#f6b73c;font-weight:800}
+.tagline{font-size:clamp(1.25rem,3vw,1.7rem);color:#f6b73c;font-weight:700}
+.badge{display:inline-block;background:#f6b73c;color:#1d1710;font-weight:800;padding:7px 14px;border-radius:999px;margin:14px 0}
+.hero-art{background:#2a2016;border:2px solid #f6b73c66;border-radius:18px;padding:28px;text-align:center}
+.hero-art svg{width:min(220px,60vw);height:auto}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;justify-content:flex-start}
+.btn{display:inline-block;padding:13px 22px;border-radius:18px;font-weight:800;text-decoration:none;border:2px solid #f6b73c}
+.btn.primary{background:#f6b73c;color:#1d1710}.btn.ghost{color:#fff6e3;background:transparent}
+.proof{background:#f6b73c;color:#1d1710}.proof ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 22px;font-weight:700}
+.proof li::before{content:"✓ ";font-weight:900}
+.section{padding:64px 0}.section.alt{background:#ffffff88}.section.dark{background:#1d1710;color:#fff6e3}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.chip{border:2px solid #f6b73c;background:transparent;color:#1d1710;padding:8px 16px;border-radius:999px;font-weight:800;cursor:pointer;font:inherit}
+.chip.active{background:#f6b73c;color:#1d1710}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #f6b73c55;border-top:6px solid #f6b73c;border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.card.hidden{display:none}.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#c93a2e}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:start}@media(max-width:820px){.two{grid-template-columns:1fr}}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:16px}.steps li{display:flex;gap:16px;background:#fff;border-radius:18px;padding:18px;border:1px solid #f6b73c44}
+.num{flex:0 0 42px;height:42px;border-radius:50%;background:#f6b73c;color:#1d1710;display:grid;place-items:center;font-weight:900;font-size:1.15rem}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.review{background:#2a2016;color:#fff6e3;border-radius:18px;padding:24px}
+.stars{color:#f6b73c;letter-spacing:.2em;font-size:1.1rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden}th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #f6b73c33}th{width:38%}
+.contact-card{background:#1d1710;color:#fff6e3;border-radius:18px;padding:28px}.contact-card a{color:#f6b73c;font-weight:800}
+.note{background:#fff3cd;color:#5c4a12;border-left:6px solid #f6b73c;padding:16px 18px;border-radius:8px;margin-top:20px}
+details{background:#fff;border:1px solid #f6b73c55;border-radius:18px;padding:16px 20px;margin:12px 0}summary{font-weight:800;cursor:pointer}
+.checklist{display:grid;gap:10px;margin:20px 0}.check{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #f6b73c44;border-radius:18px;padding:14px 16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:#c93a2e;margin-top:3px}.check.done span{text-decoration:line-through;opacity:.6}
+.progress{height:14px;background:#0002;border-radius:999px;overflow:hidden}.progress div{height:100%;width:0;background:#f6b73c;transition:width .3s}
+.calc{background:#fff;border:2px solid #f6b73c;border-radius:18px;padding:28px}.calc label{display:block;margin:14px 0;font-weight:700}
+.calc input{display:block;width:100%;padding:12px;margin-top:6px;border:2px solid #f6b73c88;border-radius:10px;font:inherit}
+.calc-out{background:#fff6e3;border-left:6px solid #f6b73c;padding:14px 16px;font-weight:700}
+footer{background:#1d1710;color:#fff6e3;padding:38px 0 46px;font-size:.95rem}footer .concept{opacity:.75;font-size:.88rem;border-top:1px solid #f6b73c55;padding-top:16px;margin-top:18px}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#1d1710;color:#fff6e3;display:flex;gap:10px;padding:12px 16px;box-shadow:0 -4px 20px rgba(0,0,0,.3)}
+.sticky-cta a{flex:1;text-align:center;padding:13px;border-radius:18px;font-weight:900;text-decoration:none}
+.sticky-cta .call{background:#f6b73c;color:#1d1710}.sticky-cta .route{border:2px solid #f6b73c;color:#fff6e3}
+@media(min-width:900px){.sticky-cta{left:auto;right:22px;bottom:22px;border-radius:18px;width:380px}body{padding-bottom:0}}
+
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.card,.review,.steps li{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover,.review:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.sticky-cta,.chips{display:none!important}body{padding:0}.hero{padding:24px 0}.section{padding:24px 0}}
+.visit p{font-size:1.06rem}.visit .lead{font-size:1.18rem;font-weight:600}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><a class="brand" href="#top">Frituur 't Plenke</a><nav class="nav"><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#uren">Uren en contact</a><a href="#faq">Vragen</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div>
+<p class="eyebrow">Frituur in Werchter</p>
+<h1>Frituur 't Plenke</h1>
+<p class="tagline">Koken is zilver. Frituren is goud.</p>
+<p>Een klassiek frituuradres in Werchter waar de frietjes royaal in het bakje gaan, de vlezekes sappig zijn en er altijd tijd is voor een praatje aan de toog. Van woensdag tot en met zondag, telkens in de vroege avond.</p>
+<span class="badge">4,3 op 5 uit 69 beoordelingen</span>
+<div class="btns"><a class="btn primary" href="tel:+32474697431">Bel +32 474 69 74 31</a><a class="btn ghost" href="#aanbod">Bekijk het aanbod</a></div>
+</div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 120 110" role="img"><path d="M35 45 L45 90 L75 90 L85 45 Z" fill="#f6b73c"/><rect x="42" y="18" width="8" height="34" rx="3" fill="#c93a2e" transform="rotate(-8 46 35)"/><rect x="56" y="12" width="8" height="38" rx="3" fill="#c93a2e"/><rect x="70" y="18" width="8" height="34" rx="3" fill="#c93a2e" transform="rotate(8 74 35)"/><circle cx="60" cy="68" r="9" fill="#fff" opacity=".85"/></svg><p><strong>Werchter</strong><br>Sint Jansstraat 92/114, 3118 Werchter</p></div></div></section>
+<section class="proof"><div class="wrap"><ul><li>Wo tot zo open van 17.00 tot 21.00 uur</li><li>Royale porties volgens klanten</li><li>Vriendelijke, persoonlijke bediening</li><li>Ook op zondag open</li></ul></div></section>
+<section class="section" id="aanbod"><div class="wrap">
+<h2>Op de kaart, in grote lijnen</h2><p class="narrow">Het volledige menu met actuele prijzen staat nog niet online. Hieronder de categorieen die je in een traditionele frituur mag verwachten. Filter op waar je zin in hebt en stel alvast je bestelling samen om telefonisch door te geven.</p>
+<div class="chips" role="group" aria-label="Filter het aanbod"><button class="chip active" data-filter="alles">Alles</button><button class="chip" data-filter="frieten">Frieten</button><button class="chip" data-filter="snacks">Snacks</button><button class="chip" data-filter="burgers">Burgers</button><button class="chip" data-filter="sauzen">Sauzen</button><button class="chip" data-filter="drank">Drank</button></div>
+<div class="grid" id="cards"><article class="card" data-cat="frieten"><span class="tag">frieten</span><h3>Frieten</h3><p>Goudgeel gebakken, in kleine, middelgrote of grote portie. Klanten noemen de porties royaal en de smaak zoals vroeger.</p></article><article class="card" data-cat="frieten"><span class="tag">frieten</span><h3>Stoofvleessaus</h3><p>De klassieker op de frieten, rijk en hartig. Vraag ernaar als je van een echte Vlaamse special wilt maken.</p></article><article class="card" data-cat="sauzen"><span class="tag">sauzen</span><h3>Mayonaise en sauzen</h3><p>Van mayonaise tot de bekende frituurklassiekers. Sommige klanten prijzen expliciet de huiselijke smaak van de mayonaise.</p></article><article class="card" data-cat="burgers"><span class="tag">burgers</span><h3>Bicky en burgers</h3><p>Burgers horen bij het vaste aanbod. Let op, klanten merkten op dat het broodje soms afwijkt van het klassieke merkbroodje.</p></article><article class="card" data-cat="snacks"><span class="tag">snacks</span><h3>Vlezekes en snacks</h3><p>Een ruime keuze aan vleessnacks, van frikandel tot saté. Sappige vlezekes worden in reviews apart vermeld.</p></article><article class="card" data-cat="snacks"><span class="tag">snacks</span><h3>Kip curry met balletjes</h3><p>Via Facebook werd dit als nieuwigheid aangekondigd. Beschikbaarheid te bevestigen in de zaak.</p></article><article class="card" data-cat="snacks"><span class="tag">snacks</span><h3>Mora Sweet Chick-In Chili</h3><p>Eveneens via Facebook aangekondigd als nieuwigheid, met een kern van zoete chilisaus. Te bevestigen of nog verkrijgbaar.</p></article><article class="card" data-cat="drank"><span class="tag">drank</span><h3>Frisdrank bij de frieten</h3><p>Een koud drankje maakt de bestelling af. Het exacte assortiment is te bevestigen aan de toog.</p></article></div>
+<p class="note"><strong>Te bevestigen:</strong> Let op: de gemeente Rotselaar vermeldt huisnummer 115, andere gidsen vermelden 92/114. Het juiste huisnummer is te bevestigen door de zaak. Openingsuren volgens meerdere gidsen, feestdagen en verlof te bevestigen.</p>
+</div></section>
+<section class="section alt" id="over"><div class="wrap two"><div>
+<h2>Een barak met een hart</h2><p>Frituur 't Plenke is geen keten en wil dat ook niet zijn. Het is een dorpsfrituur waar bestellingen een voor een worden klaargemaakt. Dat kan op drukke momenten wat langer duren, maar het betekent ook dat je frieten vers uit het vet komen.</p><p>Klanten beschrijven de sfeer als gezellig, met vriendelijke bediening en ruimte voor een praatje. De zaak communiceert nieuwigheden en uitzonderlijke sluitingen via Facebook, bijvoorbeeld bij extreme hitte in de barak. Een eigen website met menu, correct adres en verlofperiodes zou dat allemaal op een vaste plek zetten.</p>
+</div><div><h2>Zo werkt het</h2><ol class="steps"><li><span class="num">1</span><div><h3>Kies je frieten</h3><p>Klein, middelgroot of groot. Twijfel je, vraag gerust wat een normale portie is.</p></div></li><li><span class="num">2</span><div><h3>Voeg vlezekes en saus toe</h3><p>Stel je special samen of hou het klassiek met mayonaise.</p></div></li><li><span class="num">3</span><div><h3>Bel je bestelling door</h3><p>Telefonisch bestellen kan wachttijd schelen. Bevestig altijd even of dat op dat moment lukt.</p></div></li><li><span class="num">4</span><div><h3>Haal af aan de Sint Jansstraat</h3><p>Controleer het huisnummer, want gidsen verschillen daarover.</p></div></li></ol></div></div></section>
+
+<section class="section" id="checklist"><div class="wrap narrow">
+<h2>Stel je bestelling samen</h2><p>Vink aan wat je wilt bestellen en bel het lijstje door. Dit is een hulpmiddel, geen online bestelling.</p>
+<div class="checklist"><label class="check"><input type="checkbox" class="chk"> <span>Grote friet met mayonaise</span></label><label class="check"><input type="checkbox" class="chk"> <span>Middelgrote friet met stoofvleessaus</span></label><label class="check"><input type="checkbox" class="chk"> <span>Special met ui en saus</span></label><label class="check"><input type="checkbox" class="chk"> <span>Bicky burger</span></label><label class="check"><input type="checkbox" class="chk"> <span>Frikandel speciaal</span></label><label class="check"><input type="checkbox" class="chk"> <span>Saté met saus</span></label><label class="check"><input type="checkbox" class="chk"> <span>Kip curry met balletjes</span></label><label class="check"><input type="checkbox" class="chk"> <span>Frisdrank naar keuze</span></label></div>
+<div class="progress" aria-hidden="true"><div id="bar"></div></div>
+<p id="checkstatus" class="muted">Nog niets aangevinkt.</p>
+</div></section>
+<section class="section dark" id="reviews"><div class="wrap">
+<h2>Wat klanten vertellen</h2>
+<p class="muted">Samengevat uit publieke beoordelingen en vermeldingen. Geen letterlijke citaten, wel de thema's die terugkomen.</p>
+<div class="reviews"><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Royale porties</h3><p>Meerdere klanten noemen de porties groot en de frieten lekker, al wisselt de ervaring soms per bezoek.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Smaak zoals vroeger</h3><p>De aardappelen en sauzen krijgen lof om hun authentieke, huiselijke smaak.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Gezellig contact</h3><p>Vriendelijke bediening en een praatje aan de toog komen vaak terug.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Eerlijk minpunt</h3><p>Op drukke momenten kan de wachttijd oplopen omdat alles een voor een wordt verwerkt.</p></article></div>
+</div></section>
+<section class="section" id="dagplanner"><div class="wrap narrow">
+<h2>Plan je moment</h2>
+<p>Kies een dag en zie meteen wat er die dag geldt volgens de publieke vermeldingen. Vandaag wordt automatisch aangeduid. Feestdagen en verlof kunnen afwijken, bel bij twijfel even naar de zaak.</p>
+<div class="chips" id="daychips" role="group" aria-label="Kies een dag"></div>
+<div class="calc"><p class="calc-out" id="dayout">Kies een dag hierboven.</p></div>
+</div></section>
+<section class="section" id="uren"><div class="wrap two"><div>
+<h2>Openingsuren</h2><p class="muted">Uren volgens publieke gidsen en vermeldingen. Feestdagen, verlof en uitzonderingen zijn te bevestigen.</p>
+<table><tr><th>Maandag</th><td>Gesloten</td></tr><tr><th>Dinsdag</th><td>Gesloten</td></tr><tr><th>Woensdag</th><td>17.00 - 21.00</td></tr><tr><th>Donderdag</th><td>17.00 - 21.00</td></tr><tr><th>Vrijdag</th><td>17.00 - 21.00</td></tr><tr><th>Zaterdag</th><td>17.00 - 21.00</td></tr><tr><th>Zondag</th><td>17.00 - 21.00</td></tr></table>
+</div><div class="contact-card">
+<h2>Contact en route</h2>
+<p><strong>Frituur 't Plenke</strong><br>Sint Jansstraat 92/114, 3118 Werchter</p>
+<p>Telefoon: <a href="tel:+32474697431">+32 474 69 74 31</a></p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Frituur+'t+Plenke+Sint+Jansstraat+92/114,+3118+Werchter" target="_blank" rel="noopener">Route plannen via Google Maps</a></p>
+<p>Bel gerust voor vragen over aanbod, uren of afspraken. Zo krijg je meteen het juiste antwoord van de zaak zelf.</p>
+</div></div></section>
+<section class="section alt visit" id="visit-sectie"><div class="wrap narrow">
+<h2>Je bezoek aan de frituur plannen</h2><p class="lead">Frituur 't Plenke ligt aan de Sint Jansstraat in Werchter, op een steenworp van het dorpscentrum en de bekende festivalweide. Wie in Werchter woont, kent de weg blindelings. Wie van verder komt, plant best even de route en controleert het huisnummer, want gidsen vermelden zowel 92/114 als 115. Dat ene detail corrigeren op alle platformen is een van de snelste winsten die een eigen website oplevert.</p><p>De zaak is enkel in de vroege avond open, van 17.00 tot 21.00 uur, woensdag tot en met zondag. Dat ritme past bij een frituur waar alles vers wordt klaargemaakt door een klein team. Kom je op een vrijdag of zaterdag, reken dan op wat wachttijd en geniet ondertussen van de geur en het praatje aan de toog, dat hoort bij de ervaring die klanten in reviews zo waarderen.</p>
+<p>Wil je zeker zijn van actuele uren, aanbod of mogelijkheden, bel dan rechtstreeks naar de zaak. Zo krijg je het antwoord van de mensen zelf en niet van een verouderde gidsvermelding. Deze conceptpagina toont hoe die informatie er op een eigen website uit kan zien: duidelijk, actueel en op een vaste plek, zodat klanten niet langer hoeven te zoeken tussen tegenstrijdige vermeldingen.</p>
+</div></section>
+<section class="section" id="extra-sectie"><div class="wrap">
+<h2>Slim frituren bestellen</h2><p class="narrow">Tips van klanten en uit de frituurcultuur, zodat je bestelling vlot verloopt, ook op vrijdagavond.</p>
+<div class="grid"><article class="card"><h3>Bel op piekmomenten vooraf</h3><p>Vrijdag- en zaterdagavond zijn traditioneel de drukste momenten in elke frituur. Wie vooraf belt en vraagt of de bestelling klaargezet kan worden, staat minder lang te wachten. Bevestig altijd of dat op dat moment lukt, want alles wordt vers en een voor een klaargemaakt.</p></article><article class="card"><h3>Special of klassiek</h3><p>Een special met ui, mayonaise en ketchup is de Belgische klassieker. Wie het rijker wil, kiest stoofvleessaus. Vraag gerust welke sauzen er die dag zijn, want het aanbod kan wisselen en nieuwigheden worden via Facebook aangekondigd.</p></article><article class="card"><h3>Porties inschatten</h3><p>Klanten noemen de porties royaal. Voor kinderen of kleine eters kan een kleine friet volstaan, zeker met een snack erbij. Twijfel je tussen middelgroot en groot, vraag het aan de toog, zij kennen hun bakjes het best.</p></article><article class="card"><h3>Volg de Facebookpagina</h3><p>Uitzonderlijke sluitingen, bijvoorbeeld bij extreme hitte in de barak, en nieuwigheden zoals kip curry met balletjes worden via Facebook gemeld. Tot er een eigen website is, blijft dat de snelste bron voor afwijkende uren.</p></article></div>
+<h2 style="margin-top:48px">Sfeer in beeld</h2>
+<div class="reviews"><article class="review"><div class="stars" aria-hidden="true">✦</div><p>De toog op een vrijdagavond, frieten vers uit het vet.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Een special met stoofvleessaus, zoals het hoort.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Zondagavond frieten, een Werchterse traditie.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article></div>
+<h2 style="margin-top:48px">Goed om te weten</h2>
+<div class="card"><ul><li>Open woensdag tot en met zondag, telkens 17.00 tot 21.00 uur volgens meerdere gidsen.</li><li>Maandag en dinsdag gesloten.</li><li>Huisnummer te bevestigen: 92/114 of 115 volgens de gemeentegids.</li><li>Bestellingen worden een voor een verwerkt, reken op wachttijd bij drukte.</li><li>Nieuwigheden en sluitingen worden via Facebook gemeld.</li><li>Prijzen staan niet online en zijn te bevestigen aan de toog.</li></ul></div>
+</div></section>
+<section class="section alt" id="faq"><div class="wrap narrow">
+<h2>Veelgestelde vragen</h2><details><summary>Kan ik telefonisch bestellen?</summary><p>Bel naar het nummer op deze pagina en vraag of je bestelling alvast klaargezet kan worden. Online bestellen wordt in dit concept niet aangeboden.</p></details><details><summary>Zijn jullie open op feestdagen?</summary><p>Dat wisselt. Via Facebook werd bijvoorbeeld gemeld dat de zaak op 15 augustus en 1 november gewoon open was. Controleer voor een feestdag altijd even de Facebookpagina of bel.</p></details><details><summary>Wat is het juiste huisnummer?</summary><p>Gidsen vermelden 92/114, de gemeentegids vermeldt 115. Dit is te bevestigen door de zaak zelf en verdient een correctie overal online.</p></details><details><summary>Waarom duurt het soms langer?</summary><p>Bestellingen worden een voor een verwerkt, wat de versheid ten goede komt maar op piekmomenten wachttijd geeft.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><strong>Frituur 't Plenke</strong> · Sint Jansstraat 92/114, 3118 Werchter · <a href="tel:+32474697431">+32 474 69 74 31</a></p>
+<p class="concept">Conceptwebsite en voorbeeldontwerp. Dit is niet de officiële website van Frituur 't Plenke. Gegevens zijn samengesteld uit publieke bronnen en moeten door de zaak bevestigd worden voor publicatie. Er kan via deze pagina niets besteld of geboekt worden.</p>
+</div></footer>
+<div class="sticky-cta"><a class="call" href="tel:+32474697431">Bel nu</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Frituur+'t+Plenke+Sint+Jansstraat+92/114,+3118+Werchter" target="_blank" rel="noopener">Route</a></div>
+<script>
+document.querySelectorAll('.chip').forEach(function(btn){btn.addEventListener('click',function(){
+document.querySelectorAll('.chip').forEach(function(b){b.classList.remove('active');});
+btn.classList.add('active');var f=btn.getAttribute('data-filter');
+document.querySelectorAll('#cards .card').forEach(function(card){
+card.classList.toggle('hidden', f!=='alles' && card.getAttribute('data-cat')!==f);});});});
+var boxes=document.querySelectorAll('.chk');
+function updateChecks(){var done=0;boxes.forEach(function(b){b.closest('.check').classList.toggle('done',b.checked);if(b.checked)done++;});
+document.getElementById('bar').style.width=(boxes.length?Math.round(done/boxes.length*100):0)+'%';
+document.getElementById('checkstatus').textContent=done===0?'Nog niets aangevinkt.':(done===boxes.length?'Alles aangevinkt. Je bent er klaar voor.':done+' van '+boxes.length+' aangevinkt.');}
+boxes.forEach(function(b){b.addEventListener('change',updateChecks);});
+
+if(typeof calc==='function'){document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc);});calc();}
+
+(function(){var rows=document.querySelectorAll('#uren table tr');var chips=document.getElementById('daychips');var out=document.getElementById('dayout');if(!rows.length||!chips)return;
+var today=(new Date().getDay()+6)%7;
+rows.forEach(function(row,i){var day=row.querySelector('th').textContent;var hrs=row.querySelector('td').textContent;
+var b=document.createElement('button');b.className='chip'+(i===today?' active':'');b.textContent=day+(i===today?' (vandaag)':'');
+b.addEventListener('click',function(){chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});b.classList.add('active');
+out.textContent=day+': '+hrs+'. Controleer rond feestdagen altijd even telefonisch of dit klopt.';});
+chips.appendChild(b);if(i===today){out.textContent='Vandaag, '+day.toLowerCase()+': '+hrs+'. Controleer rond feestdagen altijd even telefonisch of dit klopt.';}});})();
+</script>
+</body>
+</html>

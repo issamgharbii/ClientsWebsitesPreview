@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ozne Tuinen in Wezemaal | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Ozne Tuinen in Wezemaal. Tuinaanleg en tuinonderhoud in Rotselaar en omgeving.">
+<style>:root{--bg:#f2f5ec;--ink:#1d2b1a;--muted:#5c6b57;--card:#ffffff;--line:#dde5d2;--soft:#e4edd8;--acc:#3e7a2e;--onacc:#f4faee;--acc2:#a8c256;--nav:#1d2b1a;--navink:#eef5e4;--hero:linear-gradient(140deg,#22401c,#3e7a2e 60%,#6da34a);--heroink:#f2f8ea;--band:#22401c;--bandink:#eef5e4;--rad:18px;--font:'Segoe UI',Verdana,sans-serif;--display:'Trebuchet MS','Segoe UI',sans-serif}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+.hero{clip-path:polygon(0 0,100% 0,100% 96%,0 100%)}h1 em{color:#cfe89a}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">OZNE <span>Tuinen</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32470726802">0470 72 68 02</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">Jong bedrijf uit Wezemaal, gestart in 2024</span>
+<p class="eyebrow">Tuinaanleg en onderhoud</p><h1>Een tuin waar je<br>weer in <em>woont</em>.</h1>
+<p class="lead">Ozne Tuinen legt tuinen aan en houdt ze netjes, van Wezemaal tot in de ruime omgeving van Rotselaar. Eén aanspreekpunt, duidelijke afspraken en een tuin die er het hele jaar verzorgd bij ligt.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32470726802">Bel voor een offerte</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Vraag vrijblijvend een offerte aan via 0470 72 68 02 of oznetuinen@outlook.com.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Tuin met hagen en pad"><rect width="320" height="150" fill="#dcebc8"/><path d="M140 150 L160 60 L180 150Z" fill="#cbb98f"/><circle cx="70" cy="55" r="34" fill="#3e7a2e"/><circle cx="255" cy="50" r="40" fill="#2e5c22"/><rect x="64" y="80" width="10" height="40" fill="#7a5a36"/><rect x="249" y="82" width="10" height="40" fill="#7a5a36"/><path d="M0 150 Q80 118 160 138 T320 132 L320 150Z" fill="#6da34a"/></svg><h3>Waarom Ozne Tuinen</h3><ul><li>Aanleg en onderhoud bij dezelfde partner</li><li>Jong en gemotiveerd, korte lijnen</li><li>Offerte na een bezoek ter plaatse</li><li>Actief in Wezemaal, Rotselaar en omgeving</li></ul><p><strong>Langestraat 125/0002, 3111 Wezemaal</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Tuinaanleg &nbsp;✦&nbsp; Onderhoud &nbsp;✦&nbsp; Hagen snoeien &nbsp;✦&nbsp; Gazon &nbsp;✦&nbsp; Beplanting &nbsp;✦&nbsp; Terrassen &nbsp;✦&nbsp; OpruimenTuinaanleg &nbsp;✦&nbsp; Onderhoud &nbsp;✦&nbsp; Hagen snoeien &nbsp;✦&nbsp; Gazon &nbsp;✦&nbsp; Beplanting &nbsp;✦&nbsp; Terrassen &nbsp;✦&nbsp; Opruimen &nbsp;✦&nbsp; Tuinaanleg &nbsp;✦&nbsp; Onderhoud &nbsp;✦&nbsp; Hagen snoeien &nbsp;✦&nbsp; Gazon &nbsp;✦&nbsp; Beplanting &nbsp;✦&nbsp; Terrassen &nbsp;✦&nbsp; OpruimenTuinaanleg &nbsp;✦&nbsp; Onderhoud &nbsp;✦&nbsp; Hagen snoeien &nbsp;✦&nbsp; Gazon &nbsp;✦&nbsp; Beplanting &nbsp;✦&nbsp; Terrassen &nbsp;✦&nbsp; Opruimen</div></div>
+
+<section id="aanbod"><p class="eyebrow">Diensten</p><h2>Van eerste schets tot laatste snoeibeurt</h2><p class="sub">Ozne Tuinen staat in de ondernemersgids van Rotselaar als tuinaanleg en onderhoud. De diensten hieronder zijn een conceptinvulling van dat aanbod, te bevestigen door het bedrijf zelf.</p>
+<div class="grid"><article class="card"><div class="ic">🌱</div><span class="tag">Aanleg</span><h3>Nieuwe tuin aanleggen</h3><p>Van grondwerk en beplanting tot gazon en borders. Samen bepalen we stijl, budget en timing.</p></article><article class="card"><div class="ic">✂️</div><span class="tag">Onderhoud</span><h3>Periodiek tuinonderhoud</h3><p>Maaien, snoeien, wieden en opruimen op vaste momenten, zodat je tuin er altijd netjes bij ligt.</p></article><article class="card"><div class="ic">🌳</div><span class="tag">Snoeiwerk</span><h3>Hagen en struiken snoeien</h3><p>Strakke hagen en gezonde struiken, met afvoer van het snoeiafval als dat afgesproken is.</p></article><article class="card"><div class="ic">🟩</div><span class="tag">Gazon</span><h3>Gazon aanleggen en herstellen</h3><p>Nieuw gazon, herstel van kale plekken en advies over maaien en bemesten door het jaar heen.</p></article><article class="card"><div class="ic">🪨</div><span class="tag">Verharding</span><h3>Terras en paden</h3><p>Concept: vraag of terrassen, paden en opritten ook in het aanbod zitten.</p></article><article class="card"><div class="ic">🍂</div><span class="tag">Seizoen</span><h3>Voorjaars en najaarsbeurt</h3><p>De tuin klaarmaken voor het seizoen, van bladruimen tot terugknippen van vaste planten.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Wat kan er in je tuin gebeuren?</h3><p class="sub">Conceptoverzicht per type werk. Prijzen hangen af van oppervlakte en staat van de tuin, daarom staat er bewust geen tarief bij.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Aanleg</button><button class="tab" data-p="p1">Onderhoud</button><button class="tab" data-p="p2">Eenmalig</button></div><div class="panel on" id="p0"><table><tr><th>Aanleg</th><th></th></tr><tr><td><strong>Beplanting en borders</strong><br><small>Planten kiezen die passen bij grond en licht.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Gazon aanleggen</strong><br><small>Voorbereiding, inzaaien of graszoden.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Tuin herinrichten</strong><br><small>Bestaande tuin opfrissen of volledig vernieuwen.</small></td><td class="price">Op offerte</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Onderhoud</th><th></th></tr><tr><td><strong>Maaien en kanten</strong><br><small>Regelmatig maaien met nette randen.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Hagen scheren</strong><br><small>Een of twee keer per jaar, volgens afspraak.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Onkruid en borders</strong><br><small>Wieden, mulchen en bijplanten waar nodig.</small></td><td class="price">Op offerte</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Eenmalig</th><th></th></tr><tr><td><strong>Verwilderde tuin opruimen</strong><br><small>Terug naar een propere basis om van te vertrekken.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Snoeibeurt</strong><br><small>Struiken en kleine bomen in vorm brengen.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Blad en afval</strong><br><small>Opruimen en afvoeren volgens afspraak.</small></td><td class="price">Op offerte</td></tr></table></div>
+<p class="note">Concept: geen vaste prijzen online gevonden. Op de echte site kan hier een richtprijs per uur of per beurt staan, bevestigd door Ozne Tuinen.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Stel je tuinwensen samen</h3><p class="sub">Vink aan wat je nodig hebt. Je krijgt een kant-en-klare tekst om te mailen of te vertellen aan de telefoon. Er wordt niets verstuurd.</p>
+<label>Wat heb je nodig? (meerdere mogelijk)</label><div class="chips" id="jobs" data-multi="1"><button class="chip on">Onderhoud</button><button class="chip">Nieuwe aanleg</button><button class="chip">Hagen snoeien</button><button class="chip">Gazon</button><button class="chip">Opruimen</button></div><label>Hoe groot is je tuin ongeveer?</label><div class="chips" id="size"><button class="chip">Klein, tot 100 m²</button><button class="chip on">Middelgroot</button><button class="chip">Groot, meer dan 500 m²</button></div><label>Hoe vaak?</label><div class="chips" id="freq"><button class="chip">Eenmalig</button><button class="chip on">Regelmatig</button><button class="chip">Nog te bespreken</button></div><div class="out" id="out">Hallo Ozne Tuinen, ik zoek hulp voor onderhoud in een middelgrote tuin, regelmatig. Kunnen we een bezoek afspreken voor een offerte?</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over Ozne Tuinen</p><h2>Jong bedrijf, groene vingers, korte lijnen</h2>
+<p>Ozne Tuinen is een jong tuinbedrijf uit Wezemaal, opgericht in de zomer van 2024 volgens de bedrijfsgegevens. Vandaag vind je het bedrijf vooral op Facebook en in de ondernemersgids van Rotselaar. Een eigen website met diensten, foto's van afgewerkt werk en een offerteformulier is de logische volgende stap. Dit concept laat zien hoe dat kan.</p><p>Voor klanten telt vooral dit: iemand die opneemt, langskomt, een duidelijke offerte maakt en doet wat afgesproken is. Precies dat verhaal vertelt deze pagina.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32470726802">Bel voor een offerte</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Eén aanspreekpunt</h3><p>Je praat met wie het werk ook uitvoert. Geen doorgeefluik.</p></article><article class="card"><h3>Duidelijke offerte</h3><p>Vooraf weten wat er gebeurt en wat het kost.</p></article><article class="card"><h3>Netjes achterlaten</h3><p>Een tuin is pas klaar als alles opgeruimd is.</p></article><article class="card"><h3>Lokaal verankerd</h3><p>Uit Wezemaal zelf, snel ter plaatse in Rotselaar en deelgemeenten.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Van aanvraag tot verzorgde tuin</h3><div class="steps"><div class="step"><b>1</b><h3>Contact</h3><p>Bel of mail met je vraag en een paar foto's van de tuin.</p></div><div class="step"><b>2</b><h3>Bezoek</h3><p>We komen kijken, meten en bespreken je wensen.</p></div><div class="step"><b>3</b><h3>Offerte</h3><p>Je krijgt een voorstel op maat, zonder verplichtingen.</p></div><div class="step"><b>4</b><h3>Uitvoering</h3><p>Aanleg of onderhoud op de afgesproken momenten.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Tuinaanleg</h3><p>Hier komt een echte foto van tuinaanleg bij Ozne Tuinen. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Onderhoud</h3><p>Hier komt een echte foto van onderhoud bij Ozne Tuinen. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Hagen snoeien</h3><p>Hier komt een echte foto van hagen snoeien bij Ozne Tuinen. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Gazon</h3><p>Hier komt een echte foto van gazon bij Ozne Tuinen. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>Aanleg en onderhoud bij dezelfde partner</li><li>Jong en gemotiveerd, korte lijnen</li><li>Offerte na een bezoek ter plaatse</li><li>Actief in Wezemaal, Rotselaar en omgeving</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>Ozne Tuinen</strong><br>Langestraat 125/0002, 3111 Wezemaal</p><p>Telefoon: <a href="tel:+32470726802">0470 72 68 02</a><br>E-mail: <a href="mailto:oznetuinen@outlook.com">oznetuinen@outlook.com</a></p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>Reviews volgen, werk spreekt eerst</h2><p class="sub">Er zijn nog geen publieke reviews gevonden voor Ozne Tuinen. Op de echte site horen hier foto's van afgewerkte tuinen en de eerste klantreacties. Hieronder alvast de thema's waar klanten op letten, als concept.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Afspraken nakomen</h3><p>Op tijd komen en doen wat beloofd is, dat is de beste reclame.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Netjes werk</h3><p>Strakke hagen, propere borders en geen rommel achteraf.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Meedenken</h3><p>Advies over planten die het hier echt goed doen.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Nieuwe tuin aanleggen: zo pak je het aan</h3><p>Van grondwerk en beplanting tot gazon en borders. Samen bepalen we stijl, budget en timing.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Ozne Tuinen het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>Periodiek tuinonderhoud: zo pak je het aan</h3><p>Maaien, snoeien, wieden en opruimen op vaste momenten, zodat je tuin er altijd netjes bij ligt.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Ozne Tuinen het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Hagen en struiken snoeien: zo pak je het aan</h3><p>Strakke hagen en gezonde struiken, met afvoer van het snoeiafval als dat afgesproken is.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Ozne Tuinen het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van Ozne Tuinen. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>In welke regio werken jullie?</summary><p>Basis is Wezemaal bij Rotselaar. Hoe ver Ozne Tuinen rijdt voor een klus, vraag je best even na bij je aanvraag.</p></details><details><summary>Is een offerte gratis?</summary><p>Dat is online niet vermeld. Vraag het bij je eerste contact, samen met een bezoek ter plaatse.</p></details><details><summary>Doen jullie ook terrassen en opritten?</summary><p>De vermelding spreekt over tuinaanleg en onderhoud. Verharding is te bevestigen.</p></details><details><summary>Kan ik een onderhoudscontract nemen?</summary><p>Regelmatig onderhoud is het hart van het aanbod. Frequentie en prijs spreek je samen af.</p></details><details><summary>Nemen jullie snoeiafval mee?</summary><p>Te bevestigen bij de offerte. Vermeld het in je aanvraag, dan staat het zwart op wit.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Laat je tuin weer leven</h2>
+<p class="sub">Bel of mail voor een bezoek en een offerte. Foto's van je tuin meesturen helpt om sneller een inschatting te maken.</p>
+<p><strong>Ozne Tuinen</strong><br>Langestraat 125/0002, 3111 Wezemaal</p>
+<p>Telefoon: <a href="tel:+32470726802">0470 72 68 02</a><br>E-mail: <a href="mailto:oznetuinen@outlook.com">oznetuinen@outlook.com</a></p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=Ozne+Tuinen+Langestraat+125+3111+Wezemaal" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="tel:+32470726802">Bel voor een offerte</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag tot vrijdag</td><td>Op afspraak (te bevestigen)</td></tr><tr><td>Zaterdag</td><td>Op afspraak (te bevestigen)</td></tr><tr><td>Zondag</td><td>Te bevestigen</td></tr></table>
+<p class="note">Er zijn geen vaste openingsuren gevonden. Tuinwerk gebeurt op afspraak bij de klant thuis.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">OZNE <span>Tuinen</span></a><p>Tuinaanleg en tuinonderhoud in Wezemaal, Rotselaar en omgeving.</p></div>
+<div><h3>Contact</h3><p>Langestraat 125/0002, 3111 Wezemaal<br>Telefoon: <a href="tel:+32470726802">0470 72 68 02</a><br>E-mail: <a href="mailto:oznetuinen@outlook.com">oznetuinen@outlook.com</a></p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van Ozne Tuinen. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="tel:+32470726802">Bel voor een offerte</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var j=[...document.querySelectorAll('#jobs .on')].map(function(e){return e.textContent.toLowerCase()}).join(', ')||'tuinwerk';var s=document.querySelector('#size .on').textContent.toLowerCase();var f=document.querySelector('#freq .on').textContent.toLowerCase();document.getElementById('out').textContent='Hallo Ozne Tuinen, ik zoek hulp voor '+j+' in een tuin ('+s+'), '+f+'. Kunnen we een bezoek afspreken voor een offerte? Mail dit naar oznetuinen@outlook.com of bel 0470 72 68 02.'};
+</script></body></html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapster Tanja | Kapsalon in Haacht</title>
+<meta name="description" content="Conceptsite voor Kapster Tanja in de Vinkstraat in Haacht. Kapsalon voor dames, heren en kinderen, op afspraak.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#faf5f7;--ink:#2e1a24;--mut:#7d5f6e;--acc:#8e3a5b;--acc2:#8e3a5b2;--card:#ffffff;--line:#ecd9e2;--dark:#3d1e2e;--rad:24px;--font:Georgia,serif;--head:Georgia,serif}
+html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:74px}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:auto}
+.logo{font-family:var(--head);font-weight:800;font-size:1.15rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{display:none;gap:20px;font-size:.92rem;font-weight:600}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:2px solid var(--acc);cursor:pointer;font-size:1rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.light{background:#fff;color:var(--dark);border-color:#fff}
+.hero{position:relative;overflow:hidden;background:var(--dark);color:#fff}
+.hero .wrap{padding:64px 20px 72px;position:relative;z-index:2}
+.kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:var(--head);font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.01em;max-width:14ch}
+h1 em{color:var(--acc2);font-style:normal}
+.lead{font-size:1.12rem;max-width:56ch;margin:20px 0 26px;opacity:.93}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.proof div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 16px;font-size:.92rem}
+.proof b{font-size:1.15rem;color:var(--acc2)}
+.art{position:absolute;right:-30px;bottom:-20px;width:min(46vw,460px);opacity:.95;z-index:1;pointer-events:none}
+.strip{background:var(--acc);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:700;letter-spacing:.04em}
+.strip div{display:inline-block;animation:mv 28s linear infinite}
+@keyframes mv{to{transform:translateX(-50%)}}
+section{padding:64px 0}
+.sec-k{color:var(--acc);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:8px}
+h2{font-family:var(--head);font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.15;margin-bottom:14px;max-width:22ch}
+.sub{color:var(--mut);max-width:62ch;margin-bottom:30px}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.09)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,var(--acc) 14%,transparent);display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{font-family:var(--head);font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.96rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.panel{display:none}.panel.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.menurow{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;border-bottom:1px dashed var(--line)}
+.menurow b{font-family:var(--head)} .menurow p{color:var(--mut);font-size:.92rem;max-width:52ch}
+.price{font-weight:800;color:var(--acc);white-space:nowrap;font-size:.9rem;text-align:right}
+.split{display:grid;gap:28px;align-items:start}
+.note{background:color-mix(in srgb,var(--acc2) 22%,var(--card));border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:14px;padding:18px 20px;font-size:.95rem}
+.note b{color:var(--acc)}
+.bigquote{font-family:var(--head);font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.35}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.hours{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden}
+.hours td{padding:12px 18px;border-bottom:1px solid var(--line)}
+.hours tr:last-child td{border:0}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.closed{color:var(--acc)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;font-family:var(--head)}
+details p{color:var(--mut);margin-top:10px}
+.tool{background:var(--dark);color:#fff;border-radius:calc(var(--rad) + 8px);padding:30px}
+.tool h2{color:#fff}.tool .sub{color:rgba(255,255,255,.78)}
+.tool label{display:block;font-weight:700;margin:16px 0 8px;font-size:.92rem;letter-spacing:.03em}
+.tool select,.tool input,.tool textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:1rem;font-family:inherit}
+.tool select option{color:#111}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:9px 15px;border-radius:999px;cursor:pointer;font-weight:600}
+.chip.on{background:var(--acc2);border-color:var(--acc2);color:var(--dark)}
+.out{background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.45);border-radius:14px;padding:18px;margin-top:22px;white-space:pre-line;min-height:64px}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px;cursor:pointer;margin-bottom:10px}
+.check input{width:20px;height:20px;accent-color:var(--acc);margin-top:3px}
+.check small{display:block;color:var(--mut)}
+footer{background:var(--dark);color:rgba(255,255,255,.85);padding:48px 0 30px;font-size:.94rem}
+footer .logo{color:#fff}footer a{color:var(--acc2)}
+.concept{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.83rem;opacity:.75}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.stickybar a{flex:1;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.stickybar a.alt{background:var(--dark)}
+@media(min-width:760px){nav{display:flex}.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.1fr .9fr}body{padding-bottom:0}.stickybar{display:none}.hero .wrap{padding:92px 20px 104px}}
+.hero{background:radial-gradient(circle at 85% 20%,#6b3350,#3d1e2e 65%)}h1{font-style:italic}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><a class="logo" href="#top">Kapster <span>Tanja</span></a><nav><a href="#diensten">Diensten</a><a href="#tool">Afspraak</a><a href="#over">Het salon</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="wrap"><span class="kicker">Kapsalon · Haacht</span><h1>Mooi haar, <em>zonder wachtrij.</em></h1><p class="lead">Bij Kapster Tanja in de Vinkstraat kom je op afspraak, voor dames, heren en kinderen. Persoonlijk, rustig en dicht bij huis.</p><div class="ctas"><a class="btn" href="#tool">Bereid je afspraak voor</a><a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="#diensten">Bekijk de diensten</a></div><div class="proof"><div><b>5,0 / 5</b> uit 8 beoordelingen</div><div><b>Op afspraak</b> di tot vr</div><div><b>Haacht</b> Vinkstraat 96</div></div></div><svg class="art" viewBox="0 0 300 300" aria-hidden="true"><g fill="none" stroke="#e3b7c8" stroke-width="5" stroke-linecap="round"><circle cx="150" cy="215" r="26"/><circle cx="215" cy="215" r="26"/><path d="M168 195 L245 60 M198 195 L120 60"/></g><circle cx="182" cy="150" r="7" fill="#e3b7c8"/></svg></div>
+<div class="strip" aria-hidden="true"><div>Dames &nbsp;✦&nbsp; Heren &nbsp;✦&nbsp; Kinderen &nbsp;✦&nbsp; Op afspraak &nbsp;✦&nbsp; Vinkstraat Haacht &nbsp;✦&nbsp; Dames &nbsp;✦&nbsp; Heren &nbsp;✦&nbsp; Kinderen &nbsp;✦&nbsp; Op afspraak &nbsp;✦&nbsp; Vinkstraat Haacht &nbsp;✦&nbsp; </div></div>
+<section id="diensten" style=""><div class="wrap"><p class="sec-k">Diensten</p><h2>Voor dames, heren en kinderen</h2><p class="sub">Zo staat Kapster Tanja vermeld in lokale overzichten: een kapsalon voor het hele gezin, enkel op afspraak. De exacte diensten en prijzen zijn te bevestigen bij Tanja zelf.</p><div class="tabs" role="tablist"><button class="tab on" data-p="dames">Dames</button><button class="tab" data-p="heren">Heren</button><button class="tab" data-p="kinderen">Kinderen</button></div><div class="panel on" id="dames"><div class="menurow"><div><b>Knippen en brushing</b><p>Een coupe die past bij je haar en je leven, bespreek je wensen bij je afspraak.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Kleuren</b><p>Mogelijkheden en technieken te bevestigen bij Tanja.</p></div><div class="price">te bevestigen</div></div><div class="menurow"><div><b>Verzorging</b><p>Vraag naar verzorgende behandelingen voor droog of beschadigd haar.</p></div><div class="price">te bevestigen</div></div></div><div class="panel" id="heren"><div class="menurow"><div><b>Knippen</b><p>Netjes en vlot, op afspraak zodat je niet hoeft te wachten.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Bijwerken</b><p>Tussendoor de contouren weer strak, te bevestigen.</p></div><div class="price">te bevestigen</div></div></div><div class="panel" id="kinderen"><div class="menurow"><div><b>Kinderknipbeurt</b><p>Rustig en geduldig, in een vertrouwde omgeving dicht bij huis.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Eerste knipbeurt</b><p>Vraag gerust hoe Tanja dat aanpakt voor de allerkleinsten.</p></div><div class="price">te bevestigen</div></div></div></div></section><section id="tool" style=""><div class="wrap"><p class="sec-k">Afspraak aanvragen</p><h2>Bereid je afspraak voor</h2><p class="sub">Kies wat je nodig hebt en wanneer het je past. Je krijgt een korte tekst die je kan doorgeven zodra je Tanja contacteert. Let op: het telefoonnummer is nog te bevestigen, want online circuleren meerdere nummers.</p><div class="tool"><h2>Afspraaktekst samenstellen</h2><p class="sub">Concepttool. Er wordt niets verzonden of gereserveerd.</p><label>Voor wie?</label><div class="chips" id="wie"><button class="chip on">Dame</button><button class="chip">Heer</button><button class="chip">Kind</button></div><label>Wat wil je laten doen?</label><div class="chips" id="wat"><button class="chip on">Knippen</button><button class="chip">Knippen en brushing</button><button class="chip">Kleuren</button><button class="chip">Advies nodig</button></div><label>Wanneer past het best?</label><div class="chips" id="wanneer"><button class="chip on">Dinsdag</button><button class="chip">Woensdagvoormiddag</button><button class="chip">Donderdag</button><button class="chip">Vrijdag</button><button class="chip">Flexibel</button></div><label>Je naam</label><input id="naam" placeholder="Je naam"><div class="out" id="out"></div><p style="margin-top:18px"><button class="btn light" id="copybtn" type="button">Kopieer deze tekst</button></p><p id="copymsg" style="margin-top:10px;font-size:.9rem"></p></div></div></section><section id="over" style=""><div class="wrap"><p class="sec-k">Het salon</p><h2>Klein salon, persoonlijke aanpak</h2><p class="sub">Kapster Tanja van Tanja Pasteels in de Vinkstraat is geen grote keten, wel een vertrouwd adres in de buurt waar je op afspraak terechtkan. Met een perfecte score uit de eerste beoordelingen lijkt de buurt dat te waarderen.</p><div class="grid c3"><article class="card"><div class="ic">✂️</div><span class="tag">Op afspraak</span><h3>Geen wachtrij</h3><p>Je komt op je uur en Tanja neemt de tijd voor jou. Zo hoort het in een buurtsalon.</p></article><article class="card"><div class="ic">👨‍👩‍👧</div><span class="tag">Hele gezin</span><h3>Dames, heren, kinderen</h3><p>Een adres voor iedereen thuis, handig te combineren op een dag.</p></article><article class="card"><div class="ic">⭐</div><span class="tag">Gewaarderd</span><h3>5 op 5 online</h3><p>Acht beoordelingen, allemaal maximaal. Klein aantal, dus lees het als een goed begin.</p></article></div></div></section><section id="reviews" style=""><div class="wrap"><p class="sec-k">Klanten</p><h2>Wat klanten waarderen</h2><div class="split"><div><p class="stars">★★★★★</p><p class="bigquote">“Vijf sterren van de buurt, dat zegt genoeg.”</p><p style="margin-top:14px;color:var(--mut)">Gemiddeld 5,0 op 5 uit 8 beoordelingen online. Samenvatting van terugkerende thema in reviews, geen letterlijke citaten.</p></div><div><div class="grid c1"><article class="card"><div class="ic">⭐</div><h3>Perfecte score</h3><p>Alle acht online beoordelingen geven de maximumscore.</p></article><article class="card"><div class="ic">🏡</div><h3>Buurtsalon</h3><p>Dicht bij huis in Haacht, in de Vinkstraat.</p></article><article class="card"><div class="ic">📅</div><h3>Op afspraak</h3><p>Vermeld als salon waar je op afspraak terechtkan.</p></article></div></div></div></div></section><section id="faq" style=""><div class="wrap"><p class="sec-k">Vragen</p><h2>Goed om te weten</h2><details><summary>Moet ik een afspraak maken?</summary><p>Ja, het salon staat vermeld als enkel op afspraak, van dinsdag tot vrijdag. Zonder afspraak langskomen heeft weinig zin.</p></details><details><summary>Wat zijn de openingsuren?</summary><p>Een bron vermeldt dinsdag, donderdag en vrijdag van 9:00 tot 18:00 en woensdag tot 11:30. Een andere bron zegt gewoon op afspraak. Bevestig je uur bij Tanja.</p></details><details><summary>Wat kost een knipbeurt?</summary><p>Er zijn geen publieke prijzen bekend. Vraag de prijs bij het maken van je afspraak, dan weet je het vooraf.</p></details><details><summary>Hoe contacteer ik Tanja?</summary><p>Het telefoonnummer is te bevestigen. Online circuleren meerdere nummers voor dit salon, dus deze conceptpagina toont er bewust geen als zekerheid. Zodra het juiste nummer bekend is, komt hier een belknop.</p></details></div></section><section id="contact" style=""><div class="wrap"><p class="sec-k">Praktisch</p><h2>Openingsuren en contact</h2><div class="split"><div><table class="hours"><tr data-day="maandag"><td>Maandag</td><td class="closed">Gesloten</td></tr><tr data-day="dinsdag"><td>Dinsdag</td><td>9:00 tot 18:00, op afspraak</td></tr><tr data-day="woensdag"><td>Woensdag</td><td>9:00 tot 11:30, op afspraak</td></tr><tr data-day="donderdag"><td>Donderdag</td><td>9:00 tot 18:00, op afspraak</td></tr><tr data-day="vrijdag"><td>Vrijdag</td><td>9:00 tot 18:00, op afspraak</td></tr><tr data-day="zaterdag"><td>Zaterdag</td><td class="closed">Gesloten volgens bronnen</td></tr><tr data-day="zondag"><td>Zondag</td><td class="closed">Gesloten</td></tr></table><p style="margin-top:14px;color:var(--mut);font-size:.92rem">Uren volgens een online bron, te bevestigen. Een andere bron vermeldt enkel op afspraak zonder vaste uren.</p></div><div class="card"><span class="tag">Haacht, op afspraak</span><h3>Kapster Tanja</h3><p>Vinkstraat 96<br>3150 Haacht</p><p style="margin:14px 0" class="note"><b>Telefoon te bevestigen.</b> Online staan meerdere nummers voor dit salon. Deze conceptpagina kiest er bewust geen, om geen fout nummer te verspreiden.</p><p style="color:var(--mut)">Gebruik de tool hierboven om je afspraaktekst klaar te zetten.</p></div></div></div></section>
+<section><div class="wrap"><p class="sec-k">Je bezoek voorbereiden</p><h2>Zo haal je het meeste uit je afspraak</h2><p class="sub">Een paar simpele dingen die je kapster helpen om precies te maken wat jij in gedachten hebt.</p><div class="grid c3" style="margin-bottom:28px"><article class="card"><div class="ic">📸</div><h3>Breng een voorbeeld mee</h3><p>Een foto van de coupe die je wil zegt meer dan duizend woorden. Tanja kan dan eerlijk zeggen wat kan met jouw haar.</p></article><article class="card"><div class="ic">💇</div><h3>Vertel je haargeschiedenis</h3><p>Wanneer was je laatste kleuring of behandeling? Dat is belangrijk voor kleur en verzorging.</p></article><article class="card"><div class="ic">⏰</div><h3>Kom op je uur</h3><p>Omdat alles op afspraak loopt, is op tijd komen fijn voor jou en voor de klant na jou.</p></article></div><div class="split"><div><label class="check"><input type="checkbox"><span><b>Afspraaktekst klaar</b><small>Gebruik de tool hierboven.</small></span></label><label class="check"><input type="checkbox"><span><b>Voorbeeld foto gekozen</b><small>Op je gsm is prima.</small></span></label><label class="check"><input type="checkbox"><span><b>Wensen duidelijk</b><small>Knippen, kleuren of advies, zeg het vooraf.</small></span></label><label class="check"><input type="checkbox"><span><b>Prijs gevraagd</b><small>Bij het boeken, dan weet je het vooraf.</small></span></label></div><div class="note"><b>Voor de echte site:</b> een bevestigd telefoonnummer met belknop, een prijslijst en foto’s van het salon en het werk. Nu staat Kapster Tanja enkel in directories, met tegenstrijdige nummers. Een eigen pagina met de juiste gegevens maakt boeken meteen eenvoudig.</div></div></div></section><section style="padding-top:0"><div class="wrap"><div class="split"><div><p class="sec-k">In Haacht</p><h2>De kapster in de buurt</h2><p class="sub">In de Vinkstraat in Haacht, dus geen rit naar de stad voor een knipbeurt. Op afspraak, rustig en persoonlijk, zoals een buurtsalon hoort te zijn.</p><p style="color:var(--mut);max-width:62ch">Deze conceptpagina toont hoe een eigen website eruit kan zien: duidelijk op gsm, met de belangrijkste info bovenaan, een belknop binnen handbereik en eerlijke vermeldingen waar gegevens nog te bevestigen zijn. Geen verzonnen prijzen, geen neppe online bestellingen, wel een etalage die past bij de zaak en de buurt.</p></div><div class="card"><span class="tag">Concept</span><h3>Wat deze pagina bewust niet doet</h3><p>Ze verzint geen prijzen, stock of beschikbaarheid. Ze neemt geen teksten of foto’s over van andere sites. En ze belooft geen online bestellen of reserveren zolang de zaak dat zelf niet aanbiedt. Alles wat onzeker is, staat als te bevestigen vermeld, zodat de eigenaar het in een gesprek kan rechtzetten en aanvullen met echte foto’s en actuele gegevens.</p></div></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Kapster Tanja</a><p style="margin-top:12px">Vinkstraat 96, 3150 Haacht<br>Enkel op afspraak. Telefoonnummer te bevestigen.</p><p class="concept">Conceptwebsite als voorbeeld. Dit is niet de officiele website van deze zaak. Uren, prijzen en aanbod zijn te bevestigen bij de zaak zelf voor je langskomt of bestelt.</p></div></footer>
+<div class="stickybar"><a class="" href="#tool">Afspraak voorbereiden</a><a class="alt" href="#diensten">Diensten</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var scope=t.parentElement;scope.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(g){g.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){if(g.dataset.multi){c.classList.toggle('on')}else{g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on')}if(window.onTool)window.onTool();});});});
+document.querySelectorAll('.tool select,.tool input,.tool textarea').forEach(function(el){el.addEventListener('input',function(){if(window.onTool)window.onTool()});el.addEventListener('change',function(){if(window.onTool)window.onTool()});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('.hours tr').forEach(function(r){if(r.dataset.day===today)r.classList.add('today')});
+function chipVal(id){var e=document.querySelector('#'+id+' .chip.on');return e?e.textContent.trim():''}
+function chipVals(id){return Array.from(document.querySelectorAll('#'+id+' .chip.on')).map(function(e){return e.textContent.trim()})}
+function val(id){var e=document.getElementById(id);return e?e.value:''}
+function setOut(t){var o=document.getElementById('out');if(o)o.textContent=t}
+window.onTool=function(){var w=chipVal('wie'),wat=chipVal('wat'),wan=chipVal('wanneer'),n=val('naam');
+ var tekst='Hallo Tanja,\nIk wil graag een afspraak maken ('+w.toLowerCase()+') voor: '+wat.toLowerCase()+'.\nVoorkeur: '+wan.toLowerCase()+'.'+(n?'\nGroetjes, '+n:'');
+ setOut(tekst);};
+ document.getElementById('copybtn').addEventListener('click',function(){var t=document.getElementById('out').textContent;if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copymsg').textContent='Tekst gekopieerd. Plak hem in je bericht aan Tanja.';});}});
+if(window.onTool)window.onTool();
+</script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Kinderopvang Villa Vedette — Haacht</title>
+<meta name="description" content="Kinderopvang Villa Vedette in Haacht: groepsopvang en voorschoolse opvang. Sint-Remigiusweg 8, 3150 Haacht. Bel +32 16 29 69 63.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdf6ec; --surface:#ffffff; --ink:#2b2140; --muted:#6b5f85;
+  --violet:#7c3aed; --violet-deep:#5b21b6; --violet-soft:#ede9fe;
+  --orange:#f97316; --orange-deep:#ea580c; --orange-soft:#fff3e4;
+  --sun:#fbbf24; --mint:#34d399; --pink:#f472b6; --sky:#38bdf8;
+  --line:#ead9c8; --shadow:0 10px 30px rgba(91,33,182,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#171126; --surface:#241a3d; --ink:#f3efff; --muted:#c4b8e6;
+    --violet:#a78bfa; --violet-deep:#c4b5fd; --violet-soft:#2e2160;
+    --orange:#fb923c; --orange-deep:#fdba74; --orange-soft:#3a2410;
+    --line:#3d2f66; --shadow:0 10px 30px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;font-family:"Nunito",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+h1,h2,h3{font-family:"Baloo 2","Nunito",sans-serif;line-height:1.12;margin:0}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+a{color:var(--violet-deep)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;font-size:1rem}
+.btn-call{background:var(--orange);color:#fff;box-shadow:0 8px 20px rgba(249,115,22,.35)}
+.btn-call:hover{background:var(--orange-deep)}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.logo .mark{width:38px;height:38px;border-radius:12px;background:var(--violet);display:grid;place-items:center;color:#fff;font-size:1.1rem;flex:none}
+nav .links{margin-left:auto;display:flex;gap:4px}
+nav .links a{padding:10px 12px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:700;font-size:.95rem;min-height:40px;display:inline-flex;align-items:center}
+nav .links a:hover{background:var(--violet-soft)}
+@media(max-width:640px){nav .links a:not(.nav-call){display:none}}
+nav .nav-call{background:var(--orange);color:#fff!important}
+
+/* hero */
+header.hero{background:linear-gradient(160deg,#6d28d9 0%,#7c3aed 55%,#9333ea 100%);color:#fff;overflow:hidden;position:relative}
+header.hero .wrap{padding-top:52px;padding-bottom:0;display:grid;gap:28px}
+@media(min-width:820px){header.hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:68px}}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;font-weight:800;font-size:.85rem;letter-spacing:.04em}
+.hero h1{font-size:clamp(2.3rem,7vw,3.9rem);font-weight:800;margin:16px 0 10px}
+.hero h1 .accent{color:var(--sun)}
+.hero p.lead{font-size:1.18rem;max-width:520px;margin:0 0 22px;color:#ede9fe}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+.rating{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2b2140;padding:8px 16px;border-radius:999px;font-weight:800;font-size:.95rem;margin-bottom:34px}
+.rating .stars{color:var(--orange);letter-spacing:2px}
+.hero-art{align-self:end;line-height:0}
+.hero-art svg{width:100%;height:auto;display:block}
+.wave{display:block;width:100%;height:44px;margin-bottom:-1px}
+
+/* sections */
+section{padding:52px 0 8px}
+.sec-head{max-width:640px;margin-bottom:26px}
+.sec-head .tag{display:inline-block;font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--orange-deep);margin-bottom:8px}
+.sec-head h2{font-size:clamp(1.7rem,4.5vw,2.3rem);color:var(--violet-deep)}
+.sec-head p{color:var(--muted);margin:10px 0 0;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted)}
+.note strong{color:var(--orange-deep)}
+
+/* pillars */
+.grid{display:grid;gap:16px}
+@media(min-width:700px){.grid.cols3{grid-template-columns:repeat(3,1fr)}.grid.cols2{grid-template-columns:repeat(2,1fr)}}
+.card{background:var(--surface);border-radius:22px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.card .icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.icon.v{background:var(--violet-soft)} .icon.o{background:var(--orange-soft)}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{margin:0;color:var(--muted)}
+
+/* day timeline */
+.timeline{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:10px 24px;box-shadow:var(--shadow)}
+.trow{display:flex;gap:18px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
+.trow:last-child{border-bottom:none}
+.trow .time{flex:none;width:104px;font-family:"Baloo 2",sans-serif;font-weight:700;color:var(--violet-deep);font-size:1rem;padding-top:2px}
+.trow .dot{flex:none;width:14px;height:14px;border-radius:50%;margin-top:7px}
+.trow h3{font-size:1.05rem}
+.trow p{margin:2px 0 0;color:var(--muted);font-size:.96rem}
+@media(max-width:480px){.trow .time{width:82px;font-size:.92rem}}
+
+/* steps */
+.step{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.step .num{flex:none;width:44px;height:44px;border-radius:50%;background:var(--violet);color:#fff;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.2rem;display:grid;place-items:center}
+.step h3{font-size:1.12rem;margin-bottom:4px}
+.step p{margin:0;color:var(--muted)}
+
+/* practical */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:var(--shadow)}
+.hours .row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.hours .row:last-of-type{border-bottom:none}
+.hours .today{font-weight:800;color:var(--violet-deep)}
+.badge{display:inline-block;background:var(--violet-soft);color:var(--violet-deep);font-weight:800;font-size:.8rem;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.contact-line{display:flex;gap:12px;align-items:flex-start;padding:10px 0}
+.contact-line .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--orange-soft);display:grid;place-items:center;font-size:1.1rem}
+.contact-line p{margin:0}
+.contact-line .lbl{font-size:.82rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.maplink{display:inline-flex;align-items:center;min-height:40px;font-weight:800}
+
+/* reviews */
+.review{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.review .stars{color:var(--orange);letter-spacing:3px;font-size:1.05rem}
+.review p{margin:10px 0 0;color:var(--muted)}
+.bigscore{display:flex;align-items:center;gap:18px;background:linear-gradient(140deg,#6d28d9,#9333ea);color:#fff;border-radius:22px;padding:24px}
+.bigscore .n{font-family:"Baloo 2",sans-serif;font-size:3rem;font-weight:800;line-height:1}
+.bigscore p{margin:0;color:#ede9fe}
+
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:6px 20px;margin-bottom:12px}
+summary{font-weight:800;cursor:pointer;padding:14px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"Baloo 2",sans-serif;font-size:1.4rem;color:var(--orange);flex:none}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;color:var(--muted)}
+
+/* cta band */
+.band{background:linear-gradient(140deg,#f97316,#fb923c);color:#fff;border-radius:28px;padding:36px 28px;text-align:center;margin:52px 0 8px}
+.band h2{font-size:clamp(1.6rem,4.5vw,2.2rem);margin-bottom:10px}
+.band p{margin:0 auto 22px;max-width:520px;color:#fff7ed}
+.band .btn{background:#fff;color:var(--orange-deep)}
+
+footer{padding:44px 0 30px;color:var(--muted);font-size:.92rem}
+footer .cols{display:grid;gap:20px;margin-bottom:24px}
+@media(min-width:700px){footer .cols{grid-template-columns:1.2fr 1fr 1fr}}
+footer h3{color:var(--ink);font-size:1.05rem;margin-bottom:8px}
+footer p{margin:0}
+footer a{display:inline-flex;align-items:center;min-height:36px}
+.concept{border-top:1px solid var(--line);padding-top:18px;font-size:.88rem}
+
+.sticky{position:fixed;left:14px;right:14px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;background:var(--violet);color:#fff;text-align:center;padding:16px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 12px 32px rgba(91,33,182,.4);font-size:1.02rem}
+.sticky:hover{background:var(--violet-deep)}
+@media(min-width:700px){.sticky{left:auto;right:26px;padding:16px 30px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Hoofdmenu">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true">🏠</span>Villa Vedette</a>
+    <div class="links">
+      <a href="#aanpak">Aanpak</a>
+      <a href="#dagritme">Dagritme</a>
+      <a href="#praktisch">Praktisch</a>
+      <a href="#faq">Vragen</a>
+      <a class="nav-call" href="tel:+3216296963">☎ Bel ons</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Groepsopvang · voorschoolse opvang · Haacht</span>
+      <h1>Een warme plek om te <span class="accent">spelen</span> en te groeien</h1>
+      <p class="lead">Welkom bij Kinderopvang Villa Vedette in Haacht — kleinschalige groepsopvang waar je kindje zich thuis mag voelen, elke dag opnieuw.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+3216296963">☎ Bel +32 16 29 69 63</a>
+        <a class="btn btn-ghost" href="#praktisch">Praktische info</a>
+      </div>
+      <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4,9/5 · 7 recensies</span>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 440 330" role="img" aria-label="Illustratie van een huisje met speelblokken">
+        <circle cx="372" cy="58" r="34" fill="#fbbf24"/>
+        <circle cx="372" cy="58" r="46" fill="none" stroke="#fde68a" stroke-width="5" stroke-dasharray="4 12" stroke-linecap="round"/>
+        <ellipse cx="86" cy="66" rx="46" ry="20" fill="#ffffff" opacity=".85"/>
+        <ellipse cx="122" cy="54" rx="34" ry="17" fill="#ffffff" opacity=".85"/>
+        <rect x="118" y="150" width="204" height="150" rx="14" fill="#fff7ed"/>
+        <path d="M100 162 L220 66 L340 162 Z" fill="#f97316"/>
+        <rect x="196" y="222" width="50" height="78" rx="24" fill="#7c3aed"/>
+        <circle cx="236" cy="262" r="4.5" fill="#fbbf24"/>
+        <rect x="140" y="186" width="42" height="42" rx="10" fill="#bae6fd"/>
+        <rect x="260" y="186" width="42" height="42" rx="10" fill="#bae6fd"/>
+        <path d="M161 186v42M140 207h42M281 186v42M260 207h42" stroke="#fff7ed" stroke-width="5"/>
+        <circle cx="220" cy="138" r="17" fill="#fde68a"/>
+        <path d="M220 128l3.2 6.5 7.1 1-5.1 5 1.2 7-6.4-3.3-6.4 3.3 1.2-7-5.1-5 7.1-1z" fill="#f97316"/>
+        <rect x="30" y="262" width="40" height="40" rx="8" fill="#34d399"/>
+        <circle cx="50" cy="282" r="11" fill="#ecfdf5"/>
+        <rect x="76" y="262" width="40" height="40" rx="8" fill="#f472b6"/>
+        <path d="M96 272l10 20H86z" fill="#fdf2f8"/>
+        <rect x="330" y="262" width="40" height="40" rx="8" fill="#38bdf8"/>
+        <rect x="342" y="274" width="16" height="16" rx="3" fill="#f0f9ff"/>
+        <rect x="352" y="222" width="40" height="40" rx="8" fill="#fbbf24" transform="rotate(10 372 242)"/>
+        <path d="M0 302h440" stroke="#a78bfa" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C240 10 480 70 720 38 C960 6 1200 60 1440 26 L1440 60 Z" fill="var(--bg)"/></svg>
+</header>
+
+<main>
+<section id="aanpak">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Onze aanpak</span>
+      <h2>Zorg met een hart, in het klein</h2>
+      <p>Villa Vedette is erkende groepsopvang voor voorschoolse kinderen in Haacht. Hieronder lees je waar we voor staan — de precieze invulling bespreken we graag persoonlijk met je.</p>
+    </div>
+    <div class="grid cols3">
+      <article class="card">
+        <div class="icon v" aria-hidden="true">🧸</div>
+        <h3>Veilig &amp; vertrouwd</h3>
+        <p>Een vaste, herkenbare omgeving met vertrouwde gezichten, zodat je kindje zich snel thuis voelt en jij met een gerust hart vertrekt.</p>
+      </article>
+      <article class="card">
+        <div class="icon o" aria-hidden="true">🎨</div>
+        <h3>Spelen is leren</h3>
+        <p>Knutselen, voorlezen, buiten spelen en samen ontdekken: spelenderwijs groeien in taal, motoriek en zelfvertrouwen.</p>
+      </article>
+      <article class="card">
+        <div class="icon v" aria-hidden="true">💬</div>
+        <h3>Korte lijn met ouders</h3>
+        <p>Even bijpraten bij het brengen en halen, en bereikbaar per telefoon als er iets is. Zo weet je altijd hoe de dag van je kindje was.</p>
+      </article>
+    </div>
+    <p class="note" style="margin-top:16px"><strong>Concept:</strong> pedagogische aanpak en leeftijdsgroepen zijn nog te bevestigen met de opvang.</p>
+  </div>
+</section>
+
+<section id="dagritme">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Een dag bij ons</span>
+      <h2>Zo ziet een dag eruit</h2>
+      <p>Een vast dagritme geeft kleine kinderen houvast. Dit is een voorbeeldindeling — het echte dagverloop bevestigen we graag tijdens een bezoek.</p>
+    </div>
+    <div class="timeline">
+      <div class="trow"><span class="time">7.00 – 9.00</span><span class="dot" style="background:var(--sun)"></span><div><h3>Ontvangst &amp; vrij spel</h3><p>Rustig binnenkomen, afscheid nemen en vrij spelen tot iedereen er is.</p></div></div>
+      <div class="trow"><span class="time">9.00 – 10.00</span><span class="dot" style="background:var(--orange)"></span><div><h3>Fruitmoment &amp; kring</h3><p>Samen fruit eten, liedjes zingen en de dag overlopen.</p></div></div>
+      <div class="trow"><span class="time">10.00 – 11.30</span><span class="dot" style="background:var(--mint)"></span><div><h3>Activiteit &amp; buiten spelen</h3><p>Knutselen, bewegen of spelen in de tuin — afhankelijk van het weer en de groep.</p></div></div>
+      <div class="trow"><span class="time">11.30 – 12.30</span><span class="dot" style="background:var(--pink)"></span><div><h3>Warme maaltijd</h3><p>Samen aan tafel, in alle rust.</p></div></div>
+      <div class="trow"><span class="time">12.30 – 14.30</span><span class="dot" style="background:var(--sky)"></span><div><h3>Rust- &amp; slaapmoment</h3><p>Slapen of rustig spelen, elk kindje op zijn eigen ritme.</p></div></div>
+      <div class="trow"><span class="time">14.30 – 16.00</span><span class="dot" style="background:var(--violet)"></span><div><h3>Vieruurtje &amp; spel</h3><p>Een tussendoortje en daarna vrij spel of een rustige activiteit.</p></div></div>
+      <div class="trow"><span class="time">16.00 – 18.00</span><span class="dot" style="background:var(--orange)"></span><div><h3>Ophalen &amp; bijpraten</h3><p>We vertellen je hoe de dag van je kindje is verlopen.</p></div></div>
+    </div>
+    <p class="note" style="margin-top:16px"><strong>Concept:</strong> dagindeling en maaltijden zijn nog te bevestigen met de opvang.</p>
+  </div>
+</section>
+
+<section id="aanvraag">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Inschrijven</span>
+      <h2>In drie stappen kennismaken</h2>
+      <p>Zo eenvoudig kan het: bel ons, kom eens kijken en bespreek samen wat je kindje nodig heeft.</p>
+    </div>
+    <div class="grid cols3">
+      <div class="step"><span class="num">1</span><div><h3>Bel ons</h3><p>Neem telefonisch contact op via <a href="tel:+3216296963">+32 16 29 69 63</a> voor de actuele aanvraagprocedure.</p></div></div>
+      <div class="step"><span class="num">2</span><div><h3>Kom kijken</h3><p>Vraag een bezoekmoment aan en maak kennis met de opvang en de begeleiding.</p></div></div>
+      <div class="step"><span class="num">3</span><div><h3>Samen afspreken</h3><p>Bespreek tarief, opvangdagen en wenmomenten — alles op maat van je gezin.</p></div></div>
+    </div>
+    <p class="note" style="margin-top:16px">Over vrije plaatsen of een wachtlijst doen we hier geen uitspraak: bel voor de actuele situatie.</p>
+  </div>
+</section>
+
+<section id="praktisch">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Praktisch</span>
+      <h2>Openingsuren &amp; contact</h2>
+      <p>Je vindt ons aan de Sint-Remigiusweg in Haacht, op weekdagen geopend van 7 tot 18 uur.</p>
+    </div>
+    <div class="grid cols2">
+      <div class="panel hours">
+        <h3 style="margin-bottom:8px">Openingsuren</h3>
+        <div class="row" data-day="1"><span>Maandag</span><strong>7.00 – 18.00</strong></div>
+        <div class="row" data-day="2"><span>Dinsdag</span><strong>7.00 – 18.00</strong></div>
+        <div class="row" data-day="3"><span>Woensdag</span><strong>7.00 – 18.00</strong></div>
+        <div class="row" data-day="4"><span>Donderdag</span><strong>7.00 – 18.00</strong></div>
+        <div class="row" data-day="5"><span>Vrijdag</span><strong>7.00 – 18.00</strong></div>
+        <div class="row" data-day="6"><span>Zaterdag</span><strong>Gesloten</strong></div>
+        <div class="row" data-day="0"><span>Zondag</span><strong>Gesloten</strong></div>
+        <p class="note" style="margin-top:14px">Uren volgens externe vermelding — <strong>te bevestigen</strong>, ook voor feestdagen en vakantieperiodes.</p>
+      </div>
+      <div class="panel">
+        <h3 style="margin-bottom:8px">Contact</h3>
+        <div class="contact-line"><span class="ic" aria-hidden="true">📍</span><p><span class="lbl">Adres</span><br>Sint-Remigiusweg 8, 3150 Haacht<br><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Kinderopvang+Villa+Vedette+Sint-Remigiusweg+8+3150+Haacht" target="_blank" rel="noopener">Route plannen →</a></p></div>
+        <div class="contact-line"><span class="ic" aria-hidden="true">☎️</span><p><span class="lbl">Telefoon</span><br><a href="tel:+3216296963"><strong>+32 16 29 69 63</strong></a><br><span class="note">Voor vragen, een bezoek of een aanvraag.</span></p></div>
+        <div class="contact-line"><span class="ic" aria-hidden="true">🏛️</span><p><span class="lbl">Erkenning</span><br>Groepsopvang / voorschoolse opvang, actief in het officiële register met Opgroeien als erkennende overheid (sinds 19 mei 2022).</p></div>
+        <div class="contact-line"><span class="ic" aria-hidden="true">💶</span><p><span class="lbl">Tarief</span><br>Tarief en voorwaarden op aanvraag — nog te bevestigen met de opvang.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Ouders over ons</span>
+      <h2>Warm aanbevolen</h2>
+    </div>
+    <div class="grid cols2">
+      <div class="bigscore">
+        <span class="n">4,9</span>
+        <div><div aria-hidden="true" style="color:var(--sun);letter-spacing:3px">★★★★★</div><p>Gemiddelde score op basis van 7 recensies in externe bronnen.</p></div>
+      </div>
+      <div class="review">
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <p>Conceptplaats voor een oudergetuigenis: hier komt later een echte quote van een ouder, zodra de opvang die aanlevert of bevestigt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Veelgestelde vragen</span>
+      <h2>Goed om te weten</h2>
+    </div>
+    <details>
+      <summary>Zijn er vrije plaatsen?</summary>
+      <p>Dat kunnen we hier niet beloven. Bel ons op <a href="tel:+3216296963">+32 16 29 69 63</a> voor de actuele situatie en de juiste aanvraagprocedure.</p>
+    </details>
+    <details>
+      <summary>Voor welke leeftijd is de opvang?</summary>
+      <p>Villa Vedette staat in het officiële register als groepsopvang en voorschoolse opvang. De exacte leeftijdsgroepen bevestigen we graag telefonisch.</p>
+    </details>
+    <details>
+      <summary>Wat kost de opvang?</summary>
+      <p>Het tarief en de voorwaarden zijn nog te bevestigen met de opvang. Bel ons gerust voor een persoonlijk antwoord op maat van je opvangdagen.</p>
+    </details>
+    <details>
+      <summary>Kan ik eerst komen kijken?</summary>
+      <p>Graag zelfs. Vraag telefonisch een bezoekmoment aan, dan maken we tijd om je rond te leiden en je vragen te beantwoorden.</p>
+    </details>
+    <details>
+      <summary>Wanneer zijn jullie open?</summary>
+      <p>Volgens de externe vermelding op weekdagen van 7.00 tot 18.00 uur, gesloten in het weekend. Feestdagen en vakantiesluitingen bevestig je best even telefonisch.</p>
+    </details>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="band">
+    <h2>Nieuwsgierig geworden?</h2>
+    <p>Bel ons voor een kennismaking of een bezoekmoment. We vertellen je graag meer over Villa Vedette en wat we voor je kindje kunnen betekenen.</p>
+    <a class="btn" href="tel:+3216296963">☎ Bel +32 16 29 69 63</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Kinderopvang Villa Vedette</h3>
+        <p>Groepsopvang en voorschoolse opvang in Haacht, erkend via Opgroeien.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Sint-Remigiusweg 8<br>3150 Haacht<br><a href="tel:+3216296963">+32 16 29 69 63</a></p>
+      </div>
+      <div>
+        <h3>Openingsuren</h3>
+        <p>Maandag – vrijdag<br>7.00 – 18.00 uur<br>Weekend gesloten</p>
+      </div>
+    </div>
+    <p class="concept">Conceptwebsite / mock-up — geen officiële website van Kinderopvang Villa Vedette. Aanpak, dagindeling, tarieven, leeftijdsgroepen en openingsuren zijn nog te bevestigen met de opvang zelf. Er wordt geen uitspraak gedaan over vrije plaatsen. Beelden zijn illustraties, geen foto's van de opvang.</p>
+  </div>
+</footer>
+
+<a class="sticky" href="tel:+3216296963">☎ Bel Villa Vedette</a>
+
+<script>
+// Mark today's row in the opening hours.
+(function(){
+  var today = new Date().getDay();
+  var row = document.querySelector('.hours .row[data-day="' + today + '"]');
+  if (row) {
+    row.classList.add('today');
+    var badge = document.createElement('span');
+    badge.className = 'badge';
+    badge.textContent = 'vandaag';
+    row.firstElementChild.appendChild(badge);
+  }
+})();
+</script>
+</body>
+</html>

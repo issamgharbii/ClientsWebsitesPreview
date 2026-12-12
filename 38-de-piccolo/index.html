@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De Piccolo in Wezemaal | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor De Piccolo in Wezemaal. Broodjeszaak met rijkelijk belegde broodjes, burgers, warme broodjes en vegan op vraag.">
+<style>:root{--font:'Trebuchet MS',Verdana,sans-serif;--display:'Trebuchet MS',Verdana,sans-serif;--ink:#233018;--bg:#fdfbef;--alt:#f1efd8;--card:#ffffff;--border:#e2dfc2;--muted:#6b7257;--accent:#3e7c2e;--accent2:#d64533;--onaccent:#ffffff;--nav:#233018;--navink:#f4f7e6;--hero:linear-gradient(130deg,#2c4a1e,#3e7c2e 60%,#7aa33c);--heroink:#fbfdf0;--soft:#eaf0d4;--radius:18px;--tilt:-1.5deg;--pattern:radial-gradient(circle at 10% 15%,rgba(255,255,255,.18) 0 70px,transparent 71px),radial-gradient(circle at 92% 85%,rgba(214,69,51,.35) 0 60px,transparent 61px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px);border-bottom:3px solid var(--accent)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:900;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--accent)}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.92rem;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--accent);color:var(--onaccent);padding:9px 16px;border-radius:999px;font-weight:800;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.hero:before{content:"";position:absolute;inset:0;background:var(--pattern);opacity:.55;pointer-events:none}
+.heroin{position:relative;max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--accent2)}
+h1{font-family:var(--display);font-size:clamp(2.6rem,7vw,5.2rem);line-height:.98;margin:.15em 0 .25em}
+h2{font-family:var(--display);font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;margin:.1em 0 .45em}
+h3{font-family:var(--display);margin:.2em 0 .35em;font-size:1.25rem}
+.lead{font-size:1.18rem;max-width:42rem}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.badge{border:1px solid currentColor;border-radius:999px;padding:6px 13px;font-size:.9rem;font-weight:700;background:rgba(255,255,255,.08)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-block;padding:13px 22px;border-radius:var(--radius);font-weight:850;text-decoration:none;background:var(--accent);color:var(--onaccent);border:2px solid var(--accent)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.herocard{background:var(--card);color:var(--ink);border-radius:calc(var(--radius) + 10px);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.25);transform:rotate(var(--tilt))}
+.herocard .big{font-family:var(--display);font-size:2.4rem;line-height:1;color:var(--accent)}
+.marquee{background:var(--accent);color:var(--onaccent);overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.altwrap{background:var(--alt)} .altwrap section{padding-top:56px;padding-bottom:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .icon{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:12px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:start}
+.note{background:var(--soft);border-left:5px solid var(--accent);padding:16px 18px;border-radius:0 var(--radius) var(--radius) 0;margin:20px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.tab{border:2px solid var(--accent);background:transparent;color:var(--ink);padding:8px 16px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
+.tab.active{background:var(--accent);color:var(--onaccent)}
+.menuitem{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;border-bottom:1px dashed var(--border)}
+.menuitem small{display:block;color:var(--muted)} .tag{font-size:.75rem;font-weight:900;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}td,th{padding:12px 16px;text-align:left;border-bottom:1px solid var(--border)}tr.today td{background:var(--soft);font-weight:800}
+details{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px 20px;margin:10px 0}summary{cursor:pointer;font-weight:850}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--border);padding:13px 16px;border-radius:var(--radius);margin:9px 0;cursor:pointer}
+input[type=range]{width:100%;accent-color:var(--accent)}select,input[type=text],input[type=number]{padding:11px;border-radius:10px;border:1px solid var(--border);font:inherit;width:100%;background:#fff;color:#222}
+.result{background:var(--hero);color:var(--heroink);border-radius:var(--radius);padding:22px;margin-top:16px;font-size:1.05rem}
+.steps{counter-reset:step}.step{position:relative;padding-left:64px;margin:26px 0}.step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:var(--accent);color:var(--onaccent);display:grid;place-items:center;font-weight:900;font-family:var(--display)}
+.stars{color:var(--accent);letter-spacing:.12em;font-size:1.1rem}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}footer .in{max-width:1180px;margin:auto}
+.concept{font-size:.85rem;opacity:.75;border-top:1px solid rgba(128,128,128,.4);padding-top:16px;margin-top:24px}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}.stickycta a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:900;text-decoration:none;background:var(--accent);color:var(--onaccent);box-shadow:0 12px 30px rgba(0,0,0,.3)}.stickycta a:last-child{background:var(--nav);color:var(--navink)}
+.layout-center .heroin{grid-template-columns:1fr;text-align:center;justify-items:center}.layout-center .lead{margin:auto}.layout-center .badges,.layout-center .ctas{justify-content:center}
+.layout-side .heroin{grid-template-columns:.8fr 1.2fr}.layout-side .herocard{order:-1}
+.shape{width:100%;height:auto;display:block}
+@media(max-width:820px){.heroin,.split,.layout-side .heroin{grid-template-columns:1fr}.heroin{padding:48px 20px}nav{display:none}.stickycta{display:flex}section{padding:46px 18px}.topin{padding:10px 14px}.callbtn{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+
+.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.12)}
+.btn{transition:transform .2s ease,opacity .2s ease}.btn:hover{transform:translateY(-2px);opacity:.94}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:24px}
+.tile{background:var(--hero);color:var(--heroink);border-radius:var(--radius);padding:20px}
+.tile strong{display:block;font-family:var(--display);font-size:1.35rem;margin-bottom:4px}
+.pitch{background:var(--card);border:2px dashed var(--accent);border-radius:var(--radius);padding:28px}
+.pitch ul{margin:12px 0;padding-left:20px}.pitch li{margin:8px 0}
+.strip{display:flex;gap:10px;overflow:hidden;padding:18px 20px;background:var(--alt)}
+.strip span{flex:1;min-height:14px;border-radius:999px;background:var(--accent);opacity:.85}
+.strip span:nth-child(2n){background:var(--accent2)}.strip span:nth-child(3n){opacity:.45}
+@media print{.top,.stickycta,.marquee,.ctas{display:none}body{background:#fff}section{padding:24px}}
+
+::selection{background:var(--accent);color:var(--onaccent)}
+.hero h1{text-wrap:balance}.lead{text-wrap:pretty}
+.card .icon{font-family:var(--display);font-weight:900;color:var(--accent)}
+table tr:nth-child(even) td{background:rgba(127,127,127,.05)}
+details summary::marker{color:var(--accent)}
+details[open]{border-color:var(--accent)}
+.menuitem:hover{background:var(--soft);border-radius:8px;padding-left:10px;padding-right:10px}
+.tab:hover{background:var(--soft)}.tab.active:hover{background:var(--accent)}
+.herocard{animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:rotate(var(--tilt)) translateY(0)}50%{transform:rotate(var(--tilt)) translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.herocard{animation:none}.card,.btn{transition:none}}
+@media(max-width:520px){h1{font-size:2.35rem}.badge{font-size:.82rem}.btn{width:100%;text-align:center}.ctas{flex-direction:column}.menuitem{flex-direction:column;gap:2px}td,th{padding:10px 12px}.herocard{transform:none}}
+.todaybox{background:var(--soft);border:2px solid var(--accent);border-radius:var(--radius);padding:18px;margin-top:18px}
+.copybtn{margin-top:10px;border:2px solid var(--accent);background:transparent;color:var(--ink);padding:9px 16px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit}
+</style></head>
+<body class="layout-center">
+<header class="top"><div class="topin"><a class="logo" href="#top">De Piccolo<span>.</span></a>
+<nav><a href="#aanbod">Broodjes</a><a href="#over">Over ons</a><a href="#ervaring">Zo werkt het</a><a href="#uren">Openingsuren</a><a href="#faq">Vragen</a></nav>
+<a class="callbtn" href="tel:+3216581318">Bel 016 58 13 18</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<p class="eyebrow">Broodjeszaak aan de Aarschotsesteenweg, Wezemaal</p><h1>Klein van naam. Rijkelijk belegd.</h1><p class="lead">De Piccolo in Wezemaal maakt broodjes zoals ze horen: vers, royaal gevuld en met smaak. Van een klassieke club tot een warme burger, en wie vegan vraagt, krijgt vegan.</p>
+<div class="badges"><span class="badge">4,7 op 5 uit 179 beoordelingen</span><span class="badge">Rijkelijk belegd</span><span class="badge">Vegan op vraag</span><span class="badge">Gesloten ma en zo</span></div>
+<div class="ctas"><a class="btn" href="tel:+3216581318">Bel De Piccolo</a><a class="btn ghost" href="#aanbod">Bekijk de broodjes</a></div>
+</div><aside class="herocard"><svg class="shape" viewBox="0 0 220 180" role="img" aria-label="Illustratie"><path d="M28 96c26-42 138-42 164 0z" fill="#e8a54b"/><path d="M30 100c22 16 34-10 56 2s34-12 56-2 34 10 48 0l-8 20H38z" fill="#69a84f"/><rect x="38" y="124" width="144" height="20" rx="10" fill="#c97b3d"/><circle cx="76" cy="72" r="4" fill="#fff"/><circle cx="112" cy="60" r="4" fill="#fff"/><circle cx="142" cy="74" r="4" fill="#fff"/></svg><p class="big">4,7 / 5</p><p><strong>179 beoordelingen in de verzamelde gegevens</strong></p><p>Open dinsdag tot zaterdag. Middag en avond op weekdagen, zaterdag doorlopend tot 21.00 uur. Maandag en zondag gesloten.</p><p class="tag">Aarschotsesteenweg 334, 3111 Wezemaal</p></aside>
+</div></div>
+<div class="marquee" aria-hidden="true"><div>Club pita kip &nbsp;•&nbsp; Burgers &nbsp;•&nbsp; Warme broodjes &nbsp;•&nbsp; Vegan op vraag &nbsp;•&nbsp; Bananenbrood &nbsp;•&nbsp; Worstenbroodje &nbsp;•&nbsp; Club pita kip &nbsp;•&nbsp; Burgers &nbsp;•&nbsp; Warme broodjes &nbsp;•&nbsp; Vegan op vraag &nbsp;•&nbsp; Bananenbrood &nbsp;•&nbsp; Worstenbroodje &nbsp;•&nbsp; </div></div>
+
+<section id="aanbod"><p class="eyebrow">Het aanbod</p><h2>Broodjes met karakter</h2><p class="lead">Beoordelingen en berichten tonen een zaak met humor en vakmanschap. Rijkelijk belegd is hier geen slogan maar een gewoonte.</p>
+<div class="grid"><article class="card"><div class="icon" aria-hidden="true">▭</div><h3>Koude klassiekers</h3><p>Kaas, ham, salades en alles wat op een goed belegd broodje hoort. Vers en royaal.</p></article><article class="card"><div class="icon" aria-hidden="true">♨</div><h3>Warme broodjes en burgers</h3><p>Goed gebakken broodjes met sappig vlees en een evenwichtige opbouw van saus, groente en vlees.</p></article><article class="card"><div class="icon" aria-hidden="true">✿</div><h3>Vegan op vraag</h3><p>Zoals de zaak het zelf zegt: als je vegan vraagt, krijg je vegan. Vraag gerust naar de mogelijkheden.</p></article><article class="card"><div class="icon" aria-hidden="true">☕</div><h3>Koffie en zoetigheid</h3><p>Berichten vermelden Nespresso koffie, bananenbrood en worstenbroodjes. Te bevestigen wat er vandaag is.</p></article></div></section>
+
+<div class="altwrap"><section data-tabs><p class="eyebrow">Op de kaart, concept</p><h2>Waar heb je zin in?</h2><p>Filter op soort. Namen komen uit publieke berichten en beoordelingsthema&#x27;s. De volledige kaart met prijzen ontbreekt online en moet door de zaak worden aangeleverd.</p>
+<div class="tabs"><button class="tab active" data-filter="all">Alles</button><button class="tab" data-filter="koud">Koud belegd</button><button class="tab" data-filter="warm">Warm</button><button class="tab" data-filter="vega">Vega en vegan</button></div><div><div class="menuitem" data-cat="warm"><div><strong>Club pita kip</strong><small>De zaak pimpt hem graag op vraag. Altijd rijkelijk belegd, zeggen ze zelf.</small></div><span class="tag">Populair</span></div><div class="menuitem" data-cat="warm"><div><strong>Beef burger</strong><small>Goed en zuiver vlees, broodje goed gebakken en goed belegd, volgens een beoordeling.</small></div><span class="tag">Burger</span></div><div class="menuitem" data-cat="koud"><div><strong>Broodje kaas of ham</strong><small>De klassieker, vers en royaal gevuld.</small></div><span class="tag">Klassieker</span></div><div class="menuitem" data-cat="koud"><div><strong>Broodje met salade</strong><small>Keuze aan salades, details te bevestigen.</small></div><span class="tag">Koud</span></div><div class="menuitem" data-cat="vega"><div><strong>Vegetarisch broodje</strong><small>Zonder vlees, met groente en saus naar keuze.</small></div><span class="tag">Vega</span></div><div class="menuitem" data-cat="vega"><div><strong>Vegan broodje op vraag</strong><small>Vraag ernaar en het wordt gemaakt. Zo simpel is het hier.</small></div><span class="tag">Vegan</span></div><div class="menuitem" data-cat="warm"><div><strong>Worstenbroodje</strong><small>Weer of geen weer, een worstenbroodje smaakt altijd, aldus de zaak.</small></div><span class="tag">Warm</span></div><div class="menuitem" data-cat="koud"><div><strong>Bananenbrood</strong><small>Geproefd en goedgekeurd volgens de berichten. Beschikbaarheid te bevestigen.</small></div><span class="tag">Zoet</span></div></div>
+<div class="note"><strong>Concept, te bevestigen.</strong> Geen prijzen online gevonden. Een eigen menupagina met prijzen en vooraf bestellen is de kern van dit concept.</div></section></div>
+
+<section id="over"><div class="split"><div><p class="eyebrow">Over De Piccolo</p><h2>Een broodjeszaak met een eigen stem</h2>
+<p>De Piccolo ligt aan de Aarschotsesteenweg in Wezemaal en scoort 4,7 op 5 uit 179 beoordelingen. Dat is hoog voor een broodjeszaak, en de berichten van de zaak tonen waarom: humor, trots op het vak en broodjes die rijkelijk belegd zijn.</p><p>Naast koude klassiekers zijn er warme broodjes en burgers waar klanten specifiek voor terugkomen. Vegetarisch kan, vegan op vraag ook. En af en toe duikt er iets nieuws op, zoals bananenbrood of een tas koffie.</p><p>Online bestaat De Piccolo alleen op Facebook. Wie de kaart of uren zoekt, moet scrollen. Een eigen site met menu en bestelinfo zou nieuwe klanten veel sneller overtuigen.</p></div>
+<div><div class="card"><h3>Waarom mensen terugkomen</h3><p>Verse broodjes, rijkelijk belegd, uitstekende smaak en een groot assortiment warm en koud. Zo vatten beoordelingen het samen.</p></div>
+<div class="note"><strong>Eerlijk over dit concept.</strong> De avondsluiting verschilt per vermelding: 21.00 of 22.00 uur op weekdagen. Dit concept volgt de Facebookvermelding en markeert het verschil.</div>
+<div class="card"><h3>Praktisch</h3><p><strong>Adres:</strong> Aarschotsesteenweg 334, 3111 Wezemaal<br><strong>Telefoon:</strong> <a href="tel:+3216581318">016 58 13 18</a><br><strong>Online:</strong> Facebookpagina van De Piccolo</p></div></div></div></section>
+
+<div class="altwrap"><section id="ervaring"><p class="eyebrow">Zo werkt het</p><h2>Zo haal je je broodje</h2><div class="steps"><div class="step"><h3>Check de uren</h3><p>Dinsdag tot donderdag middag en avond. Vrijdag langer open, zaterdag doorlopend. Maandag en zondag gesloten.</p></div><div class="step"><h3>Kies koud of warm</h3><p>Klassiek belegd, een burger of iets warms. Vegan kan op vraag.</p></div><div class="step"><h3>Bel vooraf bij haast</h3><p>Met een telefoontje naar 016 58 13 18 staat je broodje sneller klaar. Vraag of dat kan.</p></div><div class="step"><h3>Geniet ervan</h3><p>Rijkelijk belegd, dus neem servetten mee. Je zal ze nodig hebben.</p></div></div><div class="card"><h3>Broodjesbouwer, concept</h3><p>Stel je broodje samen en lees je keuze voor aan de toog of telefoon. Geen online bestelling, geen prijzen.</p><label>Basis <select id="base"><option>Koud belegd broodje</option><option>Warm broodje</option><option>Burger</option><option>Club pita kip</option></select></label><label class="check"><input type="checkbox" id="vegan"> Maak het vegan</label><label class="check"><input type="checkbox" id="extra1"> Extra rijkelijk belegd</label><div class="result" id="buildout"></div></div></section></div>
+
+<section><p class="eyebrow">Wat klanten waarderen</p><h2>4,7 op 5 spreekt voor zich</h2><p>Samengevat uit publieke beoordelingen en vermeldingen. Dit zijn thema's, geen verzonnen citaten.</p><div class="grid"><article class="card"><div class="stars" aria-label="Sterren">★★★★★</div><h3>Vers en rijk gevuld</h3><p>Broodjes zijn vers, rijk gevuld en hebben een uitstekende smaak, volgens de beoordelingssamenvatting.</p></article><article class="card"><div class="stars" aria-label="Sterren">★★★★★</div><h3>Burgers die blijven hangen</h3><p>Goed gebakken broodjes met sappig, zuiver vlees en royale porties.</p></article><article class="card"><div class="stars" aria-label="Sterren">★★★★★</div><h3>Humor aan de toog</h3><p>De berichten van de zaak tonen een eigen, vrolijke stem die klanten herkennen.</p></article></div></section>
+
+<div class="altwrap"><section id="uren"><div class="split"><div><p class="eyebrow">Openingsuren en contact</p><h2>Wanneer staat De Piccolo klaar?</h2><p>Middag en avond op weekdagen, zaterdag doorlopend. Maandag en zondag gesloten.</p>
+<p><strong>De Piccolo</strong><br>Aarschotsesteenweg 334, 3111 Wezemaal<br><a href="tel:+3216581318">016 58 13 18</a></p>
+<div class="ctas"><a class="btn" href="tel:+3216581318">Bel nu</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=De+Piccolo+Aarschotsesteenweg+334+Wezemaal" target="_blank" rel="noopener">Route plannen</a></div></div>
+<div><table aria-label="Openingsuren"><tr><th>Dag</th><th>Uren</th></tr><tr data-day="maandag"><td>Maandag</td><td>Gesloten</td></tr><tr data-day="dinsdag"><td>Dinsdag</td><td>11.30 tot 13.30 en 17.00 tot 21.00 uur</td></tr><tr data-day="woensdag"><td>Woensdag</td><td>11.30 tot 13.30 en 17.00 tot 21.00 uur</td></tr><tr data-day="donderdag"><td>Donderdag</td><td>11.30 tot 13.30 en 17.00 tot 21.00 uur</td></tr><tr data-day="vrijdag"><td>Vrijdag</td><td>11.30 tot 13.30 en 16.30 tot 22.00 uur</td></tr><tr data-day="zaterdag"><td>Zaterdag</td><td>11.30 tot 21.00 uur</td></tr><tr data-day="zondag"><td>Zondag</td><td>Gesloten</td></tr></table>
+<div class="todaybox"><strong>Vandaag:</strong> <span id="todayhours">even kijken naar de tabel hierboven.</span><br><button class="copybtn" id="copyaddr" type="button">Kopieer het adres</button> <span id="copymsg" aria-live="polite"></span></div><div class="note">Te bevestigen: sommige vermeldingen geven dinsdag tot donderdag tot 22.00 uur en vrijdagavond vanaf 17.00 uur in plaats van 16.30 uur.</div></div></div></section></div>
+
+<div class="strip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<section><p class="eyebrow">In een oogopslag</p><h2>De Piccolo praktisch</h2>
+<div class="tiles"><div class="tile"><strong>4,7 / 5</strong>179 beoordelingen in de verzamelde gegevens</div>
+<div class="tile"><strong>Wezemaal</strong>Aarschotsesteenweg 334, 3111 Wezemaal</div>
+<div class="tile"><strong>016 58 13 18</strong>Bel voor info, een bestelling of een afspraak.</div>
+<div class="tile"><strong>Concept</strong>Uren en aanbod te bevestigen door de zaak voor publicatie.</div></div>
+<div class="pitch" style="margin-top:28px"><p class="eyebrow">Voor de zaak</p><h3>Wat een eigen website hier oplost</h3>
+<p>Dit concept is gemaakt om te tonen hoe De Piccolo online sterker kan staan. Drie concrete verbeteringen:</p>
+<ul><li>Het volledige broodjesmenu met prijzen, in plaats van scrollen op Facebook.</li><li>Vooraf bestellen voor de middagpauze, met een duidelijk belmoment.</li><li>Vegan en warme opties zichtbaar voor nieuwe klanten.</li></ul>
+<p>Alles op deze pagina is aanpasbaar: echte foto's, de juiste kaart met prijzen, kloppende uren en de eigen huisstijl van de zaak.</p></div></section>
+<section id="faq"><p class="eyebrow">Veelgestelde vragen</p><h2>Goed om te weten</h2><details><summary>Zijn er vegan opties?</summary><p>Ja, op vraag. De zaak zegt het zelf: als je vegan vraagt, krijg je vegan.</p></details><details><summary>Kan ik vooraf bestellen?</summary><p>Dat staat nergens bevestigd. Bel 016 58 13 18 en vraag het.</p></details><details><summary>Wanneer is De Piccolo gesloten?</summary><p>Maandag en zondag.</p></details><details><summary>Waar staat de volledige kaart?</summary><p>Nergens online op dit moment. Dat is precies wat een eigen website zou oplossen.</p></details></section>
+</main>
+<footer><div class="in"><h2>Klein van naam, groot van smaak. Tot in Wezemaal.</h2><p>De Piccolo • Aarschotsesteenweg 334, 3111 Wezemaal • <a href="tel:+3216581318">016 58 13 18</a></p>
+<p class="concept">Conceptwebsite en voorbeeldontwerp. Dit is niet de officiële website van De Piccolo. Uren, prijzen en aanbod kunnen wijzigen en moeten door de zaak worden bevestigd voor publicatie.</p></div></footer>
+<div class="stickycta"><a href="tel:+3216581318">Bel 016 58 13 18</a><a href="#uren">Uren en route</a></div>
+<script>
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+ var group=b.closest('[data-tabs]');group.querySelectorAll('.tab').forEach(function(x){x.classList.remove('active')});b.classList.add('active');
+ var f=b.dataset.filter;group.querySelectorAll('[data-cat]').forEach(function(el){el.style.display=(f==='all'||el.dataset.cat.split(' ').indexOf(f)>-1)?'':'none';});
+});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+var trow=document.querySelector('tr[data-day="'+today+'"]');
+if(trow){document.getElementById('todayhours').textContent=today+' , '+trow.cells[1].textContent+'.';}
+var cb=document.getElementById('copyaddr');
+if(cb){cb.addEventListener('click',function(){var addr=document.querySelector('.tile:nth-child(2)').textContent;if(navigator.clipboard){navigator.clipboard.writeText(addr).then(function(){document.getElementById('copymsg').textContent='Adres gekopieerd.';});}else{document.getElementById('copymsg').textContent=addr;}});}
+document.querySelectorAll('tr[data-day]').forEach(function(r){if(r.dataset.day===today)r.classList.add('today');});
+function build(){var b=document.getElementById('base').value;var t='Je keuze: '+b.toLowerCase();if(document.getElementById('vegan').checked)t+=', vegan';if(document.getElementById('extra1').checked)t+=', extra rijkelijk belegd';t+='. Bel 016 58 13 18 of bestel aan de toog bij De Piccolo.';document.getElementById('buildout').textContent=t;}['base','vegan','extra1'].forEach(function(id){document.getElementById(id).addEventListener('change',build)});build();</script></body></html>

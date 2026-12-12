@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuinen Van Langendonck | Tuinontwerp, aanleg en onderhoud</title>
+<meta name="description" content="Tuinen Van Langendonck in Boortmeerbeek. Een tuin die met de seizoenen meegroeit. Conceptwebsite, geen officiële site.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#f4f1e6;color:#17301f;line-height:1.65;padding-bottom:76px}
+a{color:inherit}h1,h2,h3{line-height:1.15;margin:.2em 0 .5em}h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.02em}h2{font-size:clamp(1.7rem,4vw,2.6rem)}p{margin:.6em 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}.narrow{max-width:780px}.muted{opacity:.78}
+.topbar{position:sticky;top:0;z-index:20;background:#17301f;color:#f4f1e6;box-shadow:0 2px 18px rgba(0,0,0,.25)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:1.05rem;text-decoration:none}.nav{display:flex;gap:16px;font-size:.95rem}.nav a{text-decoration:none;opacity:.9}.nav a:hover{opacity:1;text-decoration:underline}
+@media(max-width:720px){.nav{display:none}}
+.hero{background:#17301f;color:#f4f1e6;background-image:radial-gradient(ellipse 46px 20px at 20% 30%,#7fb0692e 60%,transparent 61%),radial-gradient(ellipse 40px 18px at 82% 68%,#7fb06926 60%,transparent 61%);background-size:260px 220px;padding:64px 0 72px;text-align:center}
+.hero .wrap{display:grid;gap:28px;align-items:center;grid-template-columns:1.25fr .75fr}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:#7fb069;font-weight:800}
+.tagline{font-size:clamp(1.25rem,3vw,1.7rem);color:#7fb069;font-weight:700}
+.badge{display:inline-block;background:#7fb069;color:#17301f;font-weight:800;padding:7px 14px;border-radius:999px;margin:14px 0}
+.hero-art{background:#22452c;border:2px solid #7fb06966;border-radius:28px;padding:28px;text-align:center}
+.hero-art svg{width:min(220px,60vw);height:auto}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;justify-content:center}
+.btn{display:inline-block;padding:13px 22px;border-radius:28px;font-weight:800;text-decoration:none;border:2px solid #7fb069}
+.btn.primary{background:#7fb069;color:#17301f}.btn.ghost{color:#f4f1e6;background:transparent}
+.proof{background:#7fb069;color:#17301f}.proof ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 22px;font-weight:700}
+.proof li::before{content:"✓ ";font-weight:900}
+.section{padding:64px 0}.section.alt{background:#ffffff88}.section.dark{background:#17301f;color:#f4f1e6}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.chip{border:2px solid #7fb069;background:transparent;color:#17301f;padding:8px 16px;border-radius:999px;font-weight:800;cursor:pointer;font:inherit}
+.chip.active{background:#7fb069;color:#17301f}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #7fb06955;border-top:6px solid #7fb069;border-radius:28px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.card.hidden{display:none}.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#e9c46a}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:start}@media(max-width:820px){.two{grid-template-columns:1fr}}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:16px}.steps li{display:flex;gap:16px;background:#fff;border-radius:28px;padding:18px;border:1px solid #7fb06944}
+.num{flex:0 0 42px;height:42px;border-radius:50%;background:#7fb069;color:#17301f;display:grid;place-items:center;font-weight:900;font-size:1.15rem}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.review{background:#22452c;color:#f4f1e6;border-radius:28px;padding:24px}
+.stars{color:#7fb069;letter-spacing:.2em;font-size:1.1rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:28px;overflow:hidden}th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #7fb06933}th{width:38%}
+.contact-card{background:#17301f;color:#f4f1e6;border-radius:28px;padding:28px}.contact-card a{color:#7fb069;font-weight:800}
+.note{background:#fff3cd;color:#5c4a12;border-left:6px solid #7fb069;padding:16px 18px;border-radius:8px;margin-top:20px}
+details{background:#fff;border:1px solid #7fb06955;border-radius:28px;padding:16px 20px;margin:12px 0}summary{font-weight:800;cursor:pointer}
+.checklist{display:grid;gap:10px;margin:20px 0}.check{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #7fb06944;border-radius:28px;padding:14px 16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:#e9c46a;margin-top:3px}.check.done span{text-decoration:line-through;opacity:.6}
+.progress{height:14px;background:#0002;border-radius:999px;overflow:hidden}.progress div{height:100%;width:0;background:#7fb069;transition:width .3s}
+.calc{background:#fff;border:2px solid #7fb069;border-radius:28px;padding:28px}.calc label{display:block;margin:14px 0;font-weight:700}
+.calc input{display:block;width:100%;padding:12px;margin-top:6px;border:2px solid #7fb06988;border-radius:10px;font:inherit}
+.calc-out{background:#f4f1e6;border-left:6px solid #7fb069;padding:14px 16px;font-weight:700}
+footer{background:#17301f;color:#f4f1e6;padding:38px 0 46px;font-size:.95rem}footer .concept{opacity:.75;font-size:.88rem;border-top:1px solid #7fb06955;padding-top:16px;margin-top:18px}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#17301f;color:#f4f1e6;display:flex;gap:10px;padding:12px 16px;box-shadow:0 -4px 20px rgba(0,0,0,.3)}
+.sticky-cta a{flex:1;text-align:center;padding:13px;border-radius:28px;font-weight:900;text-decoration:none}
+.sticky-cta .call{background:#7fb069;color:#17301f}.sticky-cta .route{border:2px solid #7fb069;color:#f4f1e6}
+@media(min-width:900px){.sticky-cta{left:auto;right:22px;bottom:22px;border-radius:28px;width:380px}body{padding-bottom:0}}
+
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.card,.review,.steps li{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover,.review:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.sticky-cta,.chips{display:none!important}body{padding:0}.hero{padding:24px 0}.section{padding:24px 0}}
+.visit p{font-size:1.06rem}.visit .lead{font-size:1.18rem;font-weight:600}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><a class="brand" href="#top">Tuinen Van Langendonck</a><nav class="nav"><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#uren">Uren en contact</a><a href="#faq">Vragen</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div>
+<p class="eyebrow">Tuinontwerp, aanleg en onderhoud</p>
+<h1>Tuinen Van Langendonck</h1>
+<p class="tagline">Een tuin die met de seizoenen meegroeit.</p>
+<p>Ontwerp, aanleg en onderhoud van privetuinen vanuit Boortmeerbeek. Met bijzondere aandacht voor hagen, snoeivormen en boomverzorging, en nazorg voor eigen projecten.</p>
+<span class="badge">Lokaal vakwerk uit Boortmeerbeek</span>
+<div class="btns"><a class="btn primary" href="tel:+32497422246">Bel +32 497 42 22 46</a><a class="btn ghost" href="#aanbod">Bekijk het aanbod</a></div>
+</div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 120 110" role="img"><path d="M60 10 C90 30 95 65 60 95 C25 65 30 30 60 10Z" fill="#7fb069"/><path d="M60 20 L60 90" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M60 45 L80 35 M60 65 L42 55" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><p><strong>Boortmeerbeek</strong><br>Pontstraat 17, 3190 Boortmeerbeek</p></div></div></section>
+<section class="proof"><div class="wrap"><ul><li>Ontwerp, aanleg en onderhoud onder een dak</li><li>Specialisatie in hagen en snoeivormen</li><li>Boomverzorging</li><li>Nazorg van eigen projecten</li></ul></div></section>
+<section class="section" id="aanbod"><div class="wrap">
+<h2>Van eerste schets tot jaarlijkse snoei</h2><p class="narrow">Volgens het profiel op tuinaannemer.be en offerteplatformen. Kies een fase om te zien wat erbij komt kijken.</p>
+<div class="chips" role="group" aria-label="Filter het aanbod"><button class="chip active" data-filter="alles">Alles</button><button class="chip" data-filter="ontwerp">Ontwerp</button><button class="chip" data-filter="aanleg">Aanleg</button><button class="chip" data-filter="onderhoud">Onderhoud</button></div>
+<div class="grid" id="cards"><article class="card" data-cat="ontwerp"><span class="tag">ontwerp</span><h3>Tuinontwerp</h3><p>Een plan dat past bij je woning, lichtinval en manier van leven in de tuin. Van beplantingsplan tot indeling van terras en paden.</p></article><article class="card" data-cat="aanleg"><span class="tag">aanleg</span><h3>Aanleg nieuwe tuin</h3><p>Van grondwerk en beplanting tot gazon en afwerking. Een nieuwe tuin in een keer goed aangelegd.</p></article><article class="card" data-cat="aanleg"><span class="tag">aanleg</span><h3>Renovatie bestaande tuin</h3><p>Een bestaande tuin opfrissen, herindelen of deels opnieuw aanleggen, met behoud van wat al mooi is.</p></article><article class="card" data-cat="aanleg"><span class="tag">aanleg</span><h3>Klinkerwerken</h3><p>Terrassen, paden en opritten in klinkers, volgens offerteplatformen een van de aangeboden werken.</p></article><article class="card" data-cat="aanleg"><span class="tag">aanleg</span><h3>Kunstgras en boomschors</h3><p>Onderhoudsarme oplossingen waar die passen, vermeld in de specialiteitenlijst online.</p></article><article class="card" data-cat="aanleg"><span class="tag">aanleg</span><h3>Beregening</h3><p>Aanleg van een beregeningsinstallatie zodat jonge beplanting en gazon de zomer doorkomen.</p></article><article class="card" data-cat="onderhoud"><span class="tag">onderhoud</span><h3>Hagen en snoeivormen</h3><p>Expliciete specialisatie: strakke hagen, vormsnoei en het in model houden van struiken en kleine bomen.</p></article><article class="card" data-cat="onderhoud"><span class="tag">onderhoud</span><h3>Boomverzorging</h3><p>Snoeien en verzorgen van bomen, vermeld als uitvoerende specialisatie.</p></article><article class="card" data-cat="onderhoud"><span class="tag">onderhoud</span><h3>Onderhoud en nazorg</h3><p>Algemene nazorg van eigen projecten, zodat een aangelegde tuin ook jaren later nog klopt.</p></article><article class="card" data-cat="onderhoud"><span class="tag">onderhoud</span><h3>Vijveronderhoud</h3><p>Onderhoud van vijvers wordt online als specialiteit vermeld. Te bevestigen of dit nog aangeboden wordt.</p></article></div>
+<p class="note"><strong>Te bevestigen:</strong> Let op: online circuleren twee telefoonnummers, 0497 42 22 46 en 0473 60 20 36, en twee schrijfwijzen van de naam, Van Langendonck en Vanlangendonck. Te bevestigen welke correct zijn. Werkgebied en tarieven zijn niet publiek bevestigd.</p>
+</div></section>
+<section class="section alt" id="over"><div class="wrap two"><div>
+<h2>Privetuinen, persoonlijk aangepakt</h2><p>Tuinen Van Langendonck, met Manu Vanlangendonck als contactpersoon volgens tuinaannemer.be, richt zich op ontwerp, aanleg en onderhoud van alle privetuinen. Geen grote aannemer met anonieme ploegen, maar een vakman die je tuin kent.</p><p>De kracht zit in de combinatie: wie de tuin ontwerpt en aanlegt, verzorgt nadien ook de nazorg. Hagen en snoeivormen en boomverzorging worden als expertise naar voren geschoven. Dat is precies waar veel tuinen na enkele jaren op vastlopen.</p>
+</div><div><h2>Zo werkt het</h2><ol class="steps"><li><span class="num">1</span><div><h3>Kennismaking in de tuin</h3><p>Bespreek wensen, licht, privacy en onderhoud dat je zelf wilt doen.</p></div></li><li><span class="num">2</span><div><h3>Ontwerp en offerte</h3><p>Een plan met beplanting en materialen, met een duidelijke prijsopgave. Te bevestigen hoe dit exact verloopt.</p></div></li><li><span class="num">3</span><div><h3>Aanleg</h3><p>Grondwerk, verharding, beplanting en gazon in de juiste volgorde en het juiste seizoen.</p></div></li><li><span class="num">4</span><div><h3>Nazorg</h3><p>Snoei op het juiste moment en opvolging van jonge beplanting.</p></div></li></ol></div></div></section>
+
+<section class="section" id="checklist"><div class="wrap narrow">
+<h2>Bereid je tuinaanvraag voor</h2><p>Vink aan wat je al hebt klaarliggen. Hoe concreter je aanvraag, hoe gerichter het advies.</p>
+<div class="checklist"><label class="check"><input type="checkbox" class="chk"> <span>Foto&#x27;s van de tuin vanuit verschillende hoeken</span></label><label class="check"><input type="checkbox" class="chk"> <span>Afmetingen of een eenvoudig grondplan</span></label><label class="check"><input type="checkbox" class="chk"> <span>Wensenlijst: terras, gazon, privacy, schaduw</span></label><label class="check"><input type="checkbox" class="chk"> <span>Planten of bomen die moeten blijven</span></label><label class="check"><input type="checkbox" class="chk"> <span>Budgetindicatie in gedachten</span></label><label class="check"><input type="checkbox" class="chk"> <span>Gewenste timing of seizoen</span></label><label class="check"><input type="checkbox" class="chk"> <span>Onderhoud dat ik zelf wil blijven doen</span></label></div>
+<div class="progress" aria-hidden="true"><div id="bar"></div></div>
+<p id="checkstatus" class="muted">Nog niets aangevinkt.</p>
+</div></section>
+<section class="section dark" id="reviews"><div class="wrap">
+<h2>Waar klanten op letten</h2>
+<p class="muted">Samengevat uit publieke beoordelingen en vermeldingen. Geen letterlijke citaten, wel de thema's die terugkomen.</p>
+<div class="reviews"><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Vakmanschap in snoei</h3><p>Hagen en snoeivormen zijn de uitgesproken expertise, dat schept verwachtingen die een portfolio kan waarmaken.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Een aanspreekpunt</h3><p>Ontwerp, aanleg en onderhoud bij dezelfde persoon voorkomt misverstanden.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Foto&#x27;s zeggen meer</h3><p>Op offerteplatformen wordt gevraagd foto&#x27;s van je tuin mee te sturen. Een eigen site met realisaties zou dat overbodig maken.</p></article></div>
+</div></section>
+<section class="section" id="dagplanner"><div class="wrap narrow">
+<h2>Plan je moment</h2>
+<p>Kies een dag en zie meteen wat er die dag geldt volgens de publieke vermeldingen. Vandaag wordt automatisch aangeduid. Feestdagen en verlof kunnen afwijken, bel bij twijfel even naar de zaak.</p>
+<div class="chips" id="daychips" role="group" aria-label="Kies een dag"></div>
+<div class="calc"><p class="calc-out" id="dayout">Kies een dag hierboven.</p></div>
+</div></section>
+<section class="section" id="uren"><div class="wrap two"><div>
+<h2>Openingsuren</h2><p class="muted">Uren volgens publieke gidsen en vermeldingen. Feestdagen, verlof en uitzonderingen zijn te bevestigen.</p>
+<table><tr><th>Maandag</th><td>Op afspraak</td></tr><tr><th>Dinsdag</th><td>Op afspraak</td></tr><tr><th>Woensdag</th><td>Op afspraak</td></tr><tr><th>Donderdag</th><td>Op afspraak</td></tr><tr><th>Vrijdag</th><td>Op afspraak</td></tr><tr><th>Zaterdag</th><td>Te bevestigen</td></tr><tr><th>Zondag</th><td>Gesloten, te bevestigen</td></tr></table>
+</div><div class="contact-card">
+<h2>Contact en route</h2>
+<p><strong>Tuinen Van Langendonck</strong><br>Pontstraat 17, 3190 Boortmeerbeek</p>
+<p>Telefoon: <a href="tel:+32497422246">+32 497 42 22 46</a></p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Tuinen+Van+Langendonck+Pontstraat+17,+3190+Boortmeerbeek" target="_blank" rel="noopener">Route plannen via Google Maps</a></p>
+<p>Bel gerust voor vragen over aanbod, uren of afspraken. Zo krijg je meteen het juiste antwoord van de zaak zelf.</p>
+</div></div></section>
+<section class="section alt visit" id="visit-sectie"><div class="wrap narrow">
+<h2>Een tuinproject rustig opstarten</h2><p class="lead">Een tuin laten ontwerpen en aanleggen is geen impulsaankoop. Het begint met een gesprek in je eigen tuin, waar licht, grond, privacy en je manier van leven samenkomen. Tuinen Van Langendonck richt zich op privetuinen en combineert ontwerp, aanleg en onderhoud, zodat de persoon die je tuin tekent ook weet hoe hij over vijf jaar gesnoeid moet worden.</p><p>Bereid dat eerste gesprek goed voor met foto&#x27;s, afmetingen en een eerlijke wensenlijst. Vertel ook wat je zelf wilt blijven doen en wat je liever uitbesteedt. Hagen en snoeivormen vragen vakkennis en timing, boomverzorging vraagt ervaring. Wie dat vanaf het ontwerp mee inplant, voorkomt dat een mooie tuin na enkele jaren dichtgroeit of uit vorm raakt.</p>
+<p>Wil je zeker zijn van actuele uren, aanbod of mogelijkheden, bel dan rechtstreeks naar de zaak. Zo krijg je het antwoord van de mensen zelf en niet van een verouderde gidsvermelding. Deze conceptpagina toont hoe die informatie er op een eigen website uit kan zien: duidelijk, actueel en op een vaste plek, zodat klanten niet langer hoeven te zoeken tussen tegenstrijdige vermeldingen.</p>
+</div></section>
+<section class="section" id="extra-sectie"><div class="wrap">
+<h2>De tuin door de seizoenen</h2><p class="narrow">Een goede tuin vraagt elk seizoen iets anders. Dit overzicht helpt je plannen, van snoei tot aanplant.</p>
+<div class="grid"><article class="card"><h3>Voorjaar: starten en planten</h3><p>Het voorjaar is het moment om beplanting aan te vullen, gazons te herstellen en de tuin klaar te maken voor de zomer. Wie in het voorjaar wil aanleggen, plant het ontwerp best in de winter al in, zodat er op tijd gestart kan worden.</p></article><article class="card"><h3>Zomer: water en vorm</h3><p>Jonge beplanting heeft in droge zomers water nodig, een beregeningsinstallatie kan dat werk overnemen. Hagen worden in de zomer in model gehouden, met aandacht voor broedende vogels en de juiste snoeiperiode per soort.</p></article><article class="card"><h3>Najaar: planten en voorbereiden</h3><p>Het najaar is ideaal om bomen, struiken en hagen te planten, de grond is nog warm en vochtig. Ook het moment om de tuin winterklaar te maken en snoeiwerk in te plannen.</p></article><article class="card"><h3>Winter: ontwerp en structuur</h3><p>In de winter zie je de structuur van je tuin het best. Perfect moment voor een ontwerpgesprek, vormsnoei van bladverliezende soorten en boomverzorging waar dat nodig is.</p></article></div>
+<h2 style="margin-top:48px">Sfeer in beeld</h2>
+<div class="reviews"><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Strakke haag als groene muur rond de tuin.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Snoeivormen die de tuin structuur geven, ook in de winter.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Een terras dat overloopt in beplanting en gazon.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article></div>
+<h2 style="margin-top:48px">Goed om te weten</h2>
+<div class="card"><ul><li>Ontwerp, aanleg en onderhoud van privetuinen.</li><li>Specialisatie in hagen, snoeivormen en boomverzorging.</li><li>Nazorg van eigen projecten.</li><li>Twee telefoonnummers online, te bevestigen welk actueel is.</li><li>Werkgebied en tarieven niet publiek bevestigd.</li><li>Foto&#x27;s van je tuin helpen bij een gerichte aanvraag.</li></ul></div>
+</div></section>
+<section class="section alt" id="faq"><div class="wrap narrow">
+<h2>Veelgestelde vragen</h2><details><summary>In welke regio werken jullie?</summary><p>De vestiging is in Boortmeerbeek. Het exacte werkgebied is niet publiek bevestigd, vraag het gerust na bij je aanvraag.</p></details><details><summary>Doen jullie ook enkel onderhoud?</summary><p>Nazorg van eigen projecten en snoeiwerken worden vermeld. Of onderhoud van tuinen van anderen wordt aangenomen, is te bevestigen.</p></details><details><summary>Wanneer is het beste moment om te planten?</summary><p>Dat hangt af van de beplanting. Voorjaar en najaar zijn vaak ideaal, maar een goed plan houdt rekening met je hele tuin.</p></details><details><summary>Hoe vraag ik een offerte aan?</summary><p>Bel of mail met een korte beschrijving en foto&#x27;s van je tuin. Zo kan er gericht advies gegeven worden.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><strong>Tuinen Van Langendonck</strong> · Pontstraat 17, 3190 Boortmeerbeek · <a href="tel:+32497422246">+32 497 42 22 46</a></p>
+<p class="concept">Conceptwebsite en voorbeeldontwerp. Dit is niet de officiële website van Tuinen Van Langendonck. Gegevens zijn samengesteld uit publieke bronnen en moeten door de zaak bevestigd worden voor publicatie. Er kan via deze pagina niets besteld of geboekt worden.</p>
+</div></footer>
+<div class="sticky-cta"><a class="call" href="tel:+32497422246">Bel nu</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Tuinen+Van+Langendonck+Pontstraat+17,+3190+Boortmeerbeek" target="_blank" rel="noopener">Route</a></div>
+<script>
+document.querySelectorAll('.chip').forEach(function(btn){btn.addEventListener('click',function(){
+document.querySelectorAll('.chip').forEach(function(b){b.classList.remove('active');});
+btn.classList.add('active');var f=btn.getAttribute('data-filter');
+document.querySelectorAll('#cards .card').forEach(function(card){
+card.classList.toggle('hidden', f!=='alles' && card.getAttribute('data-cat')!==f);});});});
+var boxes=document.querySelectorAll('.chk');
+function updateChecks(){var done=0;boxes.forEach(function(b){b.closest('.check').classList.toggle('done',b.checked);if(b.checked)done++;});
+document.getElementById('bar').style.width=(boxes.length?Math.round(done/boxes.length*100):0)+'%';
+document.getElementById('checkstatus').textContent=done===0?'Nog niets aangevinkt.':(done===boxes.length?'Alles aangevinkt. Je bent er klaar voor.':done+' van '+boxes.length+' aangevinkt.');}
+boxes.forEach(function(b){b.addEventListener('change',updateChecks);});
+
+if(typeof calc==='function'){document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc);});calc();}
+
+(function(){var rows=document.querySelectorAll('#uren table tr');var chips=document.getElementById('daychips');var out=document.getElementById('dayout');if(!rows.length||!chips)return;
+var today=(new Date().getDay()+6)%7;
+rows.forEach(function(row,i){var day=row.querySelector('th').textContent;var hrs=row.querySelector('td').textContent;
+var b=document.createElement('button');b.className='chip'+(i===today?' active':'');b.textContent=day+(i===today?' (vandaag)':'');
+b.addEventListener('click',function(){chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});b.classList.add('active');
+out.textContent=day+': '+hrs+'. Controleer rond feestdagen altijd even telefonisch of dit klopt.';});
+chips.appendChild(b);if(i===today){out.textContent='Vandaag, '+day.toLowerCase()+': '+hrs+'. Controleer rond feestdagen altijd even telefonisch of dit klopt.';}});})();
+</script>
+</body>
+</html>

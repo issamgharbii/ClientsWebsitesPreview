@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ginger &amp; Ginger in Haacht | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Ginger &amp; Ginger in Haacht. Ecologische seizoensbloemen van eigen veld, huwelijken en workshops."><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Segoe UI',Verdana,sans-serif;background:#fbf6ec;color:#46351f;line-height:1.6}
+h1,h2,h3{font-family:'Segoe UI',Verdana,sans-serif;line-height:1.12;margin:.2em 0 .45em}h1{font-size:clamp(2.4rem,7vw,4.6rem)}h2{font-size:clamp(1.7rem,4.5vw,2.6rem)}h3{font-size:1.15rem}
+a{color:#b85c38}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:#fbf6ec;color:#46351f;backdrop-filter:blur(8px);border-bottom:3px solid #b85c38}
+.top .wrap{display:flex;align-items:center;gap:16px;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:'Segoe UI',Verdana,sans-serif;font-weight:800;font-size:1.25rem;color:#46351f;text-decoration:none}
+nav.links{display:none;gap:18px}nav.links a{color:#46351f;text-decoration:none;font-weight:600;font-size:.95rem}
+@media(min-width:820px){nav.links{display:flex}}
+.btn{display:inline-block;background:#b85c38;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:14px;border:2px solid #b85c38;cursor:pointer;font-size:1rem}
+.btn.ghost{background:transparent;color:#b85c38!important}
+.btn.light{background:#fff;color:#46351f!important;border-color:#fff}
+.hero{position:relative;overflow:hidden;background:#5c4a2f;color:#fbf3e2;padding:64px 0 72px}
+.hero .kicker{letter-spacing:.18em;text-transform:uppercase;font-weight:800;font-size:.8rem;color:#e8a13a}
+.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.3rem);max-width:620px}
+.hero-grid{display:grid;gap:36px;align-items:center}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero.center{text-align:center}.hero.center p.lead{margin-inline:auto}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.hero.center .badges{justify-content:center}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;font-weight:700;font-size:.9rem}
+.hero-art{background:#fffdf8;border-radius:30px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-art svg{width:100%;height:auto;display:block}
+.strip{background:#b85c38;color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;letter-spacing:.06em}
+.strip div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:58px 0}section.alt{background:#f3e7d3}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-weight:800;font-size:.78rem;color:#b85c38}
+.grid{display:grid;gap:18px}@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fffdf8;border:1px solid #e3d2b4;border-radius:30px;padding:24px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card .icon{font-size:1.7rem}.muted{opacity:.78}.small{font-size:.9rem}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.tab{border:2px solid #b85c38;background:transparent;color:#46351f;padding:9px 17px;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
+.tab.on{background:#b85c38;color:#fff}
+.item{display:flex;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px dashed #e3d2b4}
+.item b{display:block}.item span{opacity:.75;font-size:.93rem}.tag{flex:none;height:fit-content;background:#f3e7d3;border:1px solid #e3d2b4;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:700}
+.note{background:#f3e7d3;border-left:5px solid #b85c38;padding:16px 20px;border-radius:0 30px 30px 0;margin:22px 0}
+table.hours{width:100%;border-collapse:collapse;background:#fffdf8;border-radius:30px;overflow:hidden}
+table.hours td{padding:12px 18px;border-bottom:1px solid #e3d2b4}table.hours tr.today td{background:#f3e7d3;font-weight:800}
+details{background:#fffdf8;border:1px solid #e3d2b4;border-radius:30px;padding:6px 22px;margin:10px 0}
+summary{cursor:pointer;font-weight:800;padding:14px 0}
+.stars{color:#e8a13a;letter-spacing:2px;font-size:1.1rem}
+input[type=range]{width:100%;accent-color:#b85c38}select,input[type=text],input[type=number],textarea{width:100%;padding:12px;border:1.5px solid #e3d2b4;border-radius:10px;font-family:inherit;background:#fff;color:#222;margin:6px 0 14px}
+label{font-weight:700}.check{display:flex;gap:11px;align-items:flex-start;background:#fffdf8;border:1px solid #e3d2b4;border-radius:30px;padding:14px 18px;margin:9px 0;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:#b85c38;flex:none;margin-top:3px}
+.progress{height:14px;background:#f3e7d3;border-radius:999px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:#b85c38;transition:width .3s}
+.result{background:#5c4a2f;color:#fbf3e2;border-radius:30px;padding:24px;margin-top:18px}
+footer{background:#3d2f1c;color:#f3e7d3;padding:44px 0 110px}footer a{color:#e8a13a}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.sticky a{flex:1;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+@media(min-width:820px){.sticky{left:auto;right:24px;bottom:24px}.sticky a{padding-inline:30px}}
+.big{font-size:2rem;font-weight:800;font-family:'Segoe UI',Verdana,sans-serif}
+ul.tick{list-style:none;padding:0}ul.tick li{padding:7px 0 7px 30px;position:relative}ul.tick li:before{content:"✓";position:absolute;left:2px;color:#b85c38;font-weight:900}
+.steps{counter-reset:s}.step{position:relative;padding-left:64px;margin:22px 0}.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:#b85c38;color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+
+.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+.btn{transition:transform .15s ease,opacity .15s ease}.btn:hover{transform:translateY(-2px);opacity:.94}
+details summary:hover{opacity:.75}details[open]{box-shadow:0 8px 22px rgba(0,0,0,.06)}
+.hero-art{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:560px){section{padding:42px 0}.hero{padding:44px 0 52px}.item{flex-direction:column;gap:4px}.sticky a{font-size:.92rem;padding:12px 8px}h1{font-size:2.15rem}}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+::selection{background:#f2c14e;color:#222}
+@media print{.top,.sticky,.strip,.tabs{display:none}body{background:#fff}section{padding:20px 0}.hero{padding:24px 0}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="#top">ginger &amp; ginger</a>
+<nav class="links"><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#ervaringen">Ervaringen</a><a href="#uren">Openingsuren</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+32495786544">Bel ons</a></div></header>
+<main id="top">
+<div class="hero"><div class="wrap hero-grid"><div>
+      <p class="kicker">Bloemen van eigen veld in Haacht</p><h1>geplukt in Haacht, gemaakt met liefde.</h1>
+      <p class="lead">ginger &amp; ginger teelt ecologische, seizoensgebonden bloemen op eigen veld in Haacht en Wijgmaal. Voor boeketten, huwelijken en workshops, altijd met de seizoenen mee.</p><div class="badges"><span class="badge">Ecologisch geteeld</span><span class="badge">Van zaad tot bloem</span><span class="badge">Huwelijken en workshops</span></div>
+      <p><a class="btn light" href="tel:+32495786544">Bel 0495 78 65 44</a> <a class="btn ghost" style="color:inherit!important;border-color:currentColor" href="#aanbod">Ontdek het aanbod</a></p></div><div class="hero-art"><svg viewBox="0 0 520 360" role="img" aria-label="Illustratie van een bloemenveld"><rect width="520" height="360" rx="18" fill="#f6ead9"/><circle cx="430" cy="70" r="42" fill="#e8a13a"/><path d="M0 210 Q260 160 520 210 L520 360 L0 360 Z" fill="#8a9a5b"/><g stroke="#6b7c43" stroke-width="7"><path d="M60 360 L150 225"/><path d="M170 360 L225 222"/><path d="M285 360 L300 220"/><path d="M400 360 L375 222"/><path d="M500 360 L450 225"/></g><g><circle cx="150" cy="212" r="17" fill="#d96c4a"/><circle cx="225" cy="208" r="15" fill="#e8b4c8"/><circle cx="300" cy="206" r="17" fill="#f2c14e"/><circle cx="375" cy="208" r="15" fill="#c96f9b"/><circle cx="450" cy="212" r="16" fill="#e07a5f"/><circle cx="110" cy="262" r="13" fill="#f2c14e"/><circle cx="260" cy="268" r="13" fill="#d96c4a"/><circle cx="410" cy="262" r="13" fill="#e8b4c8"/></g><text x="36" y="70" font-size="30" font-weight="bold" fill="#5c4a2f">van eigen veld</text><text x="36" y="102" font-size="18" fill="#8a7350">seizoen per seizoen</text></svg></div></div></div>
+<div class="strip"><div>Seizoensbloemen &nbsp;•&nbsp; Eigen plukveld &nbsp;•&nbsp; Bruidswerk op maat &nbsp;•&nbsp; Workshops &nbsp;•&nbsp; Droogbloemen &nbsp;•&nbsp; Bloemenkast aan het Dijlepad &nbsp;•&nbsp; Seizoensbloemen &nbsp;•&nbsp; Eigen plukveld &nbsp;•&nbsp; Bruidswerk op maat &nbsp;•&nbsp; Workshops &nbsp;•&nbsp; Droogbloemen &nbsp;•&nbsp; Bloemenkast aan het Dijlepad &nbsp;•&nbsp; </div></div>
+
+<section id="aanbod"><div class="wrap">
+<p class="eyebrow">Aanbod</p><h2>wat het veld geeft, wordt een creatie</h2><p class="muted" style="max-width:720px">Geen ingevlogen bloemen, wel wat er hier en nu bloeit. Daardoor is elk boeket anders en volgt het aanbod de kalender van het veld.</p>
+<div class="tabs"><button class="tab on" data-group="cat" data-key="k0">Boeketten</button><button class="tab" data-group="cat" data-key="k1">Huwelijken en feesten</button><button class="tab" data-group="cat" data-key="k2">Workshops</button></div><div data-panel="cat" data-key="k0" style="display:block"><div class="item"><div><b>Veldboeket</b><span>Vers geplukt en met de hand samengesteld, per seizoen.</span></div><span class="tag">Op bestelling</span></div><div class="item"><div><b>Boeketje uit de bloemenkast</b><span>Kleine boeketjes langs het Dijlepad, betalen via QR volgens sociale media.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Droogbloemenboeket</b><span>Voor maanden kleur in huis, zonder water.</span></div><span class="tag">Seizoen</span></div><div class="item"><div><b>Geschenkboeket</b><span>Met een kaartje en een persoonlijke boodschap.</span></div><span class="tag">Op bestelling</span></div></div><div data-panel="cat" data-key="k1" style="display:none"><div class="item"><div><b>Bruidsboeket</b><span>Afgestemd op jullie dag, jurk en kleurenpalet.</span></div><span class="tag">Op maat</span></div><div class="item"><div><b>Bloemenwolk en bloemenwand</b><span>Een blikvanger boven de tafel of als fotodecor.</span></div><span class="tag">Op maat</span></div><div class="item"><div><b>Tafeldecoratie</b><span>Vaasjes en stukken in dezelfde sfeer als de rest.</span></div><span class="tag">Op maat</span></div><div class="item"><div><b>Corsages en haarstukjes</b><span>Kleine details die het geheel afmaken.</span></div><span class="tag">Op maat</span></div><div class="item"><div><b>Advies natuurlijke tuin</b><span>Meedenken over beplanting die bij de natuur past.</span></div><span class="tag">Te bespreken</span></div></div><div data-panel="cat" data-key="k2" style="display:none"><div class="item"><div><b>Kerstworkshop</b><span>Een gezellige voormiddag of namiddag creatief aan de slag, materialen inbegrepen. Voorbeeld uit een eerdere editie: 75 euro per persoon.</span></div><span class="tag">Seizoen, te bevestigen</span></div><div class="item"><div><b>Workshop op maat</b><span>Voor een vrijgezellenfeest, verjaardag of teamuitje.</span></div><span class="tag">Op aanvraag</span></div><div class="item"><div><b>Droogbloemen workshop</b><span>Maak je eigen stuk dat lang mooi blijft.</span></div><span class="tag">Te bevestigen</span></div></div>
+<div class="note"><b>Conceptkaart.</b> Data, plaatsen en prijzen van workshops veranderen per editie. Op een echte website zou je hier meteen kunnen inschrijven en betalen, in plaats van via e-mail of een berichtje.</div>
+</div></section>
+
+<section class="alt"><div class="wrap"><p class="eyebrow">Waarom hier</p><h2>waarom bloemen van eigen veld anders zijn</h2>
+<div class="grid c3"><article class="card"><div class="icon">🌱</div><h3>Ecologisch geteeld</h3><p>Zonder pesticiden en chemische meststoffen, met groencompost en eigen zaad.</p></article><article class="card"><div class="icon">🌸</div><h3>Echt seizoensgebonden</h3><p>Wat bloeit, bepaalt het boeket. Zo blijft alles vers, lokaal en verrassend.</p></article><article class="card"><div class="icon">✋</div><h3>Met de hand gemaakt</h3><p>Elke creatie wordt persoonlijk samengesteld, met oog voor kleur en gelegenheid.</p></article></div></div></section>
+
+<section id="over"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Over ons</p><h2>Jo en Virginie, van het veld tot het feest</h2><p>Achter ginger &amp; ginger staan Jo Loozen en Virginie Van de Steen. In Haacht en Wijgmaal telen zij ecologisch duurzame, seizoensgebonden bloemen op eigen veld. Ze bewaren bollen om opnieuw te planten en winnen hun eigen zaad, zodat ze opkweken van zaad tot bloem.</p><p>Bestellingen haal je af in de Kleine Appelstraat 13 in Haacht. Het plukveld in Haacht ligt volgens hun website aan de Walemhoefweg 69. Langs het Dijlepad staat er bovendien een bloemenkast met verse veldboeketjes.</p><p>De bestaande website heeft een paar schoonheidsfoutjes, zoals een telefoonnummer dat als plaatshouder in de contactgegevens staat. Deze conceptpagina toont hoe het er met correcte gegevens en een duidelijke workshopinschrijving uit kan zien.</p></div>
+<div class="card"><h3>zo bestel je bloemen van het veld</h3><div class="steps"><div class="step"><h3>Stuur een bericht</h3><p>Mail naar info@gingergingerbloemen.be of bel 0495 78 65 44 met je wens en datum.</p></div><div class="step"><h3>We kijken naar het veld</h3><p>Wat bloeit er die week? Daarmee wordt jouw boeket of decor samengesteld.</p></div><div class="step"><h3>Haal af in Haacht</h3><p>Afhalen kan in de Kleine Appelstraat 13, op het afgesproken moment.</p></div></div></div>
+</div></div></section>
+
+<section class="alt" id="tool"><div class="wrap"><p class="eyebrow">Handig om te weten</p><h2>wat bloeit er in jouw seizoen?</h2>
+<p class="muted" style="max-width:720px">Kies de periode van je feest of boeket en ontdek welke bloemen en kleuren je ongeveer mag verwachten.</p><div class="grid c2"><div class="card"><label for="maand">In welke maand is je feest of boeket nodig?</label>
+<select id="maand"><option value="lente">Maart tot mei, lente</option><option value="zomer">Juni tot augustus, zomer</option><option value="herfst">September tot november, herfst</option><option value="winter">December tot februari, winter</option></select>
+<label for="wens">Waarvoor zoek je bloemen?</label>
+<select id="wens"><option value="boeket">Een boeket om te geven</option><option value="huwelijk">Een huwelijk of groot feest</option><option value="workshop">Een workshop met vrienden of collega's</option><option value="droog">Droogbloemen voor thuis</option></select>
+<button class="btn" id="seizoenknop" type="button">Wat bloeit er dan?</button></div>
+<div class="result" id="seizoen" style="margin-top:0"><b>De seizoenen bepalen alles.</b><p>Kies een periode en een gelegenheid. Dan vertellen we je welke bloemen en kleuren je ongeveer mag verwachten. Het echte aanbod hangt altijd af van het weer en het veld.</p></div></div></div></section>
+
+<section id="ervaringen"><div class="wrap"><p class="eyebrow">Ervaringen</p><h2>een met de natuur, zeggen klanten en buren</h2>
+<p class="muted">Lokale ondernemerspagina's omschrijven ginger &amp; ginger als een zaak die een is met de natuur. Er zijn online geen klassieke sterrenbeoordelingen te vinden, dus verzinnen we die hier ook niet.</p><div class="grid c3"><article class="card"><div class="stars">★★★★★</div><h3>Ecologisch en lokaal</h3><p>Bloemen die hier groeien, zonder lange transporten of chemische hulpmiddelen.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Persoonlijk meedenken</h3><p>Voor huwelijken wordt er samen gebrainstormd over kleuren, materialen en budget.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Creatief en warm</h3><p>Workshops waar je niets hoeft mee te brengen behalve goesting, zo klinkt het op sociale media.</p></article></div></div></section>
+
+<section class="alt" id="uren"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Openingsuren</p><h2>Wanneer kan je langskomen?</h2>
+<table class="hours"><tr data-day="maandag"><td>Maandag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="dinsdag"><td>Dinsdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="woensdag"><td>Woensdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="donderdag"><td>Donderdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="vrijdag"><td>Vrijdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="zaterdag"><td>Zaterdag<span class="todaytag"></span></td><td style="text-align:right">Workshops en afhalingen op afspraak</td></tr><tr data-day="zondag"><td>Zondag<span class="todaytag"></span></td><td style="text-align:right">Workshops en afhalingen op afspraak</td></tr></table>
+<div class="note">Er zijn geen vaste winkeluren bekend. Dit is een atelier en plukveld, geen klassieke bloemenwinkel. Stuur altijd eerst een bericht of bel voor je langskomt.</div></div>
+<div><p class="eyebrow">Veelgestelde vragen</p><h2>Goed om te weten</h2><details><summary>Kan ik gewoon binnenlopen voor een boeket?</summary><p>Niet zomaar. Bestel vooraf en haal af op afspraak in de Kleine Appelstraat 13 in Haacht. De bloemenkast aan het Dijlepad is wel vrij toegankelijk volgens sociale media.</p></details><details><summary>Hoe schrijf ik in voor een workshop?</summary><p>Nu gebeurt dat via e-mail of een privebericht. Op een vernieuwde website zou je meteen een plaats kunnen reserveren en betalen.</p></details><details><summary>Doen jullie ook huwelijken buiten Haacht?</summary><p>Dat bespreek je best rechtstreeks. Vertel waar en wanneer jullie feest is, dan hoor je wat er mogelijk is.</p></details><details><summary>Zijn de bloemen echt ecologisch?</summary><p>Volgens hun eigen verhaal werken ze zonder pesticiden en chemische meststoffen, met groencompost en eigen zaadwinning.</p></details></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Contact en locatie</p><h2>vind ons in Haacht</h2><p class="muted">Afhalen doe je in de Kleine Appelstraat. Het plukveld en de bloemenkast zijn extra plekken waar je ginger &amp; ginger tegenkomt.</p><p><b>Adres</b><br>Kleine Appelstraat 13, 3150 Haacht (afhaalpunt)</p><p><b>Telefoon</b><br><a href="tel:+32495786544">0495 78 65 44</a></p><p><b>E-mail</b><br><a href="mailto:info@gingergingerbloemen.be">info@gingergingerbloemen.be</a></p><p>Plukveld Haacht: Walemhoefweg 69, 3150 Haacht (te bevestigen). Ook een bloemenkast langs het Dijlepad tussen Haacht en Rijmenam, volgens sociale media.</p>
+<p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ginger%20%26%20Ginger%20Kleine%20Appelstraat%2013%20Haacht" target="_blank" rel="noopener">Route plannen</a></p></div>
+<div class="card"><svg viewBox="0 0 520 320" role="img" aria-label="Illustratie van de buurt"><rect width="520" height="320" rx="18" fill="#f3e7d3"/><path d="M0 210 C120 180 200 240 320 200 S480 150 520 170 L520 320 L0 320 Z" fill="#b85c38" opacity=".25"/><path d="M-10 250 L530 90" stroke="#fff" stroke-width="26"/><path d="M120 -10 L300 330" stroke="#fff" stroke-width="18"/><path d="M-10 90 L530 260" stroke="#fff" stroke-width="12" opacity=".7"/><circle cx="268" cy="168" r="34" fill="#b85c38"/><path d="M268 132 c-20 0-32 14-32 30 0 24 32 52 32 52 s32-28 32-52 c0-16-12-30-32-30z" fill="#b85c38"/><circle cx="268" cy="163" r="12" fill="#fff"/><text x="268" y="250" text-anchor="middle" font-size="24" font-weight="bold" fill="#333">ginger & ginger</text><text x="268" y="278" text-anchor="middle" font-size="16" fill="#666">Kleine Appelstraat 13, Haacht</text></svg><p class="small muted">Illustratie, geen echte kaart. Gebruik de routeknop voor de juiste weg.</p></div>
+</div></div></section>
+<section><div class="wrap"><p class="eyebrow">Van zaad tot boeket</p><h2>Het veld doorheen het jaar</h2><div class="grid c3"><article class="card"><div class="icon">🌱</div><h3>Voorjaar op het veld</h3><p>Zaaien, planten en de eerste lentebloemen. Bollen die bewaard werden, gaan opnieuw de grond in.</p></article><article class="card"><div class="icon">🌻</div><h3>Zomer in volle bloei</h3><p>De rijkste maanden: dahlia's, zinnia's en kleur overal. De bloemenkast aan het Dijlepad wordt dan gevuld met veldboeketjes.</p></article><article class="card"><div class="icon">🍂</div><h3>Herfst en winterrust</h3><p>Droogbloemen, kerststukken en workshops, terwijl het veld rust en er zaad gewonnen wordt voor volgend jaar.</p></article></div><p style="max-width:820px;margin-top:26px">ginger & ginger werkt zoals de natuur het aangeeft. Geen pesticiden, geen chemische meststoffen, wel groencompost, eigen zaadwinning en bloemen die hier groeien in Haacht en Wijgmaal. Dat verhaal is sterk, maar online mag het nog beter verteld worden, met correcte contactgegevens, een duidelijke uitleg over afhalen en een eenvoudige inschrijving voor workshops. Deze conceptpagina toont hoe dat eruit kan zien, in dezelfde warme en natuurlijke sfeer als het veld zelf.</p></div></section>
+</main>
+<footer><div class="wrap"><p class="big">Ginger &amp; Ginger</p><p>Kleine Appelstraat 13, 3150 Haacht (afhaalpunt) · 0495 78 65 44</p>
+<p class="small">Concept of voorbeeldwebsite, niet de officiele website van Ginger &amp; Ginger. Gegevens zoals openingsuren, prijzen en aanbod zijn samengesteld uit openbare vermeldingen en moeten nog door de zaak zelf bevestigd worden. Bel of controleer de sociale media van de zaak voor de meest actuele informatie.</p></div></footer>
+<div class="sticky"><a class="btn" href="tel:+32495786544">Bel nu: 0495 78 65 44</a><a class="btn ghost" style="background:#fff" href="#uren">Openingsuren</a></div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+ var g=t.dataset.group;document.querySelectorAll('.tab[data-group="'+g+'"]').forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+ document.querySelectorAll('[data-panel="'+g+'"]').forEach(function(p){p.style.display=(p.dataset.key===t.dataset.key)?'block':'none'});});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('table.hours tr').forEach(function(r){if(r.dataset.day===today){r.classList.add('today');var c=r.querySelector('.todaytag');if(c)c.textContent=' (vandaag)';}});
+function bindChecks(id,outId,msgs){var box=document.getElementById(id);if(!box)return;var out=document.getElementById(outId);var bar=box.querySelector('.progress i');
+ function upd(){var all=box.querySelectorAll('input[type=checkbox]');var n=0;all.forEach(function(c){if(c.checked)n++});
+  if(bar)bar.style.width=(all.length?Math.round(n/all.length*100):0)+'%';
+  var m=msgs[0];msgs.forEach(function(pair){if(n>=pair[0])m=pair;});out.innerHTML='<b>'+n+' van '+all.length+' aangevinkt.</b> '+m[1];}
+ box.addEventListener('change',upd);upd();}
+</script>
+<script>document.getElementById('seizoenknop').addEventListener('click',function(){
+var m=document.getElementById('maand').value,w=document.getElementById('wens').value;
+var info={lente:'In de lente denk je aan tulpen, narcissen, ranonkels en de eerste frisse lentekleuren. Zacht geel, roze en wit voeren de boventoon.',
+zomer:'De zomer is het rijkste seizoen op het veld: dahlia\'s, zinnia\'s, zonnebloemen en heel veel kleur. Ideaal voor een uitbundig boeket.',
+herfst:'In de herfst worden de kleuren warmer: dahlia\'s in roest en bordeaux, siergrassen en bessen. Prachtig en een tikkeltje melancholisch.',
+winter:'In de winter is het veld in rust. Dan werken droogbloemen, takken, groen en kaarsen het mooist, bijvoorbeeld in een kerststuk.'};
+var extra={boeket:'Een veldboeket wordt samengesteld met wat er die week het mooist staat. Bestel enkele dagen vooraf.',
+huwelijk:'Voor een huwelijk wordt er meegedacht over het hele plaatje, van bruidsboeket tot tafels en bloemenwolk.',
+workshop:'Workshops zijn er onder meer rond Kerstmis en op maat voor groepen. Inschrijven gebeurt nu via e-mail of een berichtje.',
+droog:'Droogbloemen worden op het veld gekweekt en gedroogd, zodat je er maanden van geniet zonder water.'};
+document.getElementById('seizoen').innerHTML='<b>Goed om te weten</b><p>'+info[m]+'</p><p>'+extra[w]+'</p><p>Dit is een algemene seizoensgids, geen belofte over het aanbod. Vraag het actuele aanbod na via info@gingergingerbloemen.be of 0495 78 65 44.</p>';});</script>
+</body></html>

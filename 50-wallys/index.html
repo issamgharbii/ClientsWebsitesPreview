@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wally's | Garage en fietsherstel in Haacht</title>
+<meta name="description" content="Conceptsite voor Wally’s in Haacht. Auto, oldtimer en fiets onderhoud en herstellingen op afspraak via WhatsApp.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#eef4f4;--ink:#12262b;--mut:#54707a;--acc:#e4572e;--acc2:#e4572e2;--card:#ffffff;--line:#d3e2e4;--dark:#12333b;--rad:16px;--font:Verdana,Geneva,sans-serif;--head:Arial Black,Arial,sans-serif}
+html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:74px}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:auto}
+.logo{font-family:var(--head);font-weight:800;font-size:1.15rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{display:none;gap:20px;font-size:.92rem;font-weight:600}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:2px solid var(--acc);cursor:pointer;font-size:1rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.light{background:#fff;color:var(--dark);border-color:#fff}
+.hero{position:relative;overflow:hidden;background:var(--dark);color:#fff}
+.hero .wrap{padding:64px 20px 72px;position:relative;z-index:2}
+.kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:var(--head);font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.01em;max-width:14ch}
+h1 em{color:var(--acc2);font-style:normal}
+.lead{font-size:1.12rem;max-width:56ch;margin:20px 0 26px;opacity:.93}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.proof div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 16px;font-size:.92rem}
+.proof b{font-size:1.15rem;color:var(--acc2)}
+.art{position:absolute;right:-30px;bottom:-20px;width:min(46vw,460px);opacity:.95;z-index:1;pointer-events:none}
+.strip{background:var(--acc);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:700;letter-spacing:.04em}
+.strip div{display:inline-block;animation:mv 28s linear infinite}
+@keyframes mv{to{transform:translateX(-50%)}}
+section{padding:64px 0}
+.sec-k{color:var(--acc);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:8px}
+h2{font-family:var(--head);font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.15;margin-bottom:14px;max-width:22ch}
+.sub{color:var(--mut);max-width:62ch;margin-bottom:30px}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.09)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,var(--acc) 14%,transparent);display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{font-family:var(--head);font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.96rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.panel{display:none}.panel.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.menurow{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;border-bottom:1px dashed var(--line)}
+.menurow b{font-family:var(--head)} .menurow p{color:var(--mut);font-size:.92rem;max-width:52ch}
+.price{font-weight:800;color:var(--acc);white-space:nowrap;font-size:.9rem;text-align:right}
+.split{display:grid;gap:28px;align-items:start}
+.note{background:color-mix(in srgb,var(--acc2) 22%,var(--card));border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:14px;padding:18px 20px;font-size:.95rem}
+.note b{color:var(--acc)}
+.bigquote{font-family:var(--head);font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.35}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.hours{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden}
+.hours td{padding:12px 18px;border-bottom:1px solid var(--line)}
+.hours tr:last-child td{border:0}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.closed{color:var(--acc)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;font-family:var(--head)}
+details p{color:var(--mut);margin-top:10px}
+.tool{background:var(--dark);color:#fff;border-radius:calc(var(--rad) + 8px);padding:30px}
+.tool h2{color:#fff}.tool .sub{color:rgba(255,255,255,.78)}
+.tool label{display:block;font-weight:700;margin:16px 0 8px;font-size:.92rem;letter-spacing:.03em}
+.tool select,.tool input,.tool textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:1rem;font-family:inherit}
+.tool select option{color:#111}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:9px 15px;border-radius:999px;cursor:pointer;font-weight:600}
+.chip.on{background:var(--acc2);border-color:var(--acc2);color:var(--dark)}
+.out{background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.45);border-radius:14px;padding:18px;margin-top:22px;white-space:pre-line;min-height:64px}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px;cursor:pointer;margin-bottom:10px}
+.check input{width:20px;height:20px;accent-color:var(--acc);margin-top:3px}
+.check small{display:block;color:var(--mut)}
+footer{background:var(--dark);color:rgba(255,255,255,.85);padding:48px 0 30px;font-size:.94rem}
+footer .logo{color:#fff}footer a{color:var(--acc2)}
+.concept{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.83rem;opacity:.75}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.stickybar a{flex:1;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.stickybar a.alt{background:var(--dark)}
+@media(min-width:760px){nav{display:flex}.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.1fr .9fr}body{padding-bottom:0}.stickybar{display:none}.hero .wrap{padding:92px 20px 104px}}
+.hero{background:repeating-linear-gradient(-45deg,#12333b 0 34px,#16404b 34px 68px)}h1{text-transform:uppercase}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><a class="logo" href="#top">Wally<span>'s</span></a><nav><a href="#diensten">Diensten</a><a href="#tool">Afspraak</a><a href="#over">Over Wally</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="wrap"><span class="kicker">Garage en fiets · Haacht</span><h1>Alles met wielen. <em>Een vakman.</em></h1><p class="lead">Auto, oldtimer of fiets, elektrisch of sportief. Bij Wally’s in Haacht krijgt je voertuig persoonlijke aandacht. Afspraak maken doe je simpel via WhatsApp.</p><div class="ctas"><a class="btn" href="#tool">Zet je WhatsApp klaar</a><a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="tel:+32472841784">Bel 0472 84 17 84</a></div><div class="proof"><div><b>12+ jaar</b> ervaring auto en fiets</div><div><b>Op afspraak</b> via WhatsApp</div><div><b>Oldtimers</b> welkom</div></div></div><svg class="art" viewBox="0 0 340 220" aria-hidden="true"><g fill="none" stroke="#f2a541" stroke-width="6" stroke-linecap="round"><circle cx="90" cy="160" r="42"/><circle cx="250" cy="160" r="42"/><path d="M90 160 L150 85 H215 L250 160 M150 85 L185 160 H90 M215 85 L200 62 H172 M150 85 L138 62 H112"/></g></svg></div>
+<div class="strip" aria-hidden="true"><div>Auto onderhoud &nbsp;✦&nbsp; Fiets herstel &nbsp;✦&nbsp; Oldtimers &nbsp;✦&nbsp; WhatsApp afspraak &nbsp;✦&nbsp; Haacht &nbsp;✦&nbsp; Auto onderhoud &nbsp;✦&nbsp; Fiets herstel &nbsp;✦&nbsp; Oldtimers &nbsp;✦&nbsp; WhatsApp afspraak &nbsp;✦&nbsp; Haacht &nbsp;✦&nbsp; </div></div>
+<section id="diensten" style=""><div class="wrap"><p class="sec-k">Twee werelden, een adres</p><h2>Auto en fiets onder een dak</h2><p class="sub">Wally’s omschrijft het zelf zo: herstellingen en onderhoud van fietsen, sportief, elektrisch en andere, en ook van je wagen, oldtimer inbegrepen. Met meer dan 12 jaar ervaring met auto’s en fietsen.</p><div class="tabs"><button class="tab on" data-p="auto">Auto</button><button class="tab" data-p="fiets">Fiets</button><button class="tab" data-p="oldtimer">Oldtimer</button></div><div class="panel on" id="auto"><div class="grid c3"><article class="card"><div class="ic">🚗</div><span class="tag">Onderhoud</span><h3>Herstellingen en onderhoud</h3><p>Voor alle automerken volgens de eigen omschrijving. Bespreek vooraf wat er nodig is.</p></article><article class="card"><div class="ic">🔁</div><span class="tag">Aankoop en verkoop</span><h3>Alle automerken</h3><p>Wally’s vermeldt ook aankoop en verkoop van wagens. Actueel aanbod is te bevestigen.</p></article><article class="card"><div class="ic">🤝</div><span class="tag">Persoonlijk</span><h3>Betrouwbaar en met passie</h3><p>Zo stelt de garage zichzelf voor. Een aanspreekpunt dat je wagen kent.</p></article></div></div><div class="panel" id="fiets"><div class="grid c3"><article class="card"><div class="ic">🚲</div><span class="tag">Onderhoud</span><h3>Alle soorten fietsen</h3><p>Sportief, elektrisch en andere fietsen voor onderhoud en herstelling.</p></article><article class="card"><div class="ic">⚙️</div><span class="tag">Herstelling</span><h3>Van band tot versnelling</h3><p>Vertel via WhatsApp wat er mis is, dan kan Wally inschatten wat er nodig is.</p></article><article class="card"><div class="ic">📅</div><span class="tag">Op afspraak</span><h3>Enkel op afspraak</h3><p>Voor fietsen geldt volgens online berichten: enkel op afspraak via WhatsApp.</p></article></div></div><div class="panel" id="oldtimer"><div class="grid c3"><article class="card"><div class="ic">🕰️</div><span class="tag">Passie</span><h3>Oude wagens nieuw leven</h3><p>Wally geeft zelf graag oude wagens nieuw leven. Dat merk je in hoe er naar je oldtimer gekeken wordt.</p></article><article class="card"><div class="ic">🔧</div><span class="tag">Onderhoud</span><h3>Rijdend houden</h3><p>Onderhoud en herstellingen om je klassieker betrouwbaar op de baan te houden, te bespreken per wagen.</p></article><article class="card"><div class="ic">💬</div><span class="tag">Overleg</span><h3>Eerst praten, dan sleutelen</h3><p>Bij een oldtimer telt het verhaal mee. Leg uit wat je wil bewaren en wat mag veranderen.</p></article></div></div></div></section><section id="tool" style=""><div class="wrap"><p class="sec-k">Afspraak via WhatsApp</p><h2>Zet je bericht klaar in 20 seconden</h2><p class="sub">Wally werkt op afspraak en vraagt om via WhatsApp te boeken op 0472 84 17 84. Kies hieronder wat er aan de hand is, dan staat je bericht klaar om te versturen.</p><div class="tool"><h2>WhatsApp bericht samenstellen</h2><p class="sub">Concepttool. Je verstuurt het bericht zelf via WhatsApp.</p><label>Waarvoor kom je?</label><div class="chips" id="waarvoor"><button class="chip on">Fiets onderhoud</button><button class="chip">Fiets herstelling</button><button class="chip">Auto onderhoud</button><button class="chip">Auto herstelling</button><button class="chip">Oldtimer</button></div><label>Wat is er aan de hand?</label><textarea id="probleem" rows="2" placeholder="Bijvoorbeeld: achterband plat en remmen piepen"></textarea><label>Wanneer past het?</label><div class="chips" id="wanneer"><button class="chip on">Zo snel mogelijk</button><button class="chip">Deze week</button><button class="chip">Volgende week</button><button class="chip">Flexibel</button></div><div class="out" id="out"></div><p style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn light" id="walink" href="https://wa.me/32472841784" target="_blank" rel="noopener">Stuur via WhatsApp</a><a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="tel:+32472841784">Bel 0472 84 17 84</a></p></div></div></section><section id="over" style=""><div class="wrap"><p class="sec-k">Over Wally’s</p><h2>Passie voor alles met wielen</h2><p class="sub">Meer dan 12 jaar bezig met auto’s en fietsen, en dat voel je. Wally’s in de Keerbergsesteenweg is geen grote keten met een callcenter, wel een vakman die je rechtstreeks bereikt via WhatsApp. Betrouwbaar, persoonlijk en met passie voor auto’s, zo staat het er zelf.</p><div class="grid c3"><article class="card"><div class="ic">🧑‍🔧</div><span class="tag">Vakman</span><h3>12+ jaar ervaring</h3><p>Zowel met auto’s als met fietsen, volgens de eigen omschrijving.</p></article><article class="card"><div class="ic">📲</div><span class="tag">Direct</span><h3>WhatsApp afspraken</h3><p>Kort lijntje, snel antwoord. Afspraak maken kan via 0472 84 17 84.</p></article><article class="card"><div class="ic">❤️</div><span class="tag">Oldtimers</span><h3>Liefde voor oud ijzer</h3><p>Oude wagens nieuw leven geven is een uitgesproken passie.</p></article></div></div></section><section id="faq" style=""><div class="wrap"><p class="sec-k">Vragen</p><h2>Voor je langskomt</h2><details><summary>Moet ik een afspraak maken?</summary><p>Ja, voor fietsen wordt uitdrukkelijk vermeld dat het enkel op afspraak is, via WhatsApp op 0472 84 17 84. Voor auto’s is vooraf contact ook verstandig.</p></details><details><summary>Aan welke fietsen werkt Wally?</summary><p>Sportieve, elektrische en andere fietsen, voor onderhoud en herstellingen, volgens de eigen omschrijving.</p></details><details><summary>Kan ik met een oldtimer terecht?</summary><p>Ja, dat wordt expliciet vermeld. Wally geeft graag oude wagens nieuw leven. Bespreek je wagen en wensen vooraf.</p></details><details><summary>Verkoopt Wally ook auto’s?</summary><p>Aankoop en verkoop van alle automerken wordt vermeld. Het actuele aanbod is te bevestigen, er is geen online stocklijst bekend.</p></details></div></section><section id="contact" style=""><div class="wrap"><p class="sec-k">Praktisch</p><h2>Openingsuren en contact</h2><div class="split"><div><table class="hours"><tr data-day="maandag"><td>Maandag</td><td>9:00 tot 17:00</td></tr><tr data-day="dinsdag"><td>Dinsdag</td><td>9:00 tot 17:00</td></tr><tr data-day="woensdag"><td>Woensdag</td><td>Te bevestigen</td></tr><tr data-day="donderdag"><td>Donderdag</td><td>19:30 tot 22:00</td></tr><tr data-day="vrijdag"><td>Vrijdag</td><td>Te bevestigen</td></tr><tr data-day="zaterdag"><td>Zaterdag</td><td>9:00 tot 17:00</td></tr><tr data-day="zondag"><td>Zondag</td><td>Te bevestigen</td></tr></table><p style="margin-top:14px;color:var(--mut);font-size:.92rem">Uren volgens een online profiel, onvolledig en te bevestigen. De donderdagavond valt op, vraag ernaar via WhatsApp.</p></div><div class="card"><span class="tag">Haacht</span><h3>Wally’s</h3><p>Keerbergsesteenweg 67<br>3150 Haacht</p><p style="margin:14px 0;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://wa.me/32472841784" target="_blank" rel="noopener">WhatsApp Wally</a><a class="btn ghost" href="tel:+32472841784">0472 84 17 84</a></p><p style="color:var(--mut)">Enkel op afspraak voor fietsen. Stuur gerust een foto van het probleem mee.</p></div></div></div></section>
+<section><div class="wrap"><p class="sec-k">Voor je langskomt</p><h2>Zo verloopt je afspraak vlot</h2><p class="sub">Wally werkt op afspraak en via WhatsApp. Met een goede melding kan hij meteen inschatten wat er nodig is en hoe lang het duurt.</p><div class="grid c3" style="margin-bottom:28px"><article class="card"><div class="ic">📸</div><h3>Stuur een foto mee</h3><p>Een foto van het probleem, of van je fiets of wagen, zegt vaak meer dan een lange uitleg.</p></article><article class="card"><div class="ic">🔢</div><h3>Geef de details</h3><p>Merk en model van je fiets of auto, en wat er precies mis is. Bij een e-bike helpt het type motor ook.</p></article><article class="card"><div class="ic">🗓️</div><h3>Spreek een moment af</h3><p>Wacht op bevestiging voor je langskomt, zeker voor fietsen waar enkel op afspraak geldt.</p></article></div><div class="split"><div><label class="check"><input type="checkbox"><span><b>Bericht klaar via de tool</b><small>Kopieer of verstuur rechtstreeks via WhatsApp.</small></span></label><label class="check"><input type="checkbox"><span><b>Foto van het probleem gemaakt</b><small>Scherp en van dichtbij werkt het best.</small></span></label><label class="check"><input type="checkbox"><span><b>Merk en model genoteerd</b><small>Staat meestal op het frame of de wagenpapieren.</small></span></label><label class="check"><input type="checkbox"><span><b>Bevestiging ontvangen</b><small>Pas dan is je afspraak vastgelegd.</small></span></label></div><div class="note"><b>Voor de echte site:</b> een overzicht van diensten voor auto en fiets, foto’s van oldtimers die nieuw leven kregen en een duidelijke afsprakenpagina. Nu loopt alles via Facebook en WhatsApp, wat werkt, maar nieuwe klanten vinden Wally moeilijk via Google.</div></div></div></section><section style="padding-top:0"><div class="wrap"><div class="split"><div><p class="sec-k">In Haacht</p><h2>Aan de Keerbergsesteenweg</h2><p class="sub">Een adres waar zowel automobilisten als fietsers terechtkunnen is zeldzaam. In Haacht, waar iedereen wel een fiets en een wagen heeft, is dat precies de combinatie die werkt.</p><p style="color:var(--mut);max-width:62ch">Deze conceptpagina toont hoe een eigen website eruit kan zien: duidelijk op gsm, met de belangrijkste info bovenaan, een belknop binnen handbereik en eerlijke vermeldingen waar gegevens nog te bevestigen zijn. Geen verzonnen prijzen, geen neppe online bestellingen, wel een etalage die past bij de zaak en de buurt.</p></div><div class="card"><span class="tag">Concept</span><h3>Wat deze pagina bewust niet doet</h3><p>Ze verzint geen prijzen, stock of beschikbaarheid. Ze neemt geen teksten of foto’s over van andere sites. En ze belooft geen online bestellen of reserveren zolang de zaak dat zelf niet aanbiedt. Alles wat onzeker is, staat als te bevestigen vermeld, zodat de eigenaar het in een gesprek kan rechtzetten en aanvullen met echte foto’s en actuele gegevens.</p></div></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Wally’s</a><p style="margin-top:12px">Keerbergsesteenweg 67, 3150 Haacht<br>Telefoon en WhatsApp: <a href="tel:+32472841784">0472 84 17 84</a></p><p class="concept">Conceptwebsite als voorbeeld. Dit is niet de officiele website van deze zaak. Uren, prijzen en aanbod zijn te bevestigen bij de zaak zelf voor je langskomt of bestelt.</p></div></footer>
+<div class="stickybar"><a class="" href="#tool">WhatsApp bericht</a><a class="alt" href="tel:+32472841784">Bel Wally</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var scope=t.parentElement;scope.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(g){g.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){if(g.dataset.multi){c.classList.toggle('on')}else{g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on')}if(window.onTool)window.onTool();});});});
+document.querySelectorAll('.tool select,.tool input,.tool textarea').forEach(function(el){el.addEventListener('input',function(){if(window.onTool)window.onTool()});el.addEventListener('change',function(){if(window.onTool)window.onTool()});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('.hours tr').forEach(function(r){if(r.dataset.day===today)r.classList.add('today')});
+function chipVal(id){var e=document.querySelector('#'+id+' .chip.on');return e?e.textContent.trim():''}
+function chipVals(id){return Array.from(document.querySelectorAll('#'+id+' .chip.on')).map(function(e){return e.textContent.trim()})}
+function val(id){var e=document.getElementById(id);return e?e.value:''}
+function setOut(t){var o=document.getElementById('out');if(o)o.textContent=t}
+window.onTool=function(){var w=chipVal('waarvoor'),p=val('probleem'),wan=chipVal('wanneer');
+ var tekst='Hallo Wally,\nIk wil graag een afspraak voor: '+w.toLowerCase()+'.'+(p?'\nProbleem: '+p:'')+'\nWanneer: '+wan.toLowerCase()+'.\nAlvast bedankt!';
+ setOut(tekst);
+ var wl=document.getElementById('walink');if(wl)wl.href='https://wa.me/32472841784?text='+encodeURIComponent(tekst);};
+if(window.onTool)window.onTool();
+</script>
+</body>
+</html>

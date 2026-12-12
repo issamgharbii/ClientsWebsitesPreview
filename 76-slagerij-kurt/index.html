@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slagerij Kurt Tremelo, huisgemaakte charcuterie en traiteur</title>
+<meta name="description" content="Slagerij en traiteur in Tremelo met huisgemaakte charcuterie, Duroc, dry aged, BBQ-pakketten, gourmet en dagverse soep.">
+<style>:root{--bg:#fdf8ef;--alt:#f5ead6;--card:#ffffff;--ink:#2b1d16;--muted:#715c4d;--line:#e8d9bf;--accent:#b23a2e;--accent2:#e8a08e;--accentdark:#8a2f2b;--onaccent:#fff;--soft:#f9e8dd;--headbg:#2b1d16;--headink:#fdf8ef;--herobg:linear-gradient(130deg,#2b1d16 55%,#5a3220);--heroink:#fdf8ef;--radius:20px;--font:Georgia,'Times New Roman',serif;--display:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headink);backdrop-filter:blur(8px);border-bottom:3px solid var(--accent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.nav nav{display:none;gap:22px;font-size:.95rem}
+.nav nav a{text-decoration:none;opacity:.9}.nav nav a:hover{opacity:1;color:var(--accent2)}
+.callbtn{background:var(--accent);color:var(--onaccent);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.callbtn:hover{filter:brightness(1.08)}
+@media(min-width:820px){.nav nav{display:flex}}
+.hero{position:relative;overflow:hidden;background:var(--herobg);color:var(--heroink)}
+.hero .wrap{padding:56px 20px 64px;display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding:84px 20px 96px}}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.75rem;font-weight:800;color:var(--accent2);margin-bottom:14px}
+h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;margin-bottom:18px}
+h1 em{color:var(--accent2);font-style:var(--emstyle,italic)}
+.lead{font-size:1.13rem;opacity:.92;max-width:34em;margin-bottom:26px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--accent)}
+.btn.solid{background:var(--accent);color:var(--onaccent)}
+.btn.ghost{color:var(--heroink);border-color:currentColor;background:transparent}
+.btn:hover{transform:translateY(-1px)}
+.proof{display:flex;flex-wrap:wrap;gap:10px}
+.proof span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:600}
+.heroart{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+section{padding:62px 0}
+section.alt{background:var(--alt)}
+h2{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--muted);max-width:44em;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card h3{font-family:var(--display);font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+.icon{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.tag{display:inline-block;background:var(--soft);color:var(--accentdark);font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.tabs button{font:inherit;font-weight:700;padding:10px 19px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.panel{display:none}.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-family:var(--display)}
+tr.today td{background:var(--soft);font-weight:800}
+tr:last-child td{border-bottom:none}
+.note{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;font-size:.95rem;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.faq p{color:var(--muted);margin-top:10px}
+.tool{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:28px}
+.tool label{font-weight:700;display:block;margin:16px 0 7px}
+.tool select,.tool input[type=number],.tool input[type=text]{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.tool input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{font:inherit;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.chips button.on{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.result{margin-top:22px;background:var(--soft);border-radius:14px;padding:20px;font-size:1.02rem}
+.result strong{font-family:var(--display)}
+.steps{display:grid;gap:16px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step b.num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--onaccent);font-family:var(--display);margin-bottom:14px}
+.quote{font-size:1.05rem}
+.stars{color:var(--accent);letter-spacing:.15em;font-size:1.05rem;margin-bottom:10px}
+.contactgrid{display:grid;gap:18px}
+@media(min-width:820px){.contactgrid{grid-template-columns:1fr 1fr}}
+.bigphone{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;text-decoration:none;color:var(--accentdark)}
+footer{background:var(--headbg);color:var(--headink);padding:44px 0 110px;font-size:.93rem}
+footer .wrap{display:grid;gap:14px}
+footer a{color:var(--accent2)}
+.concept{opacity:.75;font-size:.85rem;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--headbg);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.stickybar a{text-align:center;text-decoration:none;font-weight:800;padding:13px 8px;border-radius:12px}
+.stickybar a:first-child{background:var(--accent);color:var(--onaccent)}
+.stickybar a:last-child{color:var(--headink)}
+@media(min-width:820px){.stickybar{display:none}footer{padding-bottom:44px}}
+.checklist{list-style:none}
+.checklist li{padding:9px 0 9px 34px;position:relative;border-bottom:1px dashed var(--line)}
+.checklist li:before{content:"✓";position:absolute;left:2px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--accentdark);display:grid;place-items:center;font-size:.8rem;font-weight:900}
+.card{border-style:dashed}</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#top">Slagerij Kurt<small>Tremelo · slagerij en traiteur</small></a>
+<nav><a href="#assortiment">Assortiment</a><a href="#rekentool">BBQ rekentool</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+3216533847">Bel 016 53 38 47</a>
+</div></header>
+<main id="top">
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Slagerij en traiteur · Baalsebaan 45, Tremelo</p>
+<h1>Huisgemaakt, zoals het <em>hoort te smaken</em>.</h1>
+<p class="lead">Slagerij Kurt maakt charcuterie, traiteurgerechten en BBQ-pakketten zoveel mogelijk in eigen huis. Van Duroc varkensvlees en dry aged tot dagverse soep en salades.</p>
+<div class="btnrow"><a class="btn solid" href="tel:+3216533847">Bel 016 53 38 47</a><a class="btn ghost" href="#assortiment">Bekijk assortiment</a></div>
+<div class="proof"><span>★ 4,7 op 5 · 30 beoordelingen</span><span>Huisgemaakte charcuterie</span><span>Wekelijkse acties via Facebook</span></div>
+</div>
+<div class="heroart"><svg viewBox="0 0 520 460" role="img" aria-label="Illustratie van een slagersplank met vleeswaren">
+<rect width="520" height="460" fill="#2b1d16"/>
+<circle cx="260" cy="225" r="168" fill="#3a281c"/>
+<rect x="105" y="300" width="310" height="34" rx="17" fill="#a9744f"/>
+<rect x="105" y="300" width="310" height="12" rx="6" fill="#c08a5e"/>
+<g>
+<ellipse cx="190" cy="268" rx="72" ry="42" fill="#b23a2e"/>
+<ellipse cx="190" cy="258" rx="72" ry="42" fill="#c94f3d"/>
+<ellipse cx="172" cy="250" rx="20" ry="11" fill="#e8a08e"/>
+<ellipse cx="212" cy="266" rx="15" ry="9" fill="#e8a08e"/>
+<path d="M300 300 q-6-74 52-92 q40-12 56 22 q14 32-16 52 q-34 22-92 18z" fill="#8a2f2b"/>
+<path d="M312 292 q-2-56 44-72" stroke="#e8a08e" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+<g fill="#7d9b6a"><circle cx="140" cy="180" r="17"/><circle cx="175" cy="158" r="14"/><circle cx="385" cy="150" r="15"/><circle cx="415" cy="178" r="12"/></g>
+<g fill="#f6c453"><circle cx="250" cy="140" r="9"/><circle cx="290" cy="122" r="7"/><circle cx="215" cy="118" r="7"/></g>
+<text x="260" y="392" text-anchor="middle" fill="#f3e2c7" font-family="Georgia,serif" font-size="25" letter-spacing="4">TREMELO</text>
+</svg></div>
+</div></section>
+
+
+<section id="assortiment"><div class="wrap">
+<h2>Het assortiment</h2>
+<p class="sub">Alles vers en zoveel mogelijk huisbereid. Dat proef je, zeggen klanten. Klik door de toonbank en ontdek waar Slagerij Kurt om bekendstaat. Prijzen staan in de winkel, online is er geen prijslijst.</p>
+<div data-tabs>
+<div class="tabs"><button class="on">Charcuterie</button><button>Vers vlees</button><button>Traiteur</button><button>BBQ en gourmet</button></div>
+<div class="panel on"><div class="grid c3">
+<div class="card"><div class="icon">🥓</div><h3>Huisgemaakte charcuterie</h3><p>De specialiteit van het huis. Populair zijn onder meer de rosbief, fuet en paté, aangevuld met een ruim aanbod vleeswaren voor op de boterham of borrelplank.</p></div>
+<div class="card"><div class="icon">🧀</div><h3>Voor de borrel</h3><p>Tapas en fijne vleeswaren om met familie of collega's van te genieten. Vraag in de winkel wat er die week vers gemaakt is.</p></div>
+<div class="card"><div class="icon">🥗</div><h3>Salades</h3><p>Huisbereide salades als bijgerecht bij elke gelegenheid, van een snelle lunch tot een feesttafel.</p></div>
+</div></div>
+<div class="panel"><div class="grid c3">
+<div class="card"><div class="icon">🥩</div><h3>Duroc en dry aged</h3><p>Proef het Duroc varkensvlees of het dry aged vlees. Klanten komen er volgens de zaak gegarandeerd voor terug.</p></div>
+<div class="card"><div class="icon">🍖</div><h3>Ribbetjes van de Chef</h3><p>Een terugkerende favoriet die op aanvraag en in acties opduikt. Hou de Facebookpagina in de gaten voor de aankondiging.</p></div>
+<div class="card"><div class="icon">📋</div><h3>Op bestelling</h3><p>Reviews vermelden dat je op bestelling zowat alles kan krijgen, tip top in orde. Bel vooraf voor speciale stukken.</p></div>
+</div></div>
+<div class="panel"><div class="grid c3">
+<div class="card"><div class="icon">🍲</div><h3>Traiteurgerechten</h3><p>Bereide gerechten voor wie lekker wil eten zonder uren in de keuken. Denk aan klassiekers en seizoensgerechten, vraag naar het aanbod van de week.</p></div>
+<div class="card"><div class="icon">🥣</div><h3>Dagverse soep</h3><p>Elke dag verse soep, een gewild bijgerecht bij elke gelegenheid. Welke soep er vandaag is, hoor je in de winkel of via Facebook.</p></div>
+<div class="card"><div class="icon">🍗</div><h3>Chicken fingers van de Chef</h3><p>Huisgemaakte chicken fingers, tien minuten in de oven en klaar. Een recente nieuwigheid die meteen in de acties belandde.</p></div>
+</div></div>
+<div class="panel"><div class="grid c3">
+<div class="card"><div class="icon">🔥</div><h3>BBQ-pakketten</h3><p>Pakketten voor een geslaagde barbecue, het hele jaar door in trek. Stel samen op maat van je gezelschap, bestel tijdig voor het weekend.</p></div>
+<div class="card"><div class="icon">🍽️</div><h3>Gourmet en fondue</h3><p>Gourmetschotels en fondue voor gezellige avonden aan tafel, ook rond de feestdagen een vaste waarde.</p></div>
+<div class="card"><div class="icon">🎄</div><h3>Feestdagen</h3><p>Voor kerst en nieuwjaar bestel je best ruim vooraf. Het feestaanbod en de besteldata worden via Facebook gedeeld, te bevestigen.</p></div>
+</div></div>
+</div>
+</div></section>
+
+<section class="alt" id="rekentool"><div class="wrap">
+<h2>Hoeveel vlees voor je BBQ of gourmet?</h2>
+<p class="sub">Een praktische richtlijn om je bestelling voor te bereiden. De slager bevestigt de juiste hoeveelheden voor jouw gezelschap en menu.</p>
+<div class="tool">
+<label>Voor hoeveel volwassenen?</label>
+<input type="range" id="people" min="2" max="40" step="1" value="8">
+<p style="margin-top:8px"><strong id="peopleOut">8 personen</strong></p>
+<label>Wat plan je?</label>
+<div class="chips" id="plan"><button class="on">BBQ</button><button>Gourmet</button><button>Fondue</button></div>
+<label>Hoeveel trek heeft het gezelschap?</label>
+<div class="chips" id="appetite"><button>Licht</button><button class="on">Normaal</button><button>Stevige eters</button></div>
+<div class="result" id="meatOut"></div>
+<p style="margin-top:18px"><a class="btn solid" href="tel:+3216533847">Bestel telefonisch: 016 53 38 47</a></p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Wat klanten zeggen</h2>
+<p class="sub">30 beoordelingen met een gemiddelde van 4,7 op 5. De rode draad: topkwaliteit, super service en een basisassortiment van eerste keus vlees.</p>
+<div class="grid c3">
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Zeer tevreden, goede kwaliteit. Kort en krachtig, zoals veel reviews over deze slagerij.</p></div>
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Super service en echt zeer lekker vlees. Op bestelling kan zowat alles en het is altijd tip top in orde.</p></div>
+<div class="card"><div class="stars">★★★★☆</div><p class="quote">In het weekend is het druk, maar met veel personeel sta je meestal binnen de tien minuten weer buiten.</p></div>
+</div>
+<div class="note"><strong>Wekelijkse acties.</strong> Via Facebook kondigt de zaak acties aan, zoals extra gehakt, goulash of Zweedse balletjes op vrijdag en zaterdagacties bij rosbief of steak. Bestellen kan volgens die berichten ook via slagerijkurt@telenet.be, te bevestigen.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Veelgestelde vragen</h2>
+<p class="sub">Voor je bestelling of je eerste bezoek.</p>
+<div class="faq"><details><summary>Kan ik vooraf bestellen?</summary><p>Ja, bestellen kan telefonisch op 016 53 38 47 en volgens Facebookberichten ook via e-mail. Voor BBQ, gourmet en feestdagen bestel je best enkele dagen vooraf.</p></details><details><summary>Wat zijn de openingsuren?</summary><p>Online bronnen tonen dinsdag, woensdag en vrijdag van 8.30 tot 12.30 en 13.30 tot 18.00 uur en zaterdagvoormiddag. Over donderdag en het sluitingsuur op zaterdag spreken bronnen elkaar tegen. Bel bij twijfel vooraf.</p></details><details><summary>Maken jullie charcuterie zelf?</summary><p>Ja, de huisgemaakte charcuterie is de specialiteit. Rosbief, fuet en paté worden als populair vermeld.</p></details><details><summary>Kan ik een BBQ-pakket op maat laten samenstellen?</summary><p>BBQ-pakketten horen bij het vaste aanbod. Bel met het aantal personen en je voorkeuren, dan stelt de zaak een pakket samen. Gebruik gerust de rekentool hierboven als voorbereiding.</p></details><details><summary>Waar vind ik de acties van deze week?</summary><p>Op de Facebookpagina van Slagerij Kurt. Daar verschijnen de vrijdag- en zaterdagacties en de aankondigingen rond feestdagen.</p></details></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow" style="color:var(--accentdark)">Meer over de zaak</p>
+<h2>Een slagerij die nog zelf maakt</h2>
+<p class="sub">Steeds meer mensen vinden hun weg naar Slagerij Kurt in Tremelo, en dat heeft een reden: de producten zijn altijd vers en zoveel mogelijk huisbereid. In een tijd van voorverpakt vlees is een slager die zijn charcuterie zelf maakt een zeldzaamheid geworden. Hier proef je het verschil.</p>
+<div class="grid c3"><div class="card"><div class="icon">🥓</div><h3>Charcuterie uit eigen huis</h3><p>Rosbief, fuet en paté worden als populair vermeld, maar het aanbod is veel ruimer. Voor een borrel met familie of collega's, of gewoon lekker beleg voor thuis, zit je hier goed.</p></div><div class="card"><div class="icon">🥩</div><h3>Duroc en dry aged</h3><p>Het Duroc varkensvlees en het dry aged vlees zijn de paradepaardjes voor wie van een goed stuk vlees houdt. Vraag naar de rijping en de beste bereiding voor jouw stuk.</p></div><div class="card"><div class="icon">🍗</div><h3>Van de Chef</h3><p>Ribbetjes van de Chef en huisgemaakte chicken fingers duiken op in de acties. Tien minuten in de oven en klaar, dat is traiteur gemak met slagerskwaliteit.</p></div><div class="card"><div class="icon">🥣</div><h3>Soep en salades</h3><p>Dagverse soep en huisbereide salades zijn gewilde bijgerechten bij elke gelegenheid. Handig voor een snelle, gezonde maaltijd door de week.</p></div><div class="card"><div class="icon">📣</div><h3>Acties op Facebook</h3><p>Elke week verschijnen er acties: extra gehakt of goulash op vrijdag, zaterdagacties bij rosbief of steak, Zweedse balletjes en meer. Volg de pagina en mis niets.</p></div><div class="card"><div class="icon">🎄</div><h3>Feestdagen</h3><p>Gourmet, fondue en feestschotels maken van de eindejaarsperiode een drukke tijd. Bestel ruim vooraf, want de bestellijsten lopen snel vol. Data en aanbod worden via Facebook gedeeld.</p></div></div>
+<h2 style="margin-top:52px;font-size:1.6rem">Week bij Slagerij Kurt als concept</h2>
+<p class="sub">Een overzicht om je bezoek of bestelling voor te bereiden. Alles wat hier staat is een conceptvoorstel en wordt bevestigd door de zaak zelf voor het definitief op een echte website komt.</p>
+<table><tr><th>Onderwerp</th><th>Wat je kan verwachten</th><th>Te bevestigen</th></tr><tr><td><strong>Dinsdag en woensdag</strong></td><td>Open voormiddag en namiddag met middagpauze</td><td>Donderdag open of gesloten</td></tr><tr><td><strong>Vrijdag</strong></td><td>Actiedag met extra's bij gehakt en bereidingen</td><td>Actie van de week</td></tr><tr><td><strong>Zaterdag</strong></td><td>Drukste dag, veel personeel, vlotte bediening</td><td>Sluitingsuur bevestigen</td></tr><tr><td><strong>Bestellen</strong></td><td>Telefonisch en volgens berichten ook via e-mail</td><td>Besteltermijn feestdagen</td></tr><tr><td><strong>Prijzen</strong></td><td>In de winkel, niet online</td><td>Prijslijst eventueel online</td></tr></table>
+<h2 style="margin-top:52px;font-size:1.6rem">Zo verloopt het</h2>
+<p class="sub">Stap voor stap, zodat je weet waar je aan toe bent van eerste telefoontje tot afhaling of afronding.</p>
+<div class="steps"><div class="step"><b class="num">1</b><h3>Kies of bestel vooraf</h3><p>Kom langs voor het dagelijkse aanbod of bestel BBQ, gourmet en speciale stukken vooraf.</p></div><div class="step"><b class="num">2</b><h3>Laat je adviseren</h3><p>Vertel voor hoeveel personen en welke gelegenheid, dan stelt de slager de juiste hoeveelheid voor.</p></div><div class="step"><b class="num">3</b><h3>Haal af op het afgesproken moment</h3><p>Je bestelling staat klaar, zonder lange wachttijd aan de toonbank.</p></div><div class="step"><b class="num">4</b><h3>Geniet aan tafel</h3><p>Volg de bereidingstips van de slager en proef waarom klanten terugkomen.</p></div></div>
+<div class="note"><strong>Bewaartip.</strong> Vers vlees bewaar je het best in het koudste deel van de koelkast en gebruik je binnen de aangeduide termijn. Vraag bij aankoop gerust hoe lang je stuk houdbaar is en of invriezen kan.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Ambachtelijk vlees kopen in Tremelo</h2>
+<p style="color:var(--muted);margin-bottom:16px;max-width:52em">In Tremelo en omgeving zijn er supermarkten genoeg, maar een slager die zijn charcuterie zelf maakt, vind je steeds minder. Slagerij Kurt aan de Baalsebaan houdt dat ambacht in ere: huisgemaakte vleeswaren, traiteurgerechten, dagverse soep en salades, en vlees van eerste keus.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Klanten waarderen dat. Met 4,7 op 5 uit 30 beoordelingen en reviews die spreken over super service en zeer lekker vlees, is de zaak een vaste waarde geworden. In het weekend is het druk, maar met veel personeel ben je meestal binnen de tien minuten weer buiten.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Voor BBQ-pakketten, gourmet, fondue en feestschotels bestel je best vooraf. Zo staat alles klaar op het moment dat jij het nodig hebt en kan de slager de hoeveelheden perfect afstemmen op je gezelschap. Hou de Facebookpagina in de gaten voor de acties van de week.</p>
+<div class="card" style="text-align:center;padding:36px 26px;margin:30px 0">
+<p style="font-family:var(--display);font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35">"Huisgemaakte charcuterie, Duroc, dry aged en dagverse soep. Dat proef je."</p>
+</div>
+<h2 style="font-size:1.6rem">Nog vragen?</h2>
+<p class="sub">Extra antwoorden op vragen die klanten vaak stellen. Staat je vraag er niet bij, bel de zaak gerust even.</p>
+<div class="faq"><details><summary>Kan ik vlees laten vacuüm verpakken?</summary><p>Dat is online niet bevestigd. Vraag het in de winkel, zeker als je vlees langer wil bewaren of meeneemt op reis.</p></details><details><summary>Hebben jullie ook gevogelte en wild?</summary><p>Op bestelling kan volgens reviews zowat alles. Bel vooraf voor speciale stukken, zeker in het wildseizoen.</p></details><details><summary>Kan ik betalen met de kaart of maaltijdcheques?</summary><p>Dat is online niet vermeld. Vraag het aan de kassa of telefonisch voor je grote bestelling.</p></details></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Contact en openingsuren</h2>
+<p class="sub">Kom langs, bel even vooraf of stuur je vraag door. Zo weet je zeker dat je niet voor een gesloten deur staat.</p>
+<div class="contactgrid">
+<div class="card"><span class="tag">Adres</span><h3>Slagerij Kurt</h3>
+<p>Baalsebaan 45, 3120 Tremelo</p>
+<p style="margin-top:16px"><a class="bigphone" href="tel:+3216533847">016 53 38 47</a></p>
+<p style="margin-top:10px;color:var(--muted)">E-mail volgens Facebookberichten: slagerijkurt@telenet.be, te bevestigen.</p>
+<p style="margin-top:16px"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Baalsebaan+45+3120+Tremelo" target="_blank" rel="noopener">Route plannen</a></p>
+</div>
+<div><table><tr><th>Dag</th><th>Openingsuren</th></tr><tr data-day="0"><td>Maandag</td><td>Gesloten</td></tr><tr data-day="1"><td>Dinsdag</td><td>8.30 tot 12.30 en 13.30 tot 18.00 uur</td></tr><tr data-day="2"><td>Woensdag</td><td>8.30 tot 12.30 en 13.30 tot 18.00 uur</td></tr><tr data-day="3"><td>Donderdag</td><td>Te bevestigen</td></tr><tr data-day="4"><td>Vrijdag</td><td>8.30 tot 12.30 en 13.30 tot 18.00 uur</td></tr><tr data-day="5"><td>Zaterdag</td><td>8.30 tot 17.00 uur</td></tr><tr data-day="6"><td>Zondag</td><td>Gesloten</td></tr></table><div class="note"><strong>Uren te bevestigen.</strong> Bronnen spreken elkaar tegen over donderdag (open of gesloten), het openingsuur (8.00 of 8.30 uur) en het sluitingsuur op zaterdag (15.00, 16.00 of 17.00 uur). Bel vooraf voor de actuele uren.</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><strong>Slagerij Kurt</strong> · Tremelo · slagerij en traiteur</div>
+<div>Telefoon: <a href="tel:+3216533847">016 53 38 47</a></div>
+<p class="concept">Conceptwebsite, gemaakt als voorbeeld. Dit is niet de officiële website van Slagerij Kurt. Openingsuren, prijzen en aanbod op deze pagina zijn te bevestigen bij de zaak zelf.</p>
+</div></footer>
+<div class="stickybar"><a href="tel:+3216533847">Bel nu</a><a href="#contact">Adres en uren</a></div>
+<script>
+document.querySelectorAll('[data-tabs]').forEach(function(g){
+ var btns=g.querySelectorAll('.tabs button'),panels=g.querySelectorAll('.panel');
+ btns.forEach(function(b,i){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on')});panels.forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');panels[i].classList.add('on');});});
+});
+var day=(new Date().getDay()+6)%7;
+document.querySelectorAll('tr[data-day]').forEach(function(r){if(+r.dataset.day===day)r.classList.add('today')});
+document.querySelectorAll('.chips').forEach(function(g){
+ g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  if(g.dataset.multi){b.classList.toggle('on')}else{g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
+  g.dispatchEvent(new Event('change',{bubbles:true}));});});
+});
+
+var grams={'BBQ':[300,400,500],'Gourmet':[250,350,450],'Fondue':[200,300,400]};
+var level={'Licht':0,'Normaal':1,'Stevige eters':2};
+function updMeat(){
+ var p=+document.getElementById('people').value;
+ document.getElementById('peopleOut').textContent=p+' personen';
+ var plan=document.querySelector('#plan button.on').textContent;
+ var app=document.querySelector('#appetite button.on').textContent;
+ var g=grams[plan][level[app]],total=p*g;
+ var kg=(total/1000).toFixed(1).replace('.',',');
+ document.getElementById('meatOut').innerHTML='<strong>Richtlijn:</strong> reken op ongeveer '+g+' gram vlees per persoon voor '+plan.toLowerCase()+' met '+app.toLowerCase()+'e trek. Voor '+p+' personen is dat ongeveer <strong>'+kg+' kg</strong> in totaal, verdeeld over enkele soorten. De slager bevestigt de juiste hoeveelheid voor jouw menu en bijgerechten.';
+}
+document.getElementById('people').addEventListener('input',updMeat);
+document.getElementById('plan').addEventListener('change',updMeat);
+document.getElementById('appetite').addEventListener('change',updMeat);updMeat();
+</script>
+</body>
+</html>

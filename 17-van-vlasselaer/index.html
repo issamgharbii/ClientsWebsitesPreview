@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Garage Van Vlasselaer — Wespelaar (Haacht)</title>
+<meta name="description" content="Onafhankelijke garage in Wespelaar voor onderhoud en herstelling van auto's. Bel +32 16 60 61 08.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0c2233; --navy-2:#12334a; --navy-3:#1a4562;
+    --amber:#f5a400; --amber-dark:#a86e00;
+    --bg:#eef2f5; --paper:#ffffff; --ink:#16232c; --muted:#4d5f69;
+    --line:#d8e1e7; --note-bg:#fff6e0; --note-line:#ecd28a;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:"Barlow Condensed","Barlow",sans-serif;line-height:1.05;margin:0}
+  a{color:var(--navy-3)}
+  :focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:4px}
+
+  .topbar{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;border-bottom:3px solid var(--amber)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;min-height:44px}
+  .brand-mark{width:40px;height:40px;flex:none;background:var(--amber);border-radius:9px;display:grid;place-items:center}
+  .brand-name{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.02em;line-height:1;display:block}
+  .brand-sub{font-size:.78rem;color:#b9cbd7;letter-spacing:.08em;text-transform:uppercase}
+  .topnav{display:none;gap:26px}
+  .topnav a{color:#dbe7ef;text-decoration:none;font-weight:600;padding:10px 2px}
+  .topnav a:hover{color:#fff}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--amber);color:#1a1200;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 22px;min-height:48px;font-size:1.02rem;border:2px solid var(--amber);transition:background .15s ease}
+  .btn:hover{background:#ffb81f}
+  .btn svg{flex:none}
+  .btn-ghost{background:transparent;color:#fff;border-color:#5b7d94}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .btn-small{padding:9px 17px;min-height:44px;font-size:.97rem;white-space:nowrap}
+  @media(min-width:760px){.topnav{display:flex}}
+  .brand-name,.brand-sub{white-space:nowrap}
+  @media(max-width:560px){
+    .brand{gap:9px}
+    .brand-mark{width:36px;height:36px}
+    .brand-name{font-size:1.12rem}
+    .brand-sub{font-size:.68rem;letter-spacing:.06em}
+    .topbar .btn-small{padding:8px 13px;font-size:.88rem}
+  }
+
+  .hero{background:linear-gradient(160deg,var(--navy) 55%,var(--navy-2));color:#fff;overflow:hidden}
+  .hero .wrap{padding-top:44px}
+  .kicker{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700;color:var(--amber)}
+  .kicker::before{content:"";width:26px;height:3px;background:var(--amber);border-radius:2px}
+  .hero h1{font-size:clamp(2.6rem,8.5vw,4.4rem);font-weight:700;margin:14px 0 12px;max-width:13ch}
+  .hero h1 .accent{color:var(--amber)}
+  .hero p.lead{font-size:1.16rem;color:#cfdee8;max-width:34rem;margin:0 0 22px}
+  .rating{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px 8px 12px;font-weight:600;margin-bottom:24px}
+  .rating .stars{color:var(--amber);letter-spacing:2px;font-size:1.05rem}
+  .rating small{color:#b9cbd7;font-weight:500}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+  .hero-art{display:block;width:100%;height:auto}
+  .hazard{height:10px;background:repeating-linear-gradient(-45deg,var(--amber) 0 18px,var(--navy) 18px 36px)}
+
+  section{padding:46px 0 8px}
+  .sec-head{margin-bottom:22px}
+  .sec-head .kicker{color:var(--amber-dark)}
+  .sec-head .kicker::before{background:var(--amber)}
+  .sec-head h2{font-size:clamp(1.9rem,5.5vw,2.6rem);font-weight:700;color:var(--navy);margin-top:8px}
+  .sec-head p{color:var(--muted);max-width:38rem;margin:8px 0 0}
+
+  .grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:960px){.grid-4{grid-template-columns:repeat(4,1fr)}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card .icon{width:48px;height:48px;border-radius:12px;background:var(--navy);display:grid;place-items:center;margin-bottom:14px}
+  .card h3{font-size:1.4rem;font-weight:600;color:var(--navy);margin-bottom:6px}
+  .card p{margin:0;color:var(--muted)}
+  .badge{display:inline-block;background:var(--note-bg);border:1px solid var(--note-line);color:#7a5a00;font-size:.74rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:3px;font-family:"Barlow",sans-serif}
+
+  .steps{display:grid;grid-template-columns:1fr;gap:14px;counter-reset:step}
+  @media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:var(--navy);color:#e6eff5;border-radius:var(--radius);padding:24px}
+  .step::before{counter-increment:step;content:counter(step);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:2.6rem;line-height:1;color:var(--amber);display:block;margin-bottom:10px}
+  .step h3{font-size:1.35rem;font-weight:600;color:#fff;margin-bottom:5px}
+  .step p{margin:0;color:#b9cbd7}
+  .step a{color:var(--amber);font-weight:700;text-decoration:none}
+
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:820px){.about-grid{grid-template-columns:1.5fr 1fr}}
+  .about-grid p{margin:0 0 12px;color:#33454f}
+  .about-grid p:last-child{margin-bottom:0}
+  .plate{background:var(--navy);color:#fff;border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;justify-content:center}
+  .plate .score{font-family:"Barlow Condensed",sans-serif;font-size:4.2rem;font-weight:700;line-height:1;color:#fff}
+  .plate .score span{font-size:1.6rem;color:#b9cbd7}
+  .plate .stars{color:var(--amber);letter-spacing:3px;font-size:1.3rem;margin:6px 0}
+  .plate p{margin:0;color:#b9cbd7}
+  .note{background:var(--note-bg);border:1px solid var(--note-line);border-radius:12px;padding:14px 16px;color:#5f4a08;margin:16px 0 0}
+  .note strong{color:#4a3905}
+
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media(min-width:820px){.contact-grid{grid-template-columns:1fr 1fr}}
+  .hours{width:100%;border-collapse:collapse}
+  .hours th,.hours td{text-align:left;padding:10px 2px;border-bottom:1px solid var(--line);vertical-align:top}
+  .hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
+  .hours th{font-weight:600;color:var(--navy);white-space:nowrap;padding-right:16px}
+  .hours td{color:#33454f}
+  .contact-line{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+  .contact-line svg{flex:none;margin-top:2px}
+  .contact-line .label{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:700}
+  .contact-line .value{font-weight:600;color:var(--navy);font-size:1.06rem}
+  .contact-line a.value{text-decoration:none;display:inline-block;padding:2px 0}
+  .contact-line a.value:hover{text-decoration:underline}
+
+  details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+  summary{font-weight:700;color:var(--navy);cursor:pointer;padding:17px 20px;min-height:48px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:"Barlow Condensed",sans-serif;font-size:1.6rem;line-height:1;color:var(--amber-dark);flex:none}
+  details[open] summary::after{content:"–"}
+  details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+  details p a{padding:2px 0}
+
+  .cta-band{background:var(--navy);color:#fff;border-radius:20px;padding:32px 26px;text-align:center;margin:46px 0 8px}
+  .cta-band h2{font-size:clamp(1.9rem,5.5vw,2.5rem);font-weight:700}
+  .cta-band p{color:#b9cbd7;margin:10px auto 22px;max-width:30rem}
+
+  footer{padding:36px 0 30px;color:var(--muted);font-size:.92rem}
+  footer .wrap{border-top:1px solid var(--line);padding-top:22px}
+  footer p{margin:0 0 6px}
+  footer a{padding:2px 0}
+
+  .sticky-call{position:fixed;left:14px;right:14px;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:30;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--amber);color:#1a1200;font-weight:700;font-size:1.08rem;text-decoration:none;border-radius:999px;padding:16px 22px;min-height:56px;box-shadow:0 12px 30px rgba(12,34,51,.35)}
+  @media(min-width:760px){
+    body{padding-bottom:0}
+    .sticky-call{left:auto;right:26px}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Garage Van Vlasselaer — naar boven">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0c2233" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">Van Vlasselaer</span>
+        <span class="brand-sub">Garage · Wespelaar</span>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Hoofdmenu">
+      <a href="#diensten">Diensten</a>
+      <a href="#over">Over ons</a>
+      <a href="#uren">Openingsuren</a>
+      <a href="#faq">Vragen</a>
+    </nav>
+    <a class="btn btn-small" href="tel:+3216606108">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+      +32 16 60 61 08
+    </a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="kicker">Onafhankelijke garage · Haacht</span>
+    <h1>Uw auto in <span class="accent">goede handen</span>, dicht bij huis.</h1>
+    <p class="lead">Onderhoud en herstelling van auto&rsquo;s in Wespelaar. Bel ons, bespreek het probleem en maak een afspraak — zonder omwegen.</p>
+    <div>
+      <span class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4,8/5 <small>· 39 recensies (externe bronnen)</small></span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="tel:+3216606108">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        Bel de garage
+      </a>
+      <a class="btn btn-ghost" href="#diensten">Bekijk de diensten</a>
+    </div>
+
+    <svg class="hero-art" viewBox="0 0 980 300" role="img" aria-label="Illustratie van een auto op een brug in een garage" preserveAspectRatio="xMidYMax meet">
+      <rect x="60" y="36" width="860" height="8" rx="4" fill="#1a4562"/>
+      <rect x="120" y="44" width="10" height="34" fill="#1a4562"/>
+      <rect x="850" y="44" width="10" height="34" fill="#1a4562"/>
+      <circle cx="125" cy="92" r="13" fill="#f5a400"/>
+      <circle cx="855" cy="92" r="13" fill="#f5a400"/>
+      <path d="M125 92 L300 205 M855 92 L680 205" stroke="rgba(245,164,0,.22)" stroke-width="40" stroke-linecap="round"/>
+      <rect x="238" y="150" width="20" height="128" rx="4" fill="#1a4562"/>
+      <rect x="722" y="150" width="20" height="128" rx="4" fill="#1a4562"/>
+      <path d="M258 242 L362 224 M722 242 L618 224" stroke="#f5a400" stroke-width="10" stroke-linecap="round"/>
+      <path d="M215 218 C215 196 232 186 268 180 L330 122 C344 108 362 100 392 100 L560 100 C596 100 620 112 648 140 L688 178 C736 186 765 196 765 218 L765 226 L700 226 A52 52 0 0 0 596 226 L392 226 A52 52 0 0 0 288 226 L215 226 Z" fill="#f5a400"/>
+      <path d="M352 172 L404 118 L478 118 L478 172 Z" fill="#0c2233"/>
+      <path d="M494 172 L494 118 L552 118 C580 118 600 130 624 154 L640 172 Z" fill="#0c2233"/>
+      <rect x="215" y="204" width="550" height="7" fill="#0c2233" opacity=".25"/>
+      <circle cx="340" cy="226" r="40" fill="#0c2233"/>
+      <circle cx="340" cy="226" r="19" fill="#dbe7ef"/>
+      <circle cx="648" cy="226" r="40" fill="#0c2233"/>
+      <circle cx="648" cy="226" r="19" fill="#dbe7ef"/>
+      <rect x="228" y="188" width="34" height="12" rx="6" fill="#fff3d6"/>
+      <rect x="724" y="188" width="34" height="12" rx="6" fill="#ffdf9e"/>
+      <rect x="0" y="278" width="980" height="6" fill="#1a4562"/>
+      <path d="M60 292 H920" stroke="#1a4562" stroke-width="4" stroke-dasharray="26 18" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="hazard" aria-hidden="true"></div>
+</div>
+
+<main>
+  <section id="diensten">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Diensten</span>
+        <h2>Waarmee kunnen we helpen?</h2>
+        <p>Van regulier onderhoud tot een onverwacht defect: bel vooraf, dan bespreken we samen wat er nodig is en wanneer het past.</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#f5a400" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
+          <h3>Onderhoud</h3>
+          <p>Regulier onderhoud van uw wagen, zodat u zorgeloos blijft rijden. Details en planning bevestigen we telefonisch.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#f5a400" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M8 11h6M11 8v6"/></svg></div>
+          <h3>Herstellingen</h3>
+          <p>Een defect of een waarschuwingslampje? We zoeken de oorzaak en bespreken de herstelling met u vooraf.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#f5a400" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M12 3l-3 3M12 3l3 3M12 21l-3-3M12 21l3-3M4.2 7.5l15.6 9M4.2 7.5l.6 4.2M4.2 7.5 8.4 6.9M19.8 16.5l-.6-4.2m.6 4.2-4.2.6M19.8 7.5l-15.6 9m15.6-9-.6 4.2m.6-4.2-4.2-.6M4.2 16.5l.6-4.2m-.6 4.2 4.2.6"/></svg></div>
+          <h3>Airco<span class="badge">Te bevestigen</span></h3>
+          <p>Op dit adres staat ook &ldquo;Mobiele Airco Car&rdquo; vermeld. Vraag telefonisch na of airco-service wordt aangeboden.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#f5a400" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.4c-1.5 0-3-.4-4.2-1.1L3 20l1.2-5.1A8.4 8.4 0 1 1 21 11.5z"/></svg></div>
+          <h3>Advies vooraf</h3>
+          <p>Bel om het probleem te bespreken en vraag naar timing en een prijsindicatie vóór de werken starten.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Zo werkt het</span>
+        <h2>In drie stappen geregeld</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Bel ons</h3>
+          <p>Neem contact op via <a href="tel:+3216606108">+32 16 60 61 08</a> tijdens de openingsuren.</p>
+        </div>
+        <div class="step">
+          <h3>Bespreek het probleem</h3>
+          <p>Vertel wat er aan de hand is. We spreken af wat er gebeurt en wanneer u de wagen brengt.</p>
+        </div>
+        <div class="step">
+          <h3>Breng uw wagen binnen</h3>
+          <p>U vindt ons aan de Kruineikestraat 127 in Wespelaar. We houden u op de hoogte van de werken.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="over">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Over ons</span>
+        <h2>Een vertrouwd adres in Wespelaar</h2>
+      </div>
+      <div class="about-grid">
+        <div class="panel">
+          <p><strong>Garage Van Vlasselaer</strong> (Dirk) is een onafhankelijke garage voor autoreparatie en onderhoud aan de Kruineikestraat 127 in Wespelaar, deelgemeente van Haacht.</p>
+          <p>Geen grote keten, wel een lokale vakman die u rechtstreeks aan de lijn krijgt. U maakt telefonisch een afspraak en vraagt vooraf duidelijkheid over de werken, de timing en de prijs.</p>
+          <p class="note"><strong>Let op:</strong> oudere vermeldingen tonen nog een ander adres (Sint-Adriaanveld 2). Gebruik het adres op deze pagina en bevestig het gerust bij uw afspraak.</p>
+        </div>
+        <div class="plate" aria-label="Beoordeling: 4,8 op 5 op basis van 39 recensies in externe bronnen">
+          <div class="score">4,8<span>/5</span></div>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>Klanten beoordelen de garage met 4,8 op 5, op basis van 39 recensies in externe bronnen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="uren">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Openingsuren &amp; contact</span>
+        <h2>Wanneer en waar vindt u ons?</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="panel">
+          <table class="hours">
+            <tr><th scope="row">Maandag</th><td>8.45–12.00 · 13.00–15.15</td></tr>
+            <tr><th scope="row">Dinsdag – vrijdag</th><td>8.00–12.00 · 13.00–18.00</td></tr>
+            <tr><th scope="row">Zaterdag – zondag</th><td>Gesloten</td></tr>
+          </table>
+          <p class="note"><strong>Bel voor actuele openingsuren.</strong> Een andere bron vermeldt maandag tot vrijdag 8.00–12.00 en 13.00–19.00; de uren hierboven zijn dus nog te bevestigen met de garage.</p>
+        </div>
+        <div class="panel">
+          <div class="contact-line">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#a86e00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <div class="label">Adres</div>
+              <div class="value">Kruineikestraat 127<br>3150 Haacht (Wespelaar)</div>
+            </div>
+          </div>
+          <div class="contact-line">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#a86e00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+            <div>
+              <div class="label">Telefoon</div>
+              <a class="value" href="tel:+3216606108">+32 16 60 61 08</a>
+            </div>
+          </div>
+          <div class="contact-line">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#a86e00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div>
+              <div class="label">Afspraak</div>
+              <div class="value">Telefonisch, tijdens de openingsuren</div>
+            </div>
+          </div>
+          <p style="margin:18px 0 0"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Kruineikestraat+127%2C+3150+Haacht" target="_blank" rel="noopener">Route plannen</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Veelgestelde vragen</span>
+        <h2>Goed om te weten</h2>
+      </div>
+      <details>
+        <summary>Moet ik een afspraak maken?</summary>
+        <p>Bel vooraf om een afspraak te maken. Zo weet u zeker dat er tijd voor uw wagen is en kan het probleem al kort besproken worden.</p>
+      </details>
+      <details>
+        <summary>Kan ik online boeken of betalen?</summary>
+        <p>Nee, dat kan voorlopig niet. Bellen naar <a href="tel:+3216606108">+32 16 60 61 08</a> is de snelste manier om iets te regelen.</p>
+      </details>
+      <details>
+        <summary>Doen jullie ook airco-service?</summary>
+        <p>Dat is nog te bevestigen: op dit adres staat ook &ldquo;Mobiele Airco Car&rdquo; vermeld. Vraag het gerust na wanneer u belt.</p>
+      </details>
+      <details>
+        <summary>Wat zijn de actuele openingsuren?</summary>
+        <p>De vermeldingen spreken elkaar tegen (tot 18.00 of tot 19.00 uur). Bel voor de actuele openingsuren vóór u langskomt.</p>
+      </details>
+      <details>
+        <summary>Waar precies moet ik zijn?</summary>
+        <p>Kruineikestraat 127, 3150 Haacht (Wespelaar). Oudere vermeldingen tonen Sint-Adriaanveld 2; bevestig het adres bij uw afspraak.</p>
+      </details>
+
+      <div class="cta-band">
+        <h2>Probleem met de wagen?</h2>
+        <p>Bel Garage Van Vlasselaer en bespreek wat er aan de hand is. We denken graag met u mee.</p>
+        <a class="btn" href="tel:+3216606108">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+          +32 16 60 61 08
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Garage Van Vlasselaer</strong> · Kruineikestraat 127, 3150 Haacht (Wespelaar) · <a href="tel:+3216606108">+32 16 60 61 08</a></p>
+    <p>Conceptwebsite / mock-up — geen officiële website van Van Vlasselaer. Alle gegevens, openingsuren en diensten zijn te bevestigen met de zaak zelf. De illustratie is vormgeving, geen foto van de garage.</p>
+  </div>
+</footer>
+
+<a class="sticky-call" href="tel:+3216606108" aria-label="Bel Garage Van Vlasselaer op +32 16 60 61 08">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+  Bel de garage
+</a>
+
+</body>
+</html>

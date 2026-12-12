@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bloemen en Tuindecoratie Mimosa in Wezemaal | Conceptwebsite</title>
+<meta name="description" content="Bloemen en Tuindecoratie Mimosa, Bloemist en tuindecoratie in Wezemaal. Conceptvoorbeeld, geen officiele website.">
+<style>:root{--primary:#2f5d3a;--accent:#7fb069;--accent2:#e7a6b7;--bg:#f7f3e8;--ink:#243324;--font:Georgia,serif}</style>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff;padding:.65rem 1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.top b{letter-spacing:.02em}.top nav{display:none;gap:1rem;font-size:.92rem}.top nav a{text-decoration:none;opacity:.92}
+.callbtn{background:var(--accent);color:#fff;text-decoration:none;padding:.5rem .9rem;border-radius:999px;font-weight:700;white-space:nowrap}
+.hero{padding:3.2rem 1.2rem 2.6rem;background:linear-gradient(150deg,var(--primary),var(--ink));color:#fff;position:relative;overflow:hidden}
+.hero .wrap{max-width:1100px;margin:auto;position:relative;z-index:2}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:700;color:var(--accent2)}
+h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.08;margin:.6rem 0 1rem;max-width:16ch}
+.lead{font-size:1.12rem;max-width:62ch;opacity:.96}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:.45rem .8rem;border-radius:999px;font-size:.92rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{display:inline-block;text-decoration:none;font-weight:800;padding:.85rem 1.3rem;border-radius:14px;background:var(--accent);color:#fff}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.7)}
+.motif{position:absolute;right:-30px;bottom:-30px;width:300px;opacity:.22;z-index:1}
+section{padding:2.8rem 1.2rem}.wrap{max-width:1100px;margin:auto}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:.2rem 0 1rem;color:var(--primary)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800;color:var(--accent)}
+.grid{display:grid;gap:1rem}
+.card{background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:18px;padding:1.2rem;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.card h3{margin:.2rem 0 .5rem}.tag{display:inline-block;background:var(--bg);border:1px solid var(--accent2);color:var(--primary);border-radius:999px;padding:.15rem .6rem;font-size:.8rem;font-weight:700}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.filters button{border:2px solid var(--primary);background:#fff;color:var(--primary);padding:.45rem .9rem;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
+.filters button.on{background:var(--primary);color:#fff}
+.split{display:grid;gap:1.6rem}.panel{background:#fff;border-radius:20px;padding:1.4rem;border:1px solid rgba(0,0,0,.08)}
+.note{background:#fff8e1;border-left:6px solid var(--accent2);padding:1rem 1.2rem;border-radius:12px;margin:1.2rem 0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid #eee}th{background:var(--primary);color:#fff}
+details{background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:14px;padding:1rem 1.2rem;margin:.6rem 0}
+summary{font-weight:800;cursor:pointer}
+.tool{background:var(--ink);color:#fff;border-radius:22px;padding:1.6rem}
+.tool h2{color:#fff}.tool label{display:block;margin:.7rem 0}
+.tool input[type=number],.tool select,.tool textarea{width:100%;padding:.7rem;border-radius:10px;border:0;font-family:inherit;margin-top:.3rem}
+.tool input[type=range]{width:100%}
+.tool button{background:var(--accent);color:#fff;border:0;padding:.8rem 1.2rem;border-radius:12px;font-weight:800;cursor:pointer;font-family:inherit;margin-top:.8rem}
+.out{background:rgba(255,255,255,.12);border-radius:12px;padding:1rem;margin-top:1rem;white-space:pre-wrap}
+.checks label{background:rgba(255,255,255,.1);padding:.7rem .9rem;border-radius:12px}
+.stars{color:var(--accent2);letter-spacing:.15em;font-size:1.2rem}
+footer{background:var(--ink);color:#ddd;padding:2.2rem 1.2rem 6rem}
+footer .wrap{display:grid;gap:1rem}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:.6rem;padding:.6rem;background:rgba(255,255,255,.96);border-top:1px solid #ddd}
+.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.85rem;border-radius:12px;background:var(--primary);color:#fff}
+.sticky a:last-child{background:var(--accent)}
+
+.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.12)}
+.hero h1{text-wrap:balance}.lead{text-wrap:pretty}
+details[open]{border-color:var(--accent2)}summary:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+@media(max-width:520px){.hero{padding-top:2.2rem}.top b{font-size:.95rem}.callbtn{font-size:.85rem;padding:.45rem .7rem}section{padding:2rem 1rem}.tool{padding:1.1rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.top,.sticky,.tool,.filters{display:none}body{background:#fff}.hero{background:#fff;color:#000}footer{padding-bottom:1rem}}
+
+/* hero variants */
+body.poster .hero{text-align:center}body.poster h1{margin-inline:auto}body.poster .lead{margin:auto}body.poster .badges,body.poster .cta{justify-content:center}
+body.poster .card{border-top:8px solid var(--accent2)}
+body.split .hero{background:linear-gradient(90deg,var(--primary) 0 58%,var(--bg) 58% 100%)}
+body.split .hero .wrap{max-width:1100px}body.split h1{max-width:13ch}
+body.dark .hero{background:radial-gradient(circle at 80% 20%,var(--primary),var(--ink) 65%)}
+body.geometric .hero{background:var(--ink)}
+body.geometric .badge{border-radius:0}body.geometric .btn,body.geometric .card,body.geometric .panel{border-radius:0}
+body.geometric h2{border-left:10px solid var(--accent2);padding-left:.7rem}
+@media(min-width:760px){.top nav{display:flex}.grid{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.15fr .85fr}.sticky{display:none}footer{padding-bottom:2.2rem}footer .wrap{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body class="split">
+<header class="top"><b>Bloemen en Tuindecoratie Mimosa</b><nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#uren">Openingsuren</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav><a class="callbtn" href="tel:+3216582110">Bel 016 58 21 10</a></header>
+<main>
+<section class="hero"><svg class="motif" viewBox="0 0 200 200" aria-hidden="true"><g fill="#fff"><circle cx="100" cy="45" r="26"/><circle cx="145" cy="80" r="26"/><circle cx="128" cy="128" r="26"/><circle cx="72" cy="128" r="26"/><circle cx="55" cy="80" r="26"/><circle cx="100" cy="88" r="20" fill="#000" opacity=".25"/></g></svg><div class="wrap">
+<p class="kicker">Bloemen, planten en decoratie in Wezemaal</p>
+<h1>Een boeket dat zegt wat woorden niet kunnen.</h1>
+<p class="lead">Mimosa aan de Langestraat in Wezemaal is je lokale bloemist voor verse bloemen, kamerplanten, geschenken en tuindecoratie. Voor een verjaardag, een bedankje, een afscheid of gewoon omdat het dinsdag is, behalve dat Mimosa op dinsdag gesloten is.</p>
+<div class="badges"><span class="badge">Bloemist en tuindecoratie</span><span class="badge">Wezemaal</span><span class="badge">4,7 uit 5, op basis van 42 beoordelingen in de aangeleverde lijst</span></div>
+<div class="cta"><a class="btn" href="tel:+3216582110">Bel 016 58 21 10</a><a class="btn ghost" href="#aanbod">Bekijk het aanbod</a></div>
+</div></section>
+
+<section id="aanbod"><div class="wrap">
+<p class="eyebrow">Aanbod</p><h2>Waarvoor je hier terecht kan</h2>
+<p>Filter op categorie en ontdek het aanbod. Prijzen en beschikbaarheid worden bewust niet ingevuld tot de zaak ze bevestigt, zodat dit concept geen valse beloftes maakt.</p>
+<div class="filters"><button type="button" data-f="Alles" class="on">Alles</button><button type="button" data-f="Bloemen" class="">Bloemen</button><button type="button" data-f="Planten" class="">Planten</button><button type="button" data-f="Tuin" class="">Tuin</button><button type="button" data-f="Geschenken" class="">Geschenken</button><button type="button" data-f="Seizoen" class="">Seizoen</button></div>
+<div class="grid"><article class="card" data-cat="Bloemen"><span class="tag">Bloemen</span><h3>Verse boeketten</h3><p>Samengesteld in de winkel, afgestemd op de gelegenheid en je budget.</p></article><article class="card" data-cat="Planten"><span class="tag">Planten</span><h3>Kamerplanten</h3><p>Groen voor thuis of op kantoor, met advies over licht en water.</p></article><article class="card" data-cat="Tuin"><span class="tag">Tuin</span><h3>Tuindecoratie</h3><p>Decoratie en accenten om je tuin of terras af te werken.</p></article><article class="card" data-cat="Geschenken"><span class="tag">Geschenken</span><h3>Geschenken</h3><p>Kleine attenties om bij een boeket te voegen of apart te geven.</p></article><article class="card" data-cat="Bloemen"><span class="tag">Bloemen</span><h3>Rouw en afscheid</h3><p>Sereen bloemwerk, bespreek de mogelijkheden rustig in de winkel of per telefoon.</p></article><article class="card" data-cat="Seizoen"><span class="tag">Seizoen</span><h3>Seizoensbloemen</h3><p>Wat het seizoen brengt, van voorjaarsbollen tot herfstkleuren. Aanbod wisselt.</p></article></div>
+<div class="note"><strong>Te bevestigen:</strong> Het sluitingsuur verschilt per bron: 18.00 of 19.00 uur, en op zondag 14.00 of 16.00 uur. Bevestig de uren voor publicatie. Levering en online bestellen worden in dit concept niet beloofd.</div>
+</div></section>
+
+<section id="tool"><div class="wrap"><div class="tool">
+<p class="eyebrow">Handig hulpmiddel</p><h2>Welk boeket past bij je gelegenheid?</h2><p>Kies een gelegenheid en krijg een suggestie om in de winkel te bespreken. Geen bestelling, wel een goed startpunt.</p>
+<label>Gelegenheid<select id="occ"><option value="verjaardag">Verjaardag</option><option value="bedankt">Bedankt zeggen</option><option value="liefde">Romantisch</option><option value="afscheid">Afscheid en rouw</option><option value="zomaar">Zomaar, voor thuis</option><option value="nieuwe woning">Nieuwe woning</option></select></label>
+<label>Sfeer<select id="mood"><option value="kleurrijk">Kleurrijk en vrolijk</option><option value="zacht">Zacht en pastel</option><option value="sereen">Sereen en rustig</option><option value="groen">Veel groen, natuurlijk</option></select></label>
+<button type="button" id="make">Geef een suggestie</button><div class="out" id="out">Kies en klik.</div>
+</div></div></section>
+
+<section id="over"><div class="wrap split">
+<div class="panel"><p class="eyebrow">Over ons</p><h2>De bloemist van het dorp</h2><p>Mimosa staat in de ondernemersgids van Rotselaar als bloemen en planten zaak aan de Langestraat 41 in Wezemaal, met Marc Van Leemputten als contactpersoon volgens Handelsgids.</p><p>Met 4,7 op 5 uit 42 beoordelingen is dit duidelijk een zaak waar klanten graag terugkomen. Alleen online is Mimosa vandaag vooral een Handelsgids subdomein, en dat doet de winkel tekort.</p><p>Een eigen site met seizoensaanbod, gelegenheden, openingsuren en een duidelijke belknop zou nieuwe klanten veel sneller over de drempel helpen.</p></div>
+<div class="panel"><p class="eyebrow">Wat klanten waarderen</p><div class="stars" aria-hidden="true">★★★★★</div>
+<p>4,7 uit 5, op basis van 42 beoordelingen in de aangeleverde lijst. Thema's die in online reacties terugkomen:</p><ul><li>Hoge klanttevredenheid, 4,7 op 5</li><li>Breed aanbod van bloemen tot tuindecoratie</li><li>Ook op zondagvoormiddag open volgens de bronnen</li></ul>
+<p>Deze samenvatting is gebaseerd op publieke vermeldingen en moet door de zaak nagekeken worden voor publicatie.</p></div>
+</div></section>
+
+<section id="uren"><div class="wrap split">
+<div><p class="eyebrow">Openingsuren</p><h2>Wanneer je kan langskomen</h2>
+<p>Uren kunnen afwijken op feestdagen en tijdens vakanties. Bel bij twijfel even vooraf, dat bespaart een verplaatsing.</p>
+<table><thead><tr><th>Dag</th><th>Uren</th></tr></thead><tbody><tr><th scope='row'>Maandag</th><td>9.00 tot 18.00 of 19.00, te bevestigen</td></tr><tr><th scope='row'>Dinsdag</th><td>Gesloten</td></tr><tr><th scope='row'>Woensdag</th><td>9.00 tot 18.00 of 19.00, te bevestigen</td></tr><tr><th scope='row'>Donderdag</th><td>9.00 tot 18.00 of 19.00, te bevestigen</td></tr><tr><th scope='row'>Vrijdag</th><td>9.00 tot 18.00 of 19.00, te bevestigen</td></tr><tr><th scope='row'>Zaterdag</th><td>9.00 tot 18.00 of 19.00, te bevestigen</td></tr><tr><th scope='row'>Zondag</th><td>9.00 tot 14.00 of 16.00, te bevestigen</td></tr></tbody></table></div>
+<div class="panel" id="contact"><p class="eyebrow">Contact en locatie</p><h2>Kom langs of bel</h2>
+<p><strong>Bloemen en Tuindecoratie Mimosa</strong><br>Langestraat 41, 3111 Wezemaal<br>Telefoon: <a href="tel:+3216582110">016 58 21 10</a></p>
+<p><a class="btn" href="tel:+3216582110">Bel nu</a></p>
+<p>Route plannen kan via je favoriete kaartenapp met het adres hierboven. Controleer eerst of het adres bevestigd is, zie de opmerking bij het aanbod.</p></div>
+</div></section>
+
+
+<section><div class="wrap"><p class="eyebrow">Zo werkt het</p><h2>Van eerste vraag tot tevreden buiten</h2>
+<p>Een goede lokale zaak maakt het eenvoudig. Deze stappen tonen hoe een bezoek aan Bloemen en Tuindecoratie Mimosa eruit kan zien, zonder online bestelling of boeking te beloven die er vandaag misschien nog niet is.</p>
+<div class="grid"><article class="card"><span class="tag">Stap 1</span><h3>Vertel de gelegenheid</h3><p>Verjaardag, bedankje of afscheid, de sfeer bepaalt het boeket.</p></article><article class="card"><span class="tag">Stap 2</span><h3>Kies kleuren en budget</h3><p>De bloemist stelt samen wat het seizoen biedt.</p></article><article class="card"><span class="tag">Stap 3</span><h3>Haal op of vraag naar levering</h3><p>Levering wordt niet beloofd in dit concept, vraag het na.</p></article><article class="card"><span class="tag">Stap 4</span><h3>Verzorg je bloemen</h3><p>Vers water, schuin aansnijden en niet in de volle zon.</p></article></div></div></section>
+<section><div class="wrap"><p class="eyebrow">Uitgelicht</p><h2>Meer over het aanbod</h2>
+<p>Elke dienst hieronder verdient een eigen plek op een definitieve website, met echte foto's, actuele prijzen en bevestigde details van de zaak zelf. In dit concept tonen we alvast de structuur en de toon.</p>
+<div class="grid"><article class="card"><h3>Verse boeketten in Wezemaal</h3><p>Samengesteld in de winkel, afgestemd op de gelegenheid en je budget. Bij Bloemen en Tuindecoratie Mimosa bespreek je dit persoonlijk, zodat het aanbod past bij je smaak, je budget en het moment. Twijfel je? Bel 016 58 21 10 en vraag naar de mogelijkheden van vandaag. Zo vermijd je verrassingen en weet je meteen wat er kan, wat er te bevestigen valt en wanneer je best langskomt.</p></article><article class="card"><h3>Kamerplanten in Wezemaal</h3><p>Groen voor thuis of op kantoor, met advies over licht en water. Bij Bloemen en Tuindecoratie Mimosa bespreek je dit persoonlijk, zodat het aanbod past bij je smaak, je budget en het moment. Twijfel je? Bel 016 58 21 10 en vraag naar de mogelijkheden van vandaag. Zo vermijd je verrassingen en weet je meteen wat er kan, wat er te bevestigen valt en wanneer je best langskomt.</p></article><article class="card"><h3>Tuindecoratie in Wezemaal</h3><p>Decoratie en accenten om je tuin of terras af te werken. Bij Bloemen en Tuindecoratie Mimosa bespreek je dit persoonlijk, zodat het aanbod past bij je smaak, je budget en het moment. Twijfel je? Bel 016 58 21 10 en vraag naar de mogelijkheden van vandaag. Zo vermijd je verrassingen en weet je meteen wat er kan, wat er te bevestigen valt en wanneer je best langskomt.</p></article><article class="card"><h3>Geschenken in Wezemaal</h3><p>Kleine attenties om bij een boeket te voegen of apart te geven. Bij Bloemen en Tuindecoratie Mimosa bespreek je dit persoonlijk, zodat het aanbod past bij je smaak, je budget en het moment. Twijfel je? Bel 016 58 21 10 en vraag naar de mogelijkheden van vandaag. Zo vermijd je verrassingen en weet je meteen wat er kan, wat er te bevestigen valt en wanneer je best langskomt.</p></article><article class="card"><h3>Rouw en afscheid in Wezemaal</h3><p>Sereen bloemwerk, bespreek de mogelijkheden rustig in de winkel of per telefoon. Bij Bloemen en Tuindecoratie Mimosa bespreek je dit persoonlijk, zodat het aanbod past bij je smaak, je budget en het moment. Twijfel je? Bel 016 58 21 10 en vraag naar de mogelijkheden van vandaag. Zo vermijd je verrassingen en weet je meteen wat er kan, wat er te bevestigen valt en wanneer je best langskomt.</p></article><article class="card"><h3>Seizoensbloemen in Wezemaal</h3><p>Wat het seizoen brengt, van voorjaarsbollen tot herfstkleuren. Aanbod wisselt. Bij Bloemen en Tuindecoratie Mimosa bespreek je dit persoonlijk, zodat het aanbod past bij je smaak, je budget en het moment. Twijfel je? Bel 016 58 21 10 en vraag naar de mogelijkheden van vandaag. Zo vermijd je verrassingen en weet je meteen wat er kan, wat er te bevestigen valt en wanneer je best langskomt.</p></article></div></div></section>
+<section><div class="wrap split">
+<div class="panel"><p class="eyebrow">Waarom lokaal</p><h2>Een zaak uit Wezemaal, voor Wezemaal</h2>
+<p>Lokale zaken kennen hun klanten bij naam, onthouden voorkeuren en staan klaar met advies dat je online nooit krijgt. Bloemen en Tuindecoratie Mimosa is daar een voorbeeld van: bereikbaar, persoonlijk en geworteld in de buurt.</p>
+<p>Een eigen website vervangt dat persoonlijke contact niet. Ze maakt het alleen makkelijker om de zaak te vinden, de uren te controleren en vooraf te bellen. Precies wat nieuwe inwoners en voorbijgangers nodig hebben om klant te worden.</p>
+<p>Daarom zet dit concept in op duidelijke informatie, een zichtbare belknop, eerlijke vermeldingen van wat nog te bevestigen is en een uitstraling die past bij de zaak in plaats van een generieke template.</p></div>
+<div class="panel"><p class="eyebrow">Voor de zaak zelf</p><h2>Wat een definitieve site nog nodig heeft</h2>
+<ul><li>Bevestigde openingsuren, ook voor feestdagen en vakanties.</li><li>Actuele prijzen of een prijslijst die makkelijk bij te werken is.</li><li>Echte foto's van de zaak, het team en het aanbod.</li><li>Een correct adres met route en parkeerinformatie.</li><li>Eventueel online bestellen of boeken, alleen als dat echt aangeboden wordt.</li><li>Een eigen domeinnaam in plaats van een gratis subdomein of alleen Facebook.</li></ul>
+<p>Met die gegevens wordt dit concept een volwaardige website die klanten helpt en de zaak tijd bespaart aan de telefoon.</p></div>
+</div></section>
+<section><div class="wrap"><p class="eyebrow">Door het jaar heen</p><h2>Elk seizoen een reden om langs te komen</h2><p>Een levendige website groeit mee met het jaar. Seizoenspagina's, acties en aangepaste uren houden klanten op de hoogte zonder dat ze moeten zoeken op sociale media. Voor Bloemen en Tuindecoratie Mimosa betekent dat: in de lente de aandacht trekken met iets nieuws, in de zomer inspelen op spontane bezoeken, in de herfst inzetten op gezelligheid en in de winter tijdig communiceren over feestdagen. Elk seizoen krijgt zo een eigen verhaal, met echte foto's en bevestigde informatie van de zaak zelf.</p><div class="grid"><article class="card"><span class="tag">Lente</span><h3>Lente bij Bloemen en Tuindecoratie Mimosa</h3><p>Nieuwe energie en frisse keuzes. Ideaal om iets nieuws te proberen en het seizoen goed te starten. In Wezemaal en omgeving weten klanten dat een telefoontje vooraf vaak het verschil maakt tussen wachten en meteen geholpen worden. Bel 016 58 21 10 voor het actuele aanbod, de uren van deze week en eventuele seizoensacties die de zaak zelf bevestigt. Zo blijft de informatie eerlijk en actueel, en hoeft niemand te gissen naar prijzen, beschikbaarheid of sluitingsdagen.</p></article><article class="card"><span class="tag">Zomer</span><h3>Zomer bij Bloemen en Tuindecoratie Mimosa</h3><p>Langere dagen, meer buiten leven en meer spontane bezoeken. Controleer vakantie uren vooraf. In Wezemaal en omgeving weten klanten dat een telefoontje vooraf vaak het verschil maakt tussen wachten en meteen geholpen worden. Bel 016 58 21 10 voor het actuele aanbod, de uren van deze week en eventuele seizoensacties die de zaak zelf bevestigt. Zo blijft de informatie eerlijk en actueel, en hoeft niemand te gissen naar prijzen, beschikbaarheid of sluitingsdagen.</p></article><article class="card"><span class="tag">Herfst</span><h3>Herfst bij Bloemen en Tuindecoratie Mimosa</h3><p>Warmte en gezelligheid nemen over. Het moment voor vertrouwde favorieten en persoonlijk advies. In Wezemaal en omgeving weten klanten dat een telefoontje vooraf vaak het verschil maakt tussen wachten en meteen geholpen worden. Bel 016 58 21 10 voor het actuele aanbod, de uren van deze week en eventuele seizoensacties die de zaak zelf bevestigt. Zo blijft de informatie eerlijk en actueel, en hoeft niemand te gissen naar prijzen, beschikbaarheid of sluitingsdagen.</p></article><article class="card"><span class="tag">Winter</span><h3>Winter bij Bloemen en Tuindecoratie Mimosa</h3><p>Feestdagen vragen planning. Bestel of reserveer tijdig en vraag naar aangepaste uren. In Wezemaal en omgeving weten klanten dat een telefoontje vooraf vaak het verschil maakt tussen wachten en meteen geholpen worden. Bel 016 58 21 10 voor het actuele aanbod, de uren van deze week en eventuele seizoensacties die de zaak zelf bevestigt. Zo blijft de informatie eerlijk en actueel, en hoeft niemand te gissen naar prijzen, beschikbaarheid of sluitingsdagen.</p></article></div><div class="note"><strong>Praktische tip:</strong> controleer altijd de actuele uren voor je vertrekt, zeker rond feestdagen. Dit concept vermeldt bewust wat nog te bevestigen is, zodat er geen valse verwachtingen ontstaan.</div></div></section>
+<section id="faq"><div class="wrap">
+<p class="eyebrow">Veelgestelde vragen</p><h2>Goed om te weten</h2><details><summary>Kan ik een boeket laten samenstellen?</summary><p>Ja, bespreek gelegenheid, kleuren en budget in de winkel of bel 016 58 21 10.</p></details><details><summary>Leveren jullie aan huis?</summary><p>Dat wordt in dit concept niet beloofd. Vraag het telefonisch na.</p></details><details><summary>Zijn jullie op zondag open?</summary><p>Volgens de bronnen wel, in de voormiddag tot 14.00 of 16.00 uur. Bevestig het uur.</p></details><details><summary>Verkopen jullie ook planten en decoratie?</summary><p>Ja, de zaak heet niet voor niets Bloemen en Tuindecoratie Mimosa.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><strong>Bloemen en Tuindecoratie Mimosa</strong><p>Bloemist en tuindecoratie in Wezemaal.<br>Langestraat 41, 3111 Wezemaal</p></div>
+<div><strong>Contact</strong><p>Telefoon: <a href="tel:+3216582110">016 58 21 10</a></p></div>
+<div><strong>Concept</strong><p>Dit is een conceptvoorbeeld en niet de officiele website van Bloemen en Tuindecoratie Mimosa. Gegevens, uren en aanbod moeten door de zaak bevestigd worden.</p></div>
+</div></footer>
+<div class="sticky"><a href="tel:+3216582110">Bel 016 58 21 10</a><a href="#aanbod">Aanbod</a></div>
+<script>
+document.querySelectorAll('.filters button').forEach(function(btn){btn.addEventListener('click',function(){
+ document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('on')});btn.classList.add('on');
+ var f=btn.dataset.f;document.querySelectorAll('.card[data-cat]').forEach(function(c){c.style.display=(f==='Alles'||c.dataset.cat===f)?'':'none';});});});
+document.getElementById('make').addEventListener('click',function(){
+ var o=document.getElementById('occ').value,m=document.getElementById('mood').value;
+ var tips={verjaardag:'een vrolijk gemengd boeket met seizoensbloemen',bedankt:'een warm boeket met een kaartje erbij',liefde:'een romantisch boeket in zachte of diepe tinten',afscheid:'sereen bloemwerk in rustige kleuren, bespreek dit persoonlijk',zomaar:'een klein boeket of een kamerplant voor thuis','nieuwe woning':'een kamerplant of een groen boeket dat lang mooi blijft'};
+ document.getElementById('out').textContent='Suggestie voor '+o+': '+tips[o]+', in een '+m+' sfeer. Bespreek kleuren, budget en beschikbaarheid in de winkel of bel 016 58 21 10.';});</script>
+</body>
+</html>

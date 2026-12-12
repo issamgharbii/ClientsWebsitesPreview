@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electrico Kampenhout, elektriciteitswerken en verlichting</title>
+<meta name="description" content="Elektricien in Kampenhout voor alle elektriciteitswerken en verlichting. Actief in Kampenhout en omgeving.">
+<style>:root{--bg:#f5f7fa;--alt:#e9eef5;--card:#ffffff;--ink:#0e1a2b;--muted:#4d6076;--line:#d2dce8;--accent:#f2c230;--accent2:#ffd95e;--accentdark:#9a7404;--onaccent:#0e1a2b;--soft:#fdf3d3;--headbg:#0e1a2b;--headink:#f5f7fa;--herobg:linear-gradient(125deg,#0e1a2b 55%,#1d3a5c);--heroink:#f5f7fa;--radius:16px;--font:'Segoe UI',system-ui,sans-serif;--display:'Segoe UI',system-ui,sans-serif;--emstyle:normal}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headink);backdrop-filter:blur(8px);border-bottom:3px solid var(--accent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.nav nav{display:none;gap:22px;font-size:.95rem}
+.nav nav a{text-decoration:none;opacity:.9}.nav nav a:hover{opacity:1;color:var(--accent2)}
+.callbtn{background:var(--accent);color:var(--onaccent);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.callbtn:hover{filter:brightness(1.08)}
+@media(min-width:820px){.nav nav{display:flex}}
+.hero{position:relative;overflow:hidden;background:var(--herobg);color:var(--heroink)}
+.hero .wrap{padding:56px 20px 64px;display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding:84px 20px 96px}}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.75rem;font-weight:800;color:var(--accent2);margin-bottom:14px}
+h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;margin-bottom:18px}
+h1 em{color:var(--accent2);font-style:var(--emstyle,italic)}
+.lead{font-size:1.13rem;opacity:.92;max-width:34em;margin-bottom:26px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--accent)}
+.btn.solid{background:var(--accent);color:var(--onaccent)}
+.btn.ghost{color:var(--heroink);border-color:currentColor;background:transparent}
+.btn:hover{transform:translateY(-1px)}
+.proof{display:flex;flex-wrap:wrap;gap:10px}
+.proof span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:600}
+.heroart{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+section{padding:62px 0}
+section.alt{background:var(--alt)}
+h2{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--muted);max-width:44em;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card h3{font-family:var(--display);font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+.icon{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.tag{display:inline-block;background:var(--soft);color:var(--accentdark);font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.tabs button{font:inherit;font-weight:700;padding:10px 19px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.panel{display:none}.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-family:var(--display)}
+tr.today td{background:var(--soft);font-weight:800}
+tr:last-child td{border-bottom:none}
+.note{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;font-size:.95rem;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.faq p{color:var(--muted);margin-top:10px}
+.tool{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:28px}
+.tool label{font-weight:700;display:block;margin:16px 0 7px}
+.tool select,.tool input[type=number],.tool input[type=text]{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.tool input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{font:inherit;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.chips button.on{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.result{margin-top:22px;background:var(--soft);border-radius:14px;padding:20px;font-size:1.02rem}
+.result strong{font-family:var(--display)}
+.steps{display:grid;gap:16px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step b.num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--onaccent);font-family:var(--display);margin-bottom:14px}
+.quote{font-size:1.05rem}
+.stars{color:var(--accent);letter-spacing:.15em;font-size:1.05rem;margin-bottom:10px}
+.contactgrid{display:grid;gap:18px}
+@media(min-width:820px){.contactgrid{grid-template-columns:1fr 1fr}}
+.bigphone{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;text-decoration:none;color:var(--accentdark)}
+footer{background:var(--headbg);color:var(--headink);padding:44px 0 110px;font-size:.93rem}
+footer .wrap{display:grid;gap:14px}
+footer a{color:var(--accent2)}
+.concept{opacity:.75;font-size:.85rem;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--headbg);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.stickybar a{text-align:center;text-decoration:none;font-weight:800;padding:13px 8px;border-radius:12px}
+.stickybar a:first-child{background:var(--accent);color:var(--onaccent)}
+.stickybar a:last-child{color:var(--headink)}
+@media(min-width:820px){.stickybar{display:none}footer{padding-bottom:44px}}
+.checklist{list-style:none}
+.checklist li{padding:9px 0 9px 34px;position:relative;border-bottom:1px dashed var(--line)}
+.checklist li:before{content:"✓";position:absolute;left:2px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--accentdark);display:grid;place-items:center;font-size:.8rem;font-weight:900}
+h1{letter-spacing:-.02em}.logo{text-transform:uppercase;letter-spacing:.14em}</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#top">Electrico<small>Kampenhout · elektricien</small></a>
+<nav><a href="#diensten">Diensten</a><a href="#verlichting">Verlichting</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32476878124">Bel 0476 87 81 24</a>
+</div></header>
+<main id="top">
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Elektricien · Kampenhout en omgeving</p>
+<h1>Alle elektriciteitswerken. <em>En verlichting die klopt.</em></h1>
+<p class="lead">Electrico in Kampenhout staat vermeld voor alle elektriciteitswerken en verlichting. Van een extra stopcontact tot een volledig verlichtingsplan, met geduld en afwerking tot in de puntjes.</p>
+<div class="btnrow"><a class="btn solid" href="tel:+32476878124">Bel 0476 87 81 24</a><a class="btn ghost" href="#verlichting">Verlichting plannen</a></div>
+<div class="proof"><span>★ 5,0 op 5 in online vermelding</span><span>Kampenhout en omgeving</span><span>Alle elektriciteitswerken</span></div>
+</div>
+<div class="heroart"><svg viewBox="0 0 520 460" role="img" aria-label="Illustratie van een gloeilamp met bliksem">
+<rect width="520" height="460" fill="#0e1a2b"/>
+<g stroke="#27435c" stroke-width="3" fill="none">
+<path d="M40 90 h120 v80"/><path d="M480 70 h-110 v90"/><path d="M60 390 h130 v-70"/><path d="M470 400 h-120 v-80"/>
+</g>
+<g fill="#f2c230"><circle cx="40" cy="90" r="8"/><circle cx="480" cy="70" r="8"/><circle cx="60" cy="390" r="8"/><circle cx="470" cy="400" r="8"/></g>
+<circle cx="260" cy="205" r="128" fill="#f7e8b8"/>
+<circle cx="260" cy="205" r="128" fill="none" stroke="#f2c230" stroke-width="5"/>
+<path d="M282 108 L218 222 h44 L240 308 L322 188 h-46 z" fill="#e8a20c"/>
+<rect x="222" y="338" width="76" height="18" rx="8" fill="#8fa6ba"/>
+<rect x="230" y="362" width="60" height="16" rx="8" fill="#6d8499"/>
+<path d="M244 384 h32 l-6 26 h-20 z" fill="#4a5f73"/>
+</svg></div>
+</div></section>
+
+
+<section id="diensten"><div class="wrap">
+<h2>Diensten</h2>
+<p class="sub">De vermelding is kort maar duidelijk: alle elektriciteitswerken en verlichting. Onderstaande invulling is een conceptvoorstel op basis van wat een elektricien doorgaans aanbiedt. Wat Electrico precies doet, bevestigt de zaak zelf.</p>
+<div class="grid c3">
+<div class="card"><div class="icon">💡</div><h3>Verlichting</h3><p>Verlichting die past bij je interieur en je gewoontes. Van functioneel werklicht in de keuken tot sfeerlicht in de woonkamer en tuinverlichting buiten.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>Stopcontacten en schakelaars</h3><p>Extra stopcontacten waar je ze nodig hebt, schakelaars vervangen of dimmers plaatsen. Kleine werken die het dagelijkse leven een stuk makkelijker maken.</p></div>
+<div class="card"><div class="icon">🏠</div><h3>Nieuwbouw en renovatie</h3><p>Volledige elektrische installaties voor nieuwbouw en grondige renovaties, van bekabeling tot verdeelbord. Vraag naar de aanpak en planning.</p></div>
+<div class="card"><div class="icon">⚡</div><h3>Verdeelbord en veiligheid</h3><p>Een verouderd bord vervangen, automaten bijplaatsen of je installatie klaar maken voor keuring. Veiligheid eerst, altijd.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>Herstellingen</h3><p>Een kring die uitvalt, een schakelaar die hapert of verlichting die flikkert. Laat de oorzaak opsporen in plaats van te blijven gokken.</p></div>
+<div class="card"><div class="icon">🌡️</div><h3>Uitbreidingen</h3><p>Extra kringen voor een thuiskantoor, laadpunt, warmtepomp of buitenkeuken. Bespreek vooraf wat je installatie aankan.</p></div>
+</div>
+<div class="note"><strong>Let op met de naam.</strong> De website electrico.be hoort volgens online bronnen bij een ander installatiebedrijf in Aarschot. Voor Electrico in Kampenhout werd geen eigen website gevonden. Bel dus het nummer op deze pagina en vraag naar de juiste contactgegevens.</div>
+</div></section>
+
+<section class="alt" id="verlichting"><div class="wrap">
+<h2>Hoeveel licht heeft je kamer nodig?</h2>
+<p class="sub">Een vuistregel in lumen per vierkante meter. Handig als voorbereiding voor een gesprek over verlichting. Het echte plan hangt af van plafondhoogte, kleuren en daglicht.</p>
+<div class="tool">
+<label>Welke ruimte?</label>
+<div class="chips" id="room"><button class="on">Woonkamer</button><button>Keuken</button><button>Badkamer</button><button>Slaapkamer</button><button>Thuiskantoor</button></div>
+<label>Hoe groot is de ruimte?</label>
+<input type="range" id="sqm" min="4" max="60" step="1" value="24">
+<p style="margin-top:8px"><strong id="sqmOut">24 m²</strong></p>
+<div class="result" id="luxOut"></div>
+<p style="margin-top:18px"><a class="btn solid" href="tel:+32476878124">Bespreek je verlichting: 0476 87 81 24</a></p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Wat een klant zegt</h2>
+<p class="sub">Online staat een beoordeling van 5 op 5 voor Electrico. Weinig reviews, maar wel een die de toon zet.</p>
+<div class="grid c2">
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Heel tevreden. Met wat geduld komt alles picobello in orde. Zo vatte een klant het werk samen in een online review uit 2022.</p></div>
+<div class="card"><h3>Lokaal en bereikbaar</h3><p>Electrico is actief in Kampenhout en omgeving, vanuit de Brouwerijstraat. Korte lijnen, geen callcenter, gewoon de vakman zelf aan de lijn.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Veelgestelde vragen</h2>
+<p class="sub">Over werken, offertes en veiligheid.</p>
+<div class="faq"><details><summary>Doen jullie ook kleine werken?</summary><p>De vermelding spreekt over alle elektriciteitswerken. Of kleine klussen zoals een stopcontact of lamp erbij horen, vraag je best even telefonisch na.</p></details><details><summary>Kan ik een offerte vragen?</summary><p>Bel op 0476 87 81 24 en beschrijf je project. Voor grotere werken komt een vakman doorgaans eerst ter plaatse kijken. Hoe Electrico dat aanpakt, hoor je aan de telefoon.</p></details><details><summary>Is de website electrico.be van jullie?</summary><p>Volgens online bronnen hoort die site bij een ander bedrijf in Aarschot met dezelfde naam. Gebruik voor Kampenhout het telefoonnummer op deze pagina.</p></details><details><summary>Wat zijn de openingsuren?</summary><p>Er zijn online geen openingsuren gevonden. Bel tijdens de werkuren en laat een bericht na als er niet wordt opgenomen.</p></details><details><summary>Helpen jullie bij een afgekeurde installatie?</summary><p>Dat is online niet bevestigd. Beschrijf je keuringsverslag telefonisch, dan hoor je of Electrico de aanpassingen kan uitvoeren.</p></details></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow" style="color:var(--accentdark)">Meer over de zaak</p>
+<h2>Geduld en afwerking, dat is de review</h2>
+<p class="sub">Online staat er maar een beoordeling voor Electrico, maar het is een mooie: heel tevreden, met wat geduld komt alles picobello in orde. Die ene zin zegt veel over een vakman die niet overhaast werkt en afwerkt tot het klopt. Voor elektriciteitswerken is dat precies wat je wil.</p>
+<div class="grid c3"><div class="card"><div class="icon">💡</div><h3>Verlichting als speerpunt</h3><p>De vermelding noemt verlichting expliciet naast alle elektriciteitswerken. Goede verlichting is meer dan een lamp ophangen: het is lichtsterkte, kleur, richting en bediening die samen kloppen.</p></div><div class="card"><div class="icon">🏠</div><h3>In en rond Kampenhout</h3><p>Electrico is actief in Kampenhout en omgeving vanuit de Brouwerijstraat. Lokaal werken betekent korte verplaatsingen en een vakman die de buurt kent.</p></div><div class="card"><div class="icon">⚠️</div><h3>Naamgenoot in Aarschot</h3><p>Er bestaat een groter installatiebedrijf met dezelfde naam in Aarschot, met de website electrico.be. Voor de Kampenhoutse Electrico werd geen eigen site gevonden. Let dus op dat je de juiste contactgegevens gebruikt.</p></div><div class="card"><div class="icon">🔌</div><h3>Kleine werken, groot verschil</h3><p>Een extra stopcontact op de juiste plek, een dimmer in de woonkamer of tuinverlichting met sensor. Kleine ingrepen maken een huis elke dag aangenamer.</p></div><div class="card"><div class="icon">🛡️</div><h3>Veiligheid voorop</h3><p>Elektriciteit is geen doe-het-zelf voor wie er niets van kent. Een vakman werkt volgens de regels, met de juiste beveiligingen en een installatie die de keuring doorstaat.</p></div><div class="card"><div class="icon">📞</div><h3>Rechtstreeks contact</h3><p>Geen callcenter of keuzemenu, maar de vakman zelf aan de lijn op 0476 87 81 24. Sommige gidsen vermelden ook een vast nummer, 016 43 75 52, te bevestigen.</p></div></div>
+<h2 style="margin-top:52px;font-size:1.6rem">Dienstenoverzicht als concept</h2>
+<p class="sub">Een overzicht om je bezoek of bestelling voor te bereiden. Alles wat hier staat is een conceptvoorstel en wordt bevestigd door de zaak zelf voor het definitief op een echte website komt.</p>
+<table><tr><th>Onderwerp</th><th>Wat je kan verwachten</th><th>Te bevestigen</th></tr><tr><td><strong>Verlichting</strong></td><td>Binnen, buiten, sfeer en functioneel</td><td>Merken en advies</td></tr><tr><td><strong>Installaties</strong></td><td>Nieuwbouw en renovatie</td><td>Planning en offerte</td></tr><tr><td><strong>Herstellingen</strong></td><td>Storingen opsporen en oplossen</td><td>Spoed of niet</td></tr><tr><td><strong>Uitbreidingen</strong></td><td>Stopcontacten, kringen, laadpunt</td><td>Keuring inbegrepen of niet</td></tr><tr><td><strong>Contact</strong></td><td>Gsm bevestigd, vast nummer onzeker</td><td>E-mailadres toevoegen</td></tr></table>
+<h2 style="margin-top:52px;font-size:1.6rem">Zo verloopt het</h2>
+<p class="sub">Stap voor stap, zodat je weet waar je aan toe bent van eerste telefoontje tot afhaling of afronding.</p>
+<div class="steps"><div class="step"><b class="num">1</b><h3>Bel met je project</h3><p>Beschrijf wat je wil laten doen en waar. Foto's van de bestaande situatie helpen.</p></div><div class="step"><b class="num">2</b><h3>Advies en inschatting</h3><p>Je hoort wat er mogelijk is en wat het ongeveer kost.</p></div><div class="step"><b class="num">3</b><h3>Uitvoering</h3><p>De werken worden netjes uitgevoerd, met aandacht voor afwerking.</p></div><div class="step"><b class="num">4</b><h3>Controle en uitleg</h3><p>Alles wordt getest en je krijgt uitleg over de nieuwe installatie.</p></div></div>
+<div class="note"><strong>Veiligheidstip.</strong> Valt een kring regelmatig uit, blijf dan niet eindeloos de automaat terug aanzetten. Laat de oorzaak opsporen, want herhaald uitvallen wijst op een probleem dat erger kan worden.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Een elektricien zoeken in Kampenhout en omgeving</h2>
+<p style="color:var(--muted);margin-bottom:16px;max-width:52em">Wie in Kampenhout een elektricien zoekt, komt online vooral gidsvermeldingen tegen. Electrico staat daar vermeld met een korte maar duidelijke omschrijving: alle elektriciteitswerken en verlichting. Een beoordeling van 5 op 5 en een klant die schrijft dat alles met wat geduld picobello in orde komt, dat is de reputatie waar deze pagina op bouwt.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Het gebrek aan een eigen website is tegelijk het grootste groeipunt. Klanten willen diensten, een werkgebied en een manier om een offerte te vragen zien voor ze bellen. Met een duidelijke site zoals deze conceptpagina wordt Electrico vindbaar voor iedereen die in Kampenhout en omgeving een elektricien googelt.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Let wel op de naamgenoot in Aarschot, wiens website electrico.be is. Voor de Kampenhoutse Electrico bel je 0476 87 81 24. Zo kom je meteen bij de juiste vakman terecht voor je verlichting, stopcontacten, verdeelbord of volledige installatie.</p>
+<div class="card" style="text-align:center;padding:36px 26px;margin:30px 0">
+<p style="font-family:var(--display);font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35">"Alle elektriciteitswerken en verlichting, met geduld en afwerking tot in de puntjes."</p>
+</div>
+<h2 style="font-size:1.6rem">Nog vragen?</h2>
+<p class="sub">Extra antwoorden op vragen die klanten vaak stellen. Staat je vraag er niet bij, bel de zaak gerust even.</p>
+<div class="faq"><details><summary>Werken jullie ook voor bedrijven?</summary><p>Dat is online niet bevestigd. Beschrijf je project telefonisch, dan hoor je of het binnen het aanbod past.</p></details><details><summary>Kan ik materiaal zelf aankopen?</summary><p>Dat spreek je best vooraf af. Een vakman werkt het liefst met materiaal dat hij kent en waarop hij garantie kan geven.</p></details><details><summary>Hoe snel kunnen jullie komen?</summary><p>Dat hangt af van de planning en de grootte van het werk. Bel en leg je timing uit, dan krijg je een eerlijk antwoord.</p></details></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Kleine werken die je huis beter maken</h2>
+<p class="sub">Niet elk elektriciteitswerk is een volledige renovatie. Soms zijn het de kleine ingrepen die elke dag verschil maken.</p>
+<div class="grid c3">
+<div class="card"><div class="icon">🔆</div><h3>Dimmer in de woonkamer</h3><p>Van werklicht naar sfeerlicht met een draai. Een dimmer is een kleine ingreep met een groot effect op hoe je woonkamer aanvoelt in de avond.</p></div>
+<div class="card"><div class="icon">🔌</div><h3>Stopcontact op de juiste plek</h3><p>Geen verlengkabels meer over de vloer. Een extra stopcontact naast de bank, het bureau of het aanrecht maakt laden en werken een stuk makkelijker.</p></div>
+<div class="card"><div class="icon">🌙</div><h3>Tuinverlichting met sensor</h3><p>Veilig thuiskomen in het donker en een tuin die er ook in de avond mooi uitziet. Vraag naar de mogelijkheden voor jouw buitenruimte.</p></div>
+</div>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Contact en openingsuren</h2>
+<p class="sub">Kom langs, bel even vooraf of stuur je vraag door. Zo weet je zeker dat je niet voor een gesloten deur staat.</p>
+<div class="contactgrid">
+<div class="card"><span class="tag">Adres</span><h3>Electrico</h3>
+<p>Brouwerijstraat 22, 1910 Kampenhout</p>
+<p style="margin-top:16px"><a class="bigphone" href="tel:+32476878124">0476 87 81 24</a></p>
+
+<p style="margin-top:16px"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Brouwerijstraat+22+1910+Kampenhout" target="_blank" rel="noopener">Route plannen</a></p>
+</div>
+<div><table><tr><th>Dag</th><th>Openingsuren</th></tr><tr data-day="0"><td>Maandag</td><td>Op afspraak</td></tr><tr data-day="1"><td>Dinsdag</td><td>Op afspraak</td></tr><tr data-day="2"><td>Woensdag</td><td>Op afspraak</td></tr><tr data-day="3"><td>Donderdag</td><td>Op afspraak</td></tr><tr data-day="4"><td>Vrijdag</td><td>Op afspraak</td></tr><tr data-day="5"><td>Zaterdag</td><td>Te bevestigen</td></tr><tr data-day="6"><td>Zondag</td><td>Te bevestigen</td></tr></table><div class="note"><strong>Geen uren gevonden.</strong> Online staan geen openingsuren voor Electrico. Sommige gidsen vermelden het adres als Brouwerijstraat 22A en een vast nummer 016 43 75 52. Beide te bevestigen bij de zaak.</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><strong>Electrico</strong> · Kampenhout · elektricien</div>
+<div>Telefoon: <a href="tel:+32476878124">0476 87 81 24</a></div>
+<p class="concept">Conceptwebsite, gemaakt als voorbeeld. Dit is niet de officiële website van Electrico. Openingsuren, prijzen en aanbod op deze pagina zijn te bevestigen bij de zaak zelf.</p>
+</div></footer>
+<div class="stickybar"><a href="tel:+32476878124">Bel nu</a><a href="#contact">Adres en uren</a></div>
+<script>
+document.querySelectorAll('[data-tabs]').forEach(function(g){
+ var btns=g.querySelectorAll('.tabs button'),panels=g.querySelectorAll('.panel');
+ btns.forEach(function(b,i){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on')});panels.forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');panels[i].classList.add('on');});});
+});
+var day=(new Date().getDay()+6)%7;
+document.querySelectorAll('tr[data-day]').forEach(function(r){if(+r.dataset.day===day)r.classList.add('today')});
+document.querySelectorAll('.chips').forEach(function(g){
+ g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  if(g.dataset.multi){b.classList.toggle('on')}else{g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
+  g.dispatchEvent(new Event('change',{bubbles:true}));});});
+});
+
+var lux={'Woonkamer':[150,250],'Keuken':[300,500],'Badkamer':[300,500],'Slaapkamer':[100,200],'Thuiskantoor':[400,600]};
+function updLux(){
+ var room=document.querySelector('#room button.on').textContent;
+ var sqm=+document.getElementById('sqm').value;
+ document.getElementById('sqmOut').textContent=sqm+' m²';
+ var lo=lux[room][0]*sqm,hi=lux[room][1]*sqm;
+ document.getElementById('luxOut').innerHTML='<strong>Richtlijn:</strong> voor een '+room.toLowerCase()+' van '+sqm+' m² reken je op ongeveer <strong>'+lo.toLocaleString('nl-BE')+' tot '+hi.toLocaleString('nl-BE')+' lumen</strong> in totaal, verdeeld over meerdere lichtpunten. Een dimmer geeft je de keuze tussen werken en ontspannen. Electrico vertaalt dit naar een concreet plan voor jouw ruimte.';
+}
+document.getElementById('room').addEventListener('change',updLux);
+document.getElementById('sqm').addEventListener('input',updLux);updLux();
+</script>
+</body>
+</html>

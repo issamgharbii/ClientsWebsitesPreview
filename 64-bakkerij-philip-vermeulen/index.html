@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bakkerij Philip Vermeulen | Warme bakker in Schiplaken</title>
+<meta name="description" content="Bakkerij Philip Vermeulen in Schiplaken. De geur van vers brood aan de Bieststraat. Conceptwebsite, geen officiële site.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,serif;background:#fff8ee;color:#3b2314;line-height:1.65;padding-bottom:76px}
+a{color:inherit}h1,h2,h3{line-height:1.15;margin:.2em 0 .5em}h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.02em}h2{font-size:clamp(1.7rem,4vw,2.6rem)}p{margin:.6em 0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}.narrow{max-width:780px}.muted{opacity:.78}
+.topbar{position:sticky;top:0;z-index:20;background:#3b2314;color:#fff8ee;box-shadow:0 2px 18px rgba(0,0,0,.25)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:1.05rem;text-decoration:none}.nav{display:flex;gap:16px;font-size:.95rem}.nav a{text-decoration:none;opacity:.9}.nav a:hover{opacity:1;text-decoration:underline}
+@media(max-width:720px){.nav{display:none}}
+.hero{background:#3b2314;color:#fff8ee;background-image:repeating-linear-gradient(45deg,#d98e4a1e 0 2px,transparent 2px 30px),repeating-linear-gradient(-45deg,#d98e4a14 0 2px,transparent 2px 30px);padding:64px 0 72px;text-align:left}
+.hero .wrap{display:grid;gap:28px;align-items:center;grid-template-columns:1.25fr .75fr}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:#d98e4a;font-weight:800}
+.tagline{font-size:clamp(1.25rem,3vw,1.7rem);color:#d98e4a;font-weight:700}
+.badge{display:inline-block;background:#d98e4a;color:#3b2314;font-weight:800;padding:7px 14px;border-radius:999px;margin:14px 0}
+.hero-art{background:#54341e;border:2px solid #d98e4a66;border-radius:14px;padding:28px;text-align:center}
+.hero-art svg{width:min(220px,60vw);height:auto}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;justify-content:flex-start}
+.btn{display:inline-block;padding:13px 22px;border-radius:14px;font-weight:800;text-decoration:none;border:2px solid #d98e4a}
+.btn.primary{background:#d98e4a;color:#3b2314}.btn.ghost{color:#fff8ee;background:transparent}
+.proof{background:#d98e4a;color:#3b2314}.proof ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 22px;font-weight:700}
+.proof li::before{content:"✓ ";font-weight:900}
+.section{padding:64px 0}.section.alt{background:#ffffff88}.section.dark{background:#3b2314;color:#fff8ee}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.chip{border:2px solid #d98e4a;background:transparent;color:#3b2314;padding:8px 16px;border-radius:999px;font-weight:800;cursor:pointer;font:inherit}
+.chip.active{background:#d98e4a;color:#3b2314}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid #d98e4a55;border-top:6px solid #d98e4a;border-radius:14px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.card.hidden{display:none}.tag{text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:900;color:#8a4b2a}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:start}@media(max-width:820px){.two{grid-template-columns:1fr}}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:16px}.steps li{display:flex;gap:16px;background:#fff;border-radius:14px;padding:18px;border:1px solid #d98e4a44}
+.num{flex:0 0 42px;height:42px;border-radius:50%;background:#d98e4a;color:#3b2314;display:grid;place-items:center;font-weight:900;font-size:1.15rem}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}.review{background:#54341e;color:#fff8ee;border-radius:14px;padding:24px}
+.stars{color:#d98e4a;letter-spacing:.2em;font-size:1.1rem}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden}th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #d98e4a33}th{width:38%}
+.contact-card{background:#3b2314;color:#fff8ee;border-radius:14px;padding:28px}.contact-card a{color:#d98e4a;font-weight:800}
+.note{background:#fff3cd;color:#5c4a12;border-left:6px solid #d98e4a;padding:16px 18px;border-radius:8px;margin-top:20px}
+details{background:#fff;border:1px solid #d98e4a55;border-radius:14px;padding:16px 20px;margin:12px 0}summary{font-weight:800;cursor:pointer}
+.checklist{display:grid;gap:10px;margin:20px 0}.check{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #d98e4a44;border-radius:14px;padding:14px 16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:#8a4b2a;margin-top:3px}.check.done span{text-decoration:line-through;opacity:.6}
+.progress{height:14px;background:#0002;border-radius:999px;overflow:hidden}.progress div{height:100%;width:0;background:#d98e4a;transition:width .3s}
+.calc{background:#fff;border:2px solid #d98e4a;border-radius:14px;padding:28px}.calc label{display:block;margin:14px 0;font-weight:700}
+.calc input{display:block;width:100%;padding:12px;margin-top:6px;border:2px solid #d98e4a88;border-radius:10px;font:inherit}
+.calc-out{background:#fff8ee;border-left:6px solid #d98e4a;padding:14px 16px;font-weight:700}
+footer{background:#3b2314;color:#fff8ee;padding:38px 0 46px;font-size:.95rem}footer .concept{opacity:.75;font-size:.88rem;border-top:1px solid #d98e4a55;padding-top:16px;margin-top:18px}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#3b2314;color:#fff8ee;display:flex;gap:10px;padding:12px 16px;box-shadow:0 -4px 20px rgba(0,0,0,.3)}
+.sticky-cta a{flex:1;text-align:center;padding:13px;border-radius:14px;font-weight:900;text-decoration:none}
+.sticky-cta .call{background:#d98e4a;color:#3b2314}.sticky-cta .route{border:2px solid #d98e4a;color:#fff8ee}
+@media(min-width:900px){.sticky-cta{left:auto;right:22px;bottom:22px;border-radius:14px;width:380px}body{padding-bottom:0}}
+
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.card,.review,.steps li{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover,.review:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.sticky-cta,.chips{display:none!important}body{padding:0}.hero{padding:24px 0}.section{padding:24px 0}}
+.visit p{font-size:1.06rem}.visit .lead{font-size:1.18rem;font-weight:600}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><a class="brand" href="#top">Bakkerij Philip Vermeulen</a><nav class="nav"><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#uren">Uren en contact</a><a href="#faq">Vragen</a></nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div>
+<p class="eyebrow">Warme bakker in Schiplaken</p>
+<h1>Bakkerij Philip Vermeulen</h1>
+<p class="tagline">De geur van vers brood aan de Bieststraat.</p>
+<p>Ambachtelijke brood- en banketbakkerij in Schiplaken, goed beoordeeld door de buurt. Vers brood, banket en alles voor een geslaagde zondagochtend, vijf dagen per week.</p>
+<span class="badge">4,5 op 5 uit 90 beoordelingen</span>
+<div class="btns"><a class="btn primary" href="tel:+3215611426">Bel +32 15 61 14 26</a><a class="btn ghost" href="#aanbod">Bekijk het aanbod</a></div>
+</div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 120 110" role="img"><ellipse cx="60" cy="62" rx="42" ry="28" fill="#d98e4a"/><path d="M38 48 q6 8 0 14 M60 44 q6 8 0 14 M82 48 q6 8 0 14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></svg><p><strong>Schiplaken</strong><br>Bieststraat 290, 3191 Schiplaken</p></div></div></section>
+<section class="proof"><div class="wrap"><ul><li>4,5 op 5 uit 90 beoordelingen</li><li>Ambachtelijk brood en vers banket</li><li>Zondagvoormiddag open</li><li>Lid van de lokale handelaarsvereniging</li></ul></div></section>
+<section class="section" id="aanbod"><div class="wrap">
+<h2>Uit de oven, op de toonbank</h2><p class="narrow">Een warme bakker zoals het hoort. Het exacte assortiment wisselt per dag en seizoen en is te bevestigen in de winkel.</p>
+<div class="chips" role="group" aria-label="Filter het aanbod"><button class="chip active" data-filter="alles">Alles</button><button class="chip" data-filter="brood">Brood</button><button class="chip" data-filter="zoet">Zoet</button><button class="chip" data-filter="feest">Feest</button><button class="chip" data-filter="winkel">In de winkel</button></div>
+<div class="grid" id="cards"><article class="card" data-cat="brood"><span class="tag">brood</span><h3>Dagvers brood</h3><p>Van wit en grijs tot meergranen en volkoren. Ambachtelijk gebakken, zoals de bedrijfsomschrijving vermeldt.</p></article><article class="card" data-cat="brood"><span class="tag">brood</span><h3>Speciaalbroden</h3><p>Broden voor wie wat meer smaak zoekt, bijvoorbeeld met zaden of noten. Aanbod te bevestigen.</p></article><article class="card" data-cat="zoet"><span class="tag">zoet</span><h3>Koffiekoeken</h3><p>Croissants, chocoladekoeken en andere viennoiserie voor het weekendontbijt.</p></article><article class="card" data-cat="zoet"><span class="tag">zoet</span><h3>Banket en gebak</h3><p>Vers banketbakkerswerk voor bij de koffie of als dessert. Bestel tijdig voor grotere aantallen.</p></article><article class="card" data-cat="feest"><span class="tag">feest</span><h3>Taarten op bestelling</h3><p>Voor verjaardagen en feesten. Mogelijkheden, smaken en besteltermijn te bevestigen in de winkel.</p></article><article class="card" data-cat="feest"><span class="tag">feest</span><h3>Feestbroden en seizoensproducten</h3><p>Rond de feestdagen verschijnen er traditioneel speciale producten. Vraag naar het aanbod van het moment.</p></article><article class="card" data-cat="brood"><span class="tag">brood</span><h3>Belegde broodjes</h3><p>Te bevestigen of dit wordt aangeboden. In dit concept staat het als mogelijkheid, niet als belofte.</p></article><article class="card" data-cat="winkel"><span class="tag">winkel</span><h3>Dagelijkse boodschappen</h3><p>Een directory vermeldt dat er ook kruidenierswaren verkrijgbaar zijn. Te bevestigen wat er precies in de rekken ligt.</p></article></div>
+<p class="note"><strong>Te bevestigen:</strong> Let op: openingsuren verschillen tussen gidsen, vooral op dinsdag en donderdag. De uren hieronder volgen Bottin en zijn te bevestigen. Assortiment en prijzen zijn concept, geen bevestigde prijslijst.</p>
+</div></section>
+<section class="section alt" id="over"><div class="wrap two"><div>
+<h2>Een bakker van de buurt</h2><p>Aan de Bieststraat 290 in Schiplaken bakt Philip Vermeulen brood en banket voor de buurt. De zaak staat ingeschreven als ambachtelijke vervaardiging van brood en vers banketbakkerswerk en is lid van Unizo HeBoS, de handelaarsvereniging van Boortmeerbeek, Hever en Schiplaken.</p><p>Met 4,5 op 5 uit 90 beoordelingen is dit duidelijk een adres waar mensen graag terugkomen. Alleen ontbreekt een eigen website: wie uren, assortiment of feestbestellingen zoekt, komt uit bij verouderde gidsen die elkaar tegenspreken.</p>
+</div><div><h2>Zo werkt het</h2><ol class="steps"><li><span class="num">1</span><div><h3>Kom vroeg voor de beste keuze</h3><p>Zeker op zaterdag en zondag vliegen de koffiekoeken de deur uit.</p></div></li><li><span class="num">2</span><div><h3>Bestel feestgebak tijdig</h3><p>Bel enkele dagen vooraf voor taarten en grotere bestellingen.</p></div></li><li><span class="num">3</span><div><h3>Vraag naar seizoensproducten</h3><p>Rond feestdagen is er vaak extra aanbod dat snel uitverkocht is.</p></div></li><li><span class="num">4</span><div><h3>Controleer de uren</h3><p>Dinsdag en vrijdag zou de zaak gesloten zijn volgens Bottin. Bevestig dit voor je vertrekt.</p></div></li></ol></div></div></section>
+
+<section class="section" id="checklist"><div class="wrap narrow">
+<h2>Je zondagochtend lijstje</h2><p>Vink aan wat er op tafel moet komen en bel je bestelling door of neem het lijstje mee.</p>
+<div class="checklist"><label class="check"><input type="checkbox" class="chk"> <span>Wit brood, gesneden</span></label><label class="check"><input type="checkbox" class="chk"> <span>Meergranen brood</span></label><label class="check"><input type="checkbox" class="chk"> <span>Croissants</span></label><label class="check"><input type="checkbox" class="chk"> <span>Chocoladekoeken</span></label><label class="check"><input type="checkbox" class="chk"> <span>Rozijnenkoeken</span></label><label class="check"><input type="checkbox" class="chk"> <span>Taart voor bij de koffie</span></label><label class="check"><input type="checkbox" class="chk"> <span>Extra brood voor maandag, want dinsdag mogelijk gesloten</span></label></div>
+<div class="progress" aria-hidden="true"><div id="bar"></div></div>
+<p id="checkstatus" class="muted">Nog niets aangevinkt.</p>
+</div></section>
+<section class="section dark" id="reviews"><div class="wrap">
+<h2>Wat de buurt zegt</h2>
+<p class="muted">Samengevat uit publieke beoordelingen en vermeldingen. Geen letterlijke citaten, wel de thema's die terugkomen.</p>
+<div class="reviews"><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Sterke score</h3><p>4,5 op 5 uit 90 beoordelingen, een stevige score voor een dorpsbakker.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Vers en ambachtelijk</h3><p>De bedrijfsomschrijving benadrukt ambachtelijke productie van brood en banket.</p></article><article class="review"><div class="stars" aria-hidden="true">★★★★★</div><h3>Zondag open</h3><p>Op zondagvoormiddag open, precies wanneer het dorp verse koffiekoeken wil.</p></article></div>
+</div></section>
+<section class="section" id="dagplanner"><div class="wrap narrow">
+<h2>Plan je moment</h2>
+<p>Kies een dag en zie meteen wat er die dag geldt volgens de publieke vermeldingen. Vandaag wordt automatisch aangeduid. Feestdagen en verlof kunnen afwijken, bel bij twijfel even naar de zaak.</p>
+<div class="chips" id="daychips" role="group" aria-label="Kies een dag"></div>
+<div class="calc"><p class="calc-out" id="dayout">Kies een dag hierboven.</p></div>
+</div></section>
+<section class="section" id="uren"><div class="wrap two"><div>
+<h2>Openingsuren</h2><p class="muted">Uren volgens publieke gidsen en vermeldingen. Feestdagen, verlof en uitzonderingen zijn te bevestigen.</p>
+<table><tr><th>Maandag</th><td>07.30 - 12.30 en 13.30 - 18.00</td></tr><tr><th>Dinsdag</th><td>Gesloten, te bevestigen</td></tr><tr><th>Woensdag</th><td>07.30 - 12.30 en 13.30 - 18.00</td></tr><tr><th>Donderdag</th><td>07.30 - 12.30, te bevestigen</td></tr><tr><th>Vrijdag</th><td>Gesloten</td></tr><tr><th>Zaterdag</th><td>07.30 - 16.00</td></tr><tr><th>Zondag</th><td>07.00 - 13.00</td></tr></table>
+</div><div class="contact-card">
+<h2>Contact en route</h2>
+<p><strong>Bakkerij Philip Vermeulen</strong><br>Bieststraat 290, 3191 Schiplaken</p>
+<p>Telefoon: <a href="tel:+3215611426">+32 15 61 14 26</a></p>
+<p><a href="https://www.google.com/maps/search/?api=1&query=Bakkerij+Philip+Vermeulen+Bieststraat+290,+3191+Schiplaken" target="_blank" rel="noopener">Route plannen via Google Maps</a></p>
+<p>Bel gerust voor vragen over aanbod, uren of afspraken. Zo krijg je meteen het juiste antwoord van de zaak zelf.</p>
+</div></div></section>
+<section class="section alt visit" id="visit-sectie"><div class="wrap narrow">
+<h2>De bakker als vast ritueel</h2><p class="lead">In Schiplaken is de bakker meer dan een winkel, het is een ritueel. Even binnen voor brood, een praatje aan de toonbank, en op zondag de koffiekoeken voor het hele gezin. Bakkerij Philip Vermeulen aan de Bieststraat vervult die rol met ambachtelijk brood en vers banket, goed voor 4,5 op 5 uit 90 beoordelingen.</p><p>Het enige dat ontbreekt, is duidelijkheid online. Openingsuren verschillen tussen gidsen, vooral op dinsdag en donderdag, en over feestbestellingen of seizoensproducten is niets te vinden. Een eenvoudige eigen website met correcte uren, verlofperiodes en een assortimentsoverzicht zou nieuwe inwoners en toevallige passanten meteen de weg wijzen naar de Bieststraat 290.</p>
+<p>Wil je zeker zijn van actuele uren, aanbod of mogelijkheden, bel dan rechtstreeks naar de zaak. Zo krijg je het antwoord van de mensen zelf en niet van een verouderde gidsvermelding. Deze conceptpagina toont hoe die informatie er op een eigen website uit kan zien: duidelijk, actueel en op een vaste plek, zodat klanten niet langer hoeven te zoeken tussen tegenstrijdige vermeldingen.</p>
+</div></section>
+<section class="section" id="extra-sectie"><div class="wrap">
+<h2>Bakkerstips voor de buurt</h2><p class="narrow">Kleine dingen die het verschil maken tussen net te laat en precies op tijd voor de laatste koffiekoek.</p>
+<div class="grid"><article class="card"><h3>Zondag vroeg uit de veren</h3><p>Op zondag opent de bakker om 7.00 uur en sluit om 13.00 uur. Wie tegen de middag komt, vist soms achter het net voor de populairste koffiekoeken. Vroeg komen of vooraf bellen is de boodschap.</p></article><article class="card"><h3>Denk aan de sluitingsdagen</h3><p>Volgens Bottin is de zaak gesloten op dinsdag en vrijdag en enkel in de voormiddag open op donderdag. Koop op maandag en woensdag dus een extra brood, of vries een brood in voor de sluitingsdag.</p></article><article class="card"><h3>Feestgebak tijdig bestellen</h3><p>Voor verjaardagen en feesten bestel je taarten best enkele dagen vooraf. Vraag naar smaken, maten en de besteltermijn, zeker rond feestdagen wanneer het extra druk is.</p></article><article class="card"><h3>Bewaar brood correct</h3><p>Bewaar brood in een brooddoos of papieren zak, niet in de koelkast. Invriezen kan perfect, snijd het brood vooraf in sneden zodat je per sneetje kunt ontdooien en roosteren.</p></article></div>
+<h2 style="margin-top:48px">Sfeer in beeld</h2>
+<div class="reviews"><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Vers brood dat nog warm aanvoelt in de zak.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Koffiekoeken voor een trage zondagochtend.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article><article class="review"><div class="stars" aria-hidden="true">✦</div><p>Banket voor bij de koffie met bezoek.</p><p class="muted">Conceptbeeld, foto volgt na bevestiging door de zaak.</p></article></div>
+<h2 style="margin-top:48px">Goed om te weten</h2>
+<div class="card"><ul><li>4,5 op 5 uit 90 beoordelingen.</li><li>Ambachtelijk brood en vers banket.</li><li>Zondag open van 7.00 tot 13.00 uur volgens gidsen.</li><li>Dinsdag en vrijdag gesloten volgens Bottin, te bevestigen.</li><li>Assortiment en prijzen te bevestigen in de winkel.</li><li>Lid van Unizo HeBoS, de lokale handelaarsvereniging.</li></ul></div>
+</div></section>
+<section class="section alt" id="faq"><div class="wrap narrow">
+<h2>Veelgestelde vragen</h2><details><summary>Kan ik brood of gebak reserveren?</summary><p>Bel naar de winkel om iets opzij te laten leggen, zeker in het weekend. Online bestellen wordt in dit concept niet beloofd.</p></details><details><summary>Maken jullie taarten voor feesten?</summary><p>Vraag in de winkel naar smaken, maten en besteltermijn. Dit is te bevestigen.</p></details><details><summary>Zijn de openingsuren op feestdagen anders?</summary><p>Gidsen houden geen rekening met feestdagen en verlof. Bel even vooraf rond feestdagen.</p></details><details><summary>Waarom verschillen de uren online?</summary><p>Omdat er geen eigen website is die de juiste uren publiceert. Dat is precies wat deze conceptsite zou oplossen.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><strong>Bakkerij Philip Vermeulen</strong> · Bieststraat 290, 3191 Schiplaken · <a href="tel:+3215611426">+32 15 61 14 26</a></p>
+<p class="concept">Conceptwebsite en voorbeeldontwerp. Dit is niet de officiële website van Bakkerij Philip Vermeulen. Gegevens zijn samengesteld uit publieke bronnen en moeten door de zaak bevestigd worden voor publicatie. Er kan via deze pagina niets besteld of geboekt worden.</p>
+</div></footer>
+<div class="sticky-cta"><a class="call" href="tel:+3215611426">Bel nu</a><a class="route" href="https://www.google.com/maps/search/?api=1&query=Bakkerij+Philip+Vermeulen+Bieststraat+290,+3191+Schiplaken" target="_blank" rel="noopener">Route</a></div>
+<script>
+document.querySelectorAll('.chip').forEach(function(btn){btn.addEventListener('click',function(){
+document.querySelectorAll('.chip').forEach(function(b){b.classList.remove('active');});
+btn.classList.add('active');var f=btn.getAttribute('data-filter');
+document.querySelectorAll('#cards .card').forEach(function(card){
+card.classList.toggle('hidden', f!=='alles' && card.getAttribute('data-cat')!==f);});});});
+var boxes=document.querySelectorAll('.chk');
+function updateChecks(){var done=0;boxes.forEach(function(b){b.closest('.check').classList.toggle('done',b.checked);if(b.checked)done++;});
+document.getElementById('bar').style.width=(boxes.length?Math.round(done/boxes.length*100):0)+'%';
+document.getElementById('checkstatus').textContent=done===0?'Nog niets aangevinkt.':(done===boxes.length?'Alles aangevinkt. Je bent er klaar voor.':done+' van '+boxes.length+' aangevinkt.');}
+boxes.forEach(function(b){b.addEventListener('change',updateChecks);});
+
+if(typeof calc==='function'){document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc);});calc();}
+
+(function(){var rows=document.querySelectorAll('#uren table tr');var chips=document.getElementById('daychips');var out=document.getElementById('dayout');if(!rows.length||!chips)return;
+var today=(new Date().getDay()+6)%7;
+rows.forEach(function(row,i){var day=row.querySelector('th').textContent;var hrs=row.querySelector('td').textContent;
+var b=document.createElement('button');b.className='chip'+(i===today?' active':'');b.textContent=day+(i===today?' (vandaag)':'');
+b.addEventListener('click',function(){chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});b.classList.add('active');
+out.textContent=day+': '+hrs+'. Controleer rond feestdagen altijd even telefonisch of dit klopt.';});
+chips.appendChild(b);if(i===today){out.textContent='Vandaag, '+day.toLowerCase()+': '+hrs+'. Controleer rond feestdagen altijd even telefonisch of dit klopt.';}});})();
+</script>
+</body>
+</html>

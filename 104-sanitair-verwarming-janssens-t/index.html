@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanitair &amp; Verwarming Janssens T. in Keerbergen | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Sanitair en Verwarming Janssens T. in Keerbergen. Loodgieter, verwarming, warmtepompen en airco.">
+<style>:root{--bg:#eef2f6;--ink:#14212e;--muted:#54626e;--card:#ffffff;--line:#d7e0e8;--soft:#e2ebf2;--acc:#e85d1f;--onacc:#fff6ef;--acc2:#ffb25e;--nav:#0e1a26;--navink:#eef2f6;--hero:linear-gradient(135deg,#0e1a26,#17344d 65%,#1d4a66);--heroink:#f2f7fb;--band:#0e1a26;--bandink:#eef2f6;--rad:12px;--font:'Segoe UI',Arial,sans-serif;--display:'Arial Narrow','Segoe UI',sans-serif}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+body{background-image:linear-gradient(#d7e0e855 1px,transparent 1px),linear-gradient(90deg,#d7e0e855 1px,transparent 1px);background-size:36px 36px}h1 em{color:#ffb25e;font-style:normal}.card{border-top:4px solid #e85d1f}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">JANSSENS <span>T.</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32470675363">0470 67 53 63</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">★ 4,8 op 5 uit 45 reviews</span>
+<p class="eyebrow">Sanitair, verwarming en HVAC in Keerbergen</p><h1>Warm water. Warme woning.<br><em>Zonder zorgen.</em></h1>
+<p class="lead">Van een lekkende kraan tot een volledige warmtepomp of airco: Sanitair en Verwarming Janssens T. uit Keerbergen installeert, herstelt en onderhoudt. Erkend gas en koeltechnicus, netjes werk en een offerte die klopt.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32470675363">Bel direct</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Bel 0470 67 53 63 of mail sanitair.janssens@gmail.com voor advies en een vrijblijvende offerte.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Ketel en leidingen"><rect x="110" y="15" width="100" height="105" rx="14" fill="#17344d"/><circle cx="160" cy="58" r="24" fill="#e85d1f"/><path d="M160 42 q14 16 0 30 q-14-14 0-30Z" fill="#ffd9a8"/><rect x="128" y="96" width="64" height="8" rx="4" fill="#7fb3d5"/><path d="M60 150 V70 h50 M260 150 V70 h-50" stroke="#7fb3d5" stroke-width="9" fill="none"/></svg><h3>Waarom klanten Janssens bellen</h3><ul><li>Erkend gas en koeltechnicus</li><li>Van herstelling tot volledige HVAC</li><li>Netjes en proper afgewerkt, volgens reviews</li><li>Persoonlijk advies en duidelijke offerte</li></ul><p><strong>Mereldreef 136, 3140 Keerbergen</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Loodgieter &nbsp;✦&nbsp; Condensatieketels &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Airco &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; Badkamers &nbsp;✦&nbsp; OnderhoudLoodgieter &nbsp;✦&nbsp; Condensatieketels &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Airco &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; Badkamers &nbsp;✦&nbsp; Onderhoud &nbsp;✦&nbsp; Loodgieter &nbsp;✦&nbsp; Condensatieketels &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Airco &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; Badkamers &nbsp;✦&nbsp; OnderhoudLoodgieter &nbsp;✦&nbsp; Condensatieketels &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Airco &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; Badkamers &nbsp;✦&nbsp; Onderhoud</div></div>
+
+<section id="aanbod"><p class="eyebrow">Diensten</p><h2>Alles voor water, warmte en koeling</h2><p class="sub">Het aanbod hieronder komt uit de online bedrijfsvermeldingen: sanitair, verwarming, warmtepompen, airco, ventilatie en badkamerrenovatie. Details en merken bevestigt het bedrijf zelf.</p>
+<div class="grid"><article class="card"><div class="ic">🔧</div><span class="tag">Sanitair</span><h3>Loodgieter en herstellingen</h3><p>Leidingen, kranen, toiletten en afvoeren. Kleine herstellingen en volledige sanitaire installaties.</p></article><article class="card"><div class="ic">🔥</div><span class="tag">Verwarming</span><h3>Ketels plaatsen en onderhouden</h3><p>Condenserende gasketels, onderhoud en herstelling, zodat je er warm bij zit voor de winter begint.</p></article><article class="card"><div class="ic">♨️</div><span class="tag">Warmtepompen</span><h3>Elektrisch en hybride</h3><p>Advies over wat past bij je woning, plaatsing en onderhoud van warmtepompen.</p></article><article class="card"><div class="ic">❄️</div><span class="tag">Airco</span><h3>Koelen in de zomer, verwarmen in de winter</h3><p>Airco met buitenunit, netjes geplaatst door een erkend koeltechnisch bedrijf.</p></article><article class="card"><div class="ic">🛁</div><span class="tag">Badkamer</span><h3>Badkamerrenovatie</h3><p>Van sanitair tot afwerking, een badkamer die klopt tot in de details.</p></article><article class="card"><div class="ic">🌬️</div><span class="tag">Ventilatie</span><h3>Ventilatie en waterbehandeling</h3><p>Ventilatiesystemen en waterontharding voor comfort en gezonde lucht in huis.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Waar kunnen we mee helpen?</h3><p class="sub">Conceptoverzicht. Elke klus start met advies en een offerte op maat, daarom staan er geen vaste prijzen bij.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Installatie</button><button class="tab" data-p="p1">Herstelling</button><button class="tab" data-p="p2">Onderhoud</button></div><div class="panel on" id="p0"><table><tr><th>Installatie</th><th></th></tr><tr><td><strong>Nieuwe condensatieketel</strong><br><small>Advies, plaatsing en opstart.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Warmtepomp of hybride</strong><br><small>Afgestemd op isolatie en verbruik.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Airco installatie</strong><br><small>Wand of vloermodel, fluisterstil.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Vloerverwarming</strong><br><small>Inclusief infrezen waar mogelijk.</small></td><td class="price">Op offerte</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Herstelling</th><th></th></tr><tr><td><strong>Lek of leidingprobleem</strong><br><small>Opsporen en herstellen.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Ketel in panne</strong><br><small>Diagnose en herstelling, ook in de winter.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Sanitair defect</strong><br><small>Kraan, toilet of afvoer die het begeeft.</small></td><td class="price">Op offerte</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Onderhoud</th><th></th></tr><tr><td><strong>Ketelonderhoud</strong><br><small>Periodiek onderhoud met attest.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Airco onderhoud</strong><br><small>Voor rendement en gezonde lucht.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Warmtepomp onderhoud</strong><br><small>Controle en optimalisatie.</small></td><td class="price">Op offerte</td></tr></table></div>
+<p class="note">Concept: vraag een offerte voor een prijs op maat. Eventuele acties op sociale media zijn hier bewust niet overgenomen, die bevestigt het bedrijf zelf.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Ketel vervangen of nog even wachten?</h3><p class="sub">Beantwoord twee vragen en krijg een eerste inschatting. Dit vervangt geen bezoek van een technicus.</p>
+<label>Hoe oud is je verwarmingsketel?</label><div class="chips" id="age"><button class="chip">Jonger dan 8 jaar</button><button class="chip on">8 tot 15 jaar</button><button class="chip">Ouder dan 15 jaar</button><button class="chip">Weet ik niet</button></div><label>Wat merk je?</label><div class="chips" id="sym"><button class="chip on">Hij werkt nog goed</button><button class="chip">Regelmatig storingen</button><button class="chip">Hoge gasfactuur</button><button class="chip">Hij is uitgevallen</button></div><div class="out" id="out">Advies: laat de ketel nakijken en bespreek vervanging op termijn, voor hij in de winter uitvalt.</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over het bedrijf</p><h2>Vakwerk uit Keerbergen, met vader en zoon in de reviews</h2>
+<p>Sanitair en Verwarming Janssens T. BV is gevestigd aan de Mereldreef in Keerbergen en actief in de regio Antwerpen en Vlaams-Brabant. Volgens de eigen introductie online: een loodgietersbedrijf met jaren ervaring, waar kwaliteit en service voorop staan, van herstellingen tot je volledige HVAC.</p><p>Klanten roemen in reviews de nette afwerking, de snelle en vriendelijke hulp en de scherpe prijs-kwaliteit. Een eigen website ontbreekt nog, alles loopt via Facebook en platformen. Dit concept bundelt diensten, reviews en contact op een plek.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32470675363">Bel direct</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Erkend vakman</h3><p>Gas en koeltechnicus, werken correct en volgens de regels afgeleverd.</p></article><article class="card"><h3>Netjes werken</h3><p>Proper afgewerkt is de rode draad in de klantreviews.</p></article><article class="card"><h3>Eerlijke offerte</h3><p>Duidelijke prijs vooraf, geen verrassingen achteraf.</p></article><article class="card"><h3>Snel schakelen</h3><p>Bij een defecte ketel telt elke dag. Snel een afspraak, snel warm.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Zo pakken we je klus aan</h3><div class="steps"><div class="step"><b>1</b><h3>Contact</h3><p>Bel of mail met je vraag, foto's helpen altijd.</p></div><div class="step"><b>2</b><h3>Advies en offerte</h3><p>We bekijken de situatie en maken een voorstel op maat.</p></div><div class="step"><b>3</b><h3>Plaatsing</h3><p>Netjes uitgevoerd, op de afgesproken dag.</p></div><div class="step"><b>4</b><h3>Uitleg en onderhoud</h3><p>Je krijgt uitleg over gebruik en onderhoudsadvies.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Loodgieter</h3><p>Hier komt een echte foto van loodgieter bij Sanitair &amp; Verwarming Janssens T.. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Condensatieketels</h3><p>Hier komt een echte foto van condensatieketels bij Sanitair &amp; Verwarming Janssens T.. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Warmtepompen</h3><p>Hier komt een echte foto van warmtepompen bij Sanitair &amp; Verwarming Janssens T.. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Airco</h3><p>Hier komt een echte foto van airco bij Sanitair &amp; Verwarming Janssens T.. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>Erkend gas en koeltechnicus</li><li>Van herstelling tot volledige HVAC</li><li>Netjes en proper afgewerkt, volgens reviews</li><li>Persoonlijk advies en duidelijke offerte</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>Sanitair &amp; Verwarming Janssens T.</strong><br>Mereldreef 136, 3140 Keerbergen</p><p>Telefoon: <a href="tel:+32470675363">0470 67 53 63</a><br>E-mail: <a href="mailto:sanitair.janssens@gmail.com">sanitair.janssens@gmail.com</a></p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>4,8 op 5, klanten zeggen het zelf</h2><p class="sub">Score uit de aangeleverde gegevens (45 reviews). Hieronder de terugkerende thema's uit online reviews, samengevat als concept.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Airco tot grote tevredenheid</h3><p>Twee toestellen geplaatst, alles volgens plan, professioneel en proper afgewerkt.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Ketel snel vervangen</h3><p>Oude ketel defect, snel geholpen, duidelijke offerte en een week later stond de nieuwe condensatieketel er.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Netjes en vakkundig</h3><p>Rustig de tijd nemen voor uitleg en alles netjes achterlaten.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Loodgieter en herstellingen: zo pak je het aan</h3><p>Leidingen, kranen, toiletten en afvoeren. Kleine herstellingen en volledige sanitaire installaties.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Sanitair &amp; Verwarming Janssens T. het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>Ketels plaatsen en onderhouden: zo pak je het aan</h3><p>Condenserende gasketels, onderhoud en herstelling, zodat je er warm bij zit voor de winter begint.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Sanitair &amp; Verwarming Janssens T. het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Elektrisch en hybride: zo pak je het aan</h3><p>Advies over wat past bij je woning, plaatsing en onderhoud van warmtepompen.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Sanitair &amp; Verwarming Janssens T. het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van Sanitair &amp; Verwarming Janssens T.. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>Doen jullie ook dringende herstellingen?</summary><p>Bij een defecte ketel of lek bel je best meteen 0470 67 53 63. Beschikbaarheid hangt af van de planning.</p></details><details><summary>Plaatsen jullie warmtepompen en airco?</summary><p>Ja, dat staat in het aanbod, inclusief hybride warmtepompen en airco met buitenunit. Advies op maat van je woning.</p></details><details><summary>Is een offerte vrijblijvend?</summary><p>Online spreekt het bedrijf over persoonlijk advies en een vrijblijvende offerte. Bevestig dat bij je aanvraag.</p></details><details><summary>In welke regio werken jullie?</summary><p>Basis is Keerbergen, actief in Antwerpen en Vlaams-Brabant volgens de vermeldingen. Vraag na of je gemeente erbij zit.</p></details><details><summary>Welk telefoonnummer klopt?</summary><p>De hoofdvermelding geeft 0470 67 53 63. Sommige platformen tonen een ander nummer. Dit concept gebruikt het nummer uit de bedrijfsgegevens, te bevestigen.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Klaar voor warmte zonder zorgen?</h2>
+<p class="sub">Bel of mail voor advies, een herstelling of een offerte. Vermeld kort wat er speelt en waar je woont.</p>
+<p><strong>Sanitair &amp; Verwarming Janssens T.</strong><br>Mereldreef 136, 3140 Keerbergen</p>
+<p>Telefoon: <a href="tel:+32470675363">0470 67 53 63</a><br>E-mail: <a href="mailto:sanitair.janssens@gmail.com">sanitair.janssens@gmail.com</a></p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=Sanitair+Verwarming+Janssens+Mereldreef+136+3140+Keerbergen" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="tel:+32470675363">Bel direct</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag tot zondag</td><td>7.00 tot 20.00 uur volgens online vermelding (te bevestigen)</td></tr></table>
+<p class="note">De vermelde uren komen van een online bedrijfsfiche en lijken ruim. Bevestig bereikbaarheid en eventuele wachtdienst bij het bedrijf.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">JANSSENS <span>T.</span></a><p>Sanitair, verwarming, warmtepompen en airco in Keerbergen en omgeving.</p></div>
+<div><h3>Contact</h3><p>Mereldreef 136, 3140 Keerbergen<br>Telefoon: <a href="tel:+32470675363">0470 67 53 63</a><br>E-mail: <a href="mailto:sanitair.janssens@gmail.com">sanitair.janssens@gmail.com</a></p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van Sanitair &amp; Verwarming Janssens T.. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="tel:+32470675363">Bel direct</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var a=document.querySelector('#age .on').textContent,s=document.querySelector('#sym .on').textContent;var m='Advies: laat de ketel nakijken en bespreek vervanging op termijn, voor hij in de winter uitvalt.';if(s==='Hij is uitgevallen')m='Advies: bel meteen 0470 67 53 63. Een uitgevallen ketel vraagt een diagnose ter plaatse.';else if(a==='Ouder dan 15 jaar')m='Advies: vervanging is meestal de slimste keuze. Een moderne condensatieketel of warmtepomp verbruikt merkbaar minder. Vraag een offerte aan.';else if(a==='Jonger dan 8 jaar'&&s==='Hij werkt nog goed')m='Advies: gewoon periodiek onderhoud laten doen, vervangen is nog niet nodig.';else if(s==='Hoge gasfactuur')m='Advies: laat rendement en instellingen controleren. Soms helpt onderhoud, soms is een nieuwe ketel of warmtepomp voordeliger.';document.getElementById('out').textContent=m};
+</script></body></html>

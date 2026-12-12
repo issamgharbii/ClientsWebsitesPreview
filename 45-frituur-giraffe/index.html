@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frituur Giraffe | Frieten in Kessel-Lo</title>
+<meta name="description" content="Conceptsite voor Frituur Giraffe aan het Prins-Regentplein in Kessel-Lo. Menu, uren en contact.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fff6e0;--ink:#33240a;--mut:#7d6535;--acc:#d97b06;--acc2:#d97b062;--card:#fffdf4;--line:#f0dcab;--dark:#4a2f08;--rad:20px;--font:Verdana,Geneva,sans-serif;--head:Arial Black,Arial,sans-serif}
+html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:74px}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:auto}
+.logo{font-family:var(--head);font-weight:800;font-size:1.15rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{display:none;gap:20px;font-size:.92rem;font-weight:600}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:2px solid var(--acc);cursor:pointer;font-size:1rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.light{background:#fff;color:var(--dark);border-color:#fff}
+.hero{position:relative;overflow:hidden;background:var(--dark);color:#fff}
+.hero .wrap{padding:64px 20px 72px;position:relative;z-index:2}
+.kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:var(--head);font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.01em;max-width:14ch}
+h1 em{color:var(--acc2);font-style:normal}
+.lead{font-size:1.12rem;max-width:56ch;margin:20px 0 26px;opacity:.93}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.proof div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 16px;font-size:.92rem}
+.proof b{font-size:1.15rem;color:var(--acc2)}
+.art{position:absolute;right:-30px;bottom:-20px;width:min(46vw,460px);opacity:.95;z-index:1;pointer-events:none}
+.strip{background:var(--acc);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:700;letter-spacing:.04em}
+.strip div{display:inline-block;animation:mv 28s linear infinite}
+@keyframes mv{to{transform:translateX(-50%)}}
+section{padding:64px 0}
+.sec-k{color:var(--acc);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:8px}
+h2{font-family:var(--head);font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.15;margin-bottom:14px;max-width:22ch}
+.sub{color:var(--mut);max-width:62ch;margin-bottom:30px}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.09)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,var(--acc) 14%,transparent);display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{font-family:var(--head);font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.96rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.panel{display:none}.panel.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.menurow{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;border-bottom:1px dashed var(--line)}
+.menurow b{font-family:var(--head)} .menurow p{color:var(--mut);font-size:.92rem;max-width:52ch}
+.price{font-weight:800;color:var(--acc);white-space:nowrap;font-size:.9rem;text-align:right}
+.split{display:grid;gap:28px;align-items:start}
+.note{background:color-mix(in srgb,var(--acc2) 22%,var(--card));border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:14px;padding:18px 20px;font-size:.95rem}
+.note b{color:var(--acc)}
+.bigquote{font-family:var(--head);font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.35}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.hours{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden}
+.hours td{padding:12px 18px;border-bottom:1px solid var(--line)}
+.hours tr:last-child td{border:0}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.closed{color:var(--acc)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;font-family:var(--head)}
+details p{color:var(--mut);margin-top:10px}
+.tool{background:var(--dark);color:#fff;border-radius:calc(var(--rad) + 8px);padding:30px}
+.tool h2{color:#fff}.tool .sub{color:rgba(255,255,255,.78)}
+.tool label{display:block;font-weight:700;margin:16px 0 8px;font-size:.92rem;letter-spacing:.03em}
+.tool select,.tool input,.tool textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:1rem;font-family:inherit}
+.tool select option{color:#111}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:9px 15px;border-radius:999px;cursor:pointer;font-weight:600}
+.chip.on{background:var(--acc2);border-color:var(--acc2);color:var(--dark)}
+.out{background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.45);border-radius:14px;padding:18px;margin-top:22px;white-space:pre-line;min-height:64px}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px;cursor:pointer;margin-bottom:10px}
+.check input{width:20px;height:20px;accent-color:var(--acc);margin-top:3px}
+.check small{display:block;color:var(--mut)}
+footer{background:var(--dark);color:rgba(255,255,255,.85);padding:48px 0 30px;font-size:.94rem}
+footer .logo{color:#fff}footer a{color:var(--acc2)}
+.concept{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.83rem;opacity:.75}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.stickybar a{flex:1;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.stickybar a.alt{background:var(--dark)}
+@media(min-width:760px){nav{display:flex}.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.1fr .9fr}body{padding-bottom:0}.stickybar{display:none}.hero .wrap{padding:92px 20px 104px}}
+.hero{background:radial-gradient(circle at 82% 18%,rgba(255,207,92,.55) 0 90px,transparent 91px),radial-gradient(circle at 68% 70%,rgba(217,123,6,.5) 0 60px,transparent 61px),radial-gradient(circle at 92% 78%,rgba(255,207,92,.4) 0 46px,transparent 47px),#4a2f08}h1{text-transform:uppercase}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><a class="logo" href="#top">Frituur <span>Giraffe</span></a><nav><a href="#menu">Menu</a><a href="#tool">Samenstellen</a><a href="#over">De frituur</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="wrap"><span class="kicker">Frituur · Kessel-Lo</span><h1>Frieten met <em>een lange nek.</em></h1><p class="lead">Aan het Prins-Regentplein bakken ze frieten waar Kessel-Lo voor aanschuift. Elke dag open volgens de bronnen, snel aan de toog en ruim in de porties.</p><div class="ctas"><a class="btn" href="tel:+3216885561">Bel 016 88 55 61</a><a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="#menu">Bekijk het menu</a></div><div class="proof"><div><b>4,2 / 5</b> uit 340 beoordelingen</div><div><b>Elke dag</b> open vanaf 11u</div><div><b>Kessel-Lo</b> Prins-Regentplein 60</div></div></div><svg class="art" viewBox="0 0 300 300" aria-hidden="true"><g fill="#ffcf5c"><path d="M205 285 L225 120 Q228 95 250 82 L272 70 Q292 62 290 44 Q288 28 268 32 L238 40 Q205 50 198 88 L178 285 Z"/><circle cx="238" cy="95" r="13" fill="#d97b06"/><circle cx="222" cy="150" r="16" fill="#d97b06"/><circle cx="232" cy="215" r="12" fill="#d97b06"/><circle cx="262" cy="52" r="5" fill="#33240a"/></g><path d="M252 34 l6 -22 M272 32 l12 -18" stroke="#ffcf5c" stroke-width="7" stroke-linecap="round"/></svg></div>
+<div class="strip" aria-hidden="true"><div>Frieten &nbsp;✦&nbsp; Frikandel &nbsp;✦&nbsp; Andalouse &nbsp;✦&nbsp; Burgers &nbsp;✦&nbsp; Kindermenu &nbsp;✦&nbsp; Elke dag open &nbsp;✦&nbsp; Frieten &nbsp;✦&nbsp; Frikandel &nbsp;✦&nbsp; Andalouse &nbsp;✦&nbsp; Burgers &nbsp;✦&nbsp; Kindermenu &nbsp;✦&nbsp; Elke dag open &nbsp;✦&nbsp; </div></div>
+<section id="menu" style=""><div class="wrap"><p class="sec-k">Menukaart in concept</p><h2>Frieten zoals ze moeten zijn</h2><p class="sub">Reviews prijzen vooral de frieten en de ruime keuze aan snacks. De volledige kaart met actuele prijzen is te bevestigen in de frituur. Hieronder de klassiekers die online worden vermeld.</p><div class="tabs" role="tablist"><button class="tab on" data-p="friet">Frieten en sauzen</button><button class="tab" data-p="snacks">Snacks en vlezekes</button><button class="tab" data-p="extra">Erbij</button></div><div class="panel on" id="friet"><div class="menurow"><div><b>Frieten klein, middel, groot</b><p>De basis waar klanten lovend over zijn. Maten en prijzen te bevestigen.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Sauzen naar keuze</b><p>Mayonaise, ketchup, andalouse, samurai en meer, aanbod te bevestigen.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Stoofvleessaus of speciaal</b><p>Vraag aan de toog wat er vandaag mogelijk is.</p></div><div class="price">te bevestigen</div></div></div><div class="panel" id="snacks"><div class="menurow"><div><b>Frikandel en cervela</b><p>De vaste waarden van elke Vlaamse frituur.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Burgers</b><p>Vermeld in reviews en online beschrijvingen.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Berehap en andere snacks</b><p>Ruime keuze aan vlezekes volgens klanten.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Vegetarische opties</b><p>Online vermeld dat er vegetarische keuzes zijn, vraag welke.</p></div><div class="price">te bevestigen</div></div></div><div class="panel" id="extra"><div class="menurow"><div><b>Kindermenu</b><p>Online vermeld als gezinsvriendelijk, inhoud te bevestigen.</p></div><div class="price">te bevestigen</div></div><div class="menurow"><div><b>Frisdrank en bier</b><p>Wie ter plaatse eet, kan er volgens beschrijvingen een pint bij drinken.</p></div><div class="price">prijs te bevestigen</div></div><div class="menurow"><div><b>Terras en zitplaatsen</b><p>Buiten zitten aan het Prins-Regentplein, volgens bronnen.</p></div><div class="price"></div></div></div></div></section><section id="tool" style=""><div class="wrap"><p class="sec-k">Bestelling voorbereiden</p><h2>Stel je frietje samen</h2><p class="sub">Kies je formaat, saus en snack. Zo weet je aan de toog of aan de telefoon meteen wat je wil. Dit is geen online bestelling, wel een handige voorbereiding.</p><div class="tool"><h2>Frietsamensteller</h2><p class="sub">Concepttool. Prijzen en beschikbaarheid bevestig je in de frituur.</p><label>Formaat frieten</label><div class="chips" id="formaat"><button class="chip">Klein</button><button class="chip on">Middel</button><button class="chip">Groot</button><button class="chip">Gezinspakket</button></div><label>Saus</label><div class="chips" id="saus"><button class="chip on">Mayonaise</button><button class="chip">Andalouse</button><button class="chip">Samurai</button><button class="chip">Ketchup</button><button class="chip">Stoofvleessaus</button><button class="chip">Zonder saus</button></div><label>Snack erbij</label><div class="chips" id="snack" data-multi="1"><button class="chip on">Frikandel</button><button class="chip">Cervela</button><button class="chip">Burger</button><button class="chip">Vegetarisch</button><button class="chip">Geen snack</button></div><div class="out" id="out"></div><p style="margin-top:18px"><a class="btn light" href="tel:+3216885561">Bel 016 88 55 61</a></p></div></div></section><section id="over" style=""><div class="wrap"><p class="sec-k">De frituur</p><h2>Een vaste waarde aan het plein</h2><p class="sub">Frituur Giraffe aan het Prins-Regentplein in Kessel-Lo is zo een zaak waar de buurt al jaren langskomt. Elke dag open volgens de bronnen, met snelle bediening en frieten waar mensen speciaal voor terugkomen.</p><div class="grid c3"><article class="card"><div class="ic">🍟</div><span class="tag">Frieten</span><h3>De basis klopt</h3><p>Recente reviews spreken over zeer lekkere frieten en royale porties. Dat is waar het in een frituur om draait.</p></article><article class="card"><div class="ic">⚡</div><span class="tag">Tempo</span><h3>Snel aan de beurt</h3><p>Snelle service wordt vaak genoemd, ook op drukke momenten aan het plein.</p></article><article class="card"><div class="ic">👨‍👩‍👧</div><span class="tag">Gezinnen</span><h3>Kindvriendelijk</h3><p>Online vermeld met kindermenu, zitplaatsen en parking in de buurt, te bevestigen ter plaatse.</p></article></div></div></section><section id="reviews" style=""><div class="wrap"><p class="sec-k">Klanten</p><h2>Wat klanten waarderen</h2><div class="split"><div><p class="stars">★★★★★</p><p class="bigquote">“Zeer lekkere frieten, en altijd vriendelijk aan de toog.”</p><p style="margin-top:14px;color:var(--mut)">Gemiddeld 4,2 op 5 uit 340 beoordelingen online. Samenvatting van terugkerende thema in reviews, geen letterlijke citaten.</p></div><div><div class="grid c1"><article class="card"><div class="ic">🍟</div><h3>Lekkere frieten</h3><p>De frieten zelf krijgen de meeste complimenten in reviews.</p></article><article class="card"><div class="ic">😊</div><h3>Vriendelijk en snel</h3><p>Bediening wordt als vriendelijk en vlot beschreven.</p></article><article class="card"><div class="ic">🧆</div><h3>Ruime snackkeuze</h3><p>Klanten vermelden veel keuze aan vlezekes en snacks.</p></article></div></div></div></div></section><section id="faq" style=""><div class="wrap"><p class="sec-k">Vragen</p><h2>Voor je aanschuift</h2><details><summary>Wanneer is Frituur Giraffe open?</summary><p>De meeste bronnen vermelden elke dag van 11:00 tot 22:00. Sommige bronnen zeggen tot 23:00. Bevestig het sluitingsuur telefonisch als je laat komt.</p></details><details><summary>Kan ik vooraf bestellen?</summary><p>Bel 016 88 55 61 en vraag of je bestelling klaar kan staan. Er is geen eigen online bestelsite bekend. Levering via platformen is wisselend vermeld en te bevestigen.</p></details><details><summary>Kan ik met de kaart betalen?</summary><p>Bronnen spreken elkaar tegen, van enkel contant tot kaart en NFC. Neem voor de zekerheid contant geld mee of vraag het vooraf.</p></details><details><summary>Is er plaats om te zitten?</summary><p>Online bronnen vermelden zitplaatsen en een terras. De zaak staat ook als rolstoeltoegankelijk vermeld, te bevestigen ter plaatse.</p></details></div></section><section id="contact" style=""><div class="wrap"><p class="sec-k">Praktisch</p><h2>Openingsuren en contact</h2><div class="split"><div><table class="hours"><tr data-day="maandag"><td>Maandag</td><td>11:00 tot 22:00</td></tr><tr data-day="dinsdag"><td>Dinsdag</td><td>11:00 tot 22:00</td></tr><tr data-day="woensdag"><td>Woensdag</td><td>11:00 tot 22:00</td></tr><tr data-day="donderdag"><td>Donderdag</td><td>11:00 tot 22:00</td></tr><tr data-day="vrijdag"><td>Vrijdag</td><td>11:00 tot 22:00</td></tr><tr data-day="zaterdag"><td>Zaterdag</td><td>11:00 tot 22:00</td></tr><tr data-day="zondag"><td>Zondag</td><td>11:00 tot 22:00</td></tr></table><p style="margin-top:14px;color:var(--mut);font-size:.92rem">Let op: enkele bronnen vermelden sluiting om 23:00 in plaats van 22:00, en een ander telefoonnummer. De gegevens hier zijn te bevestigen.</p></div><div class="card"><span class="tag">Prins-Regentplein Kessel-Lo</span><h3>Frituur Giraffe</h3><p>Prins-Regentplein 60<br>3010 Kessel-Lo (Leuven)</p><p style="margin:14px 0"><a class="btn" href="tel:+3216885561">Bel 016 88 55 61</a></p><p style="color:var(--mut)">Rond feestdagen gelden vaak aangepaste uren. Check Facebook of bel vooraf.</p></div></div></div></section>
+<section><div class="wrap"><p class="sec-k">Slim aanschuiven</p><h2>Tips voor drukke momenten aan het plein</h2><p class="sub">Met 340 beoordelingen is Frituur Giraffe een drukke zaak. Zo maak je je bezoek zo vlot mogelijk.</p><div class="grid c3" style="margin-bottom:28px"><article class="card"><div class="ic">📞</div><h3>Bel je bestelling door</h3><p>Vraag telefonisch of je bestelling klaar kan staan. Zo sla je de langste wachtrij over, als de frituur dat aanbiedt.</p></article><article class="card"><div class="ic">🕐</div><h3>Vermijd de piek</h3><p>Vrijdagavond en zondagmiddag zijn in elke frituur druk. Iets vroeger of later komen scheelt wachttijd.</p></article><article class="card"><div class="ic">💶</div><h3>Betaalwijze checken</h3><p>Bronnen spreken elkaar tegen over kaartbetaling. Contant geld meenemen is de veilige keuze.</p></article></div><div class="split"><div><label class="check"><input type="checkbox"><span><b>Bestelling beslist</b><small>Gebruik de frietsamensteller hierboven.</small></span></label><label class="check"><input type="checkbox"><span><b>Sauzen gekozen</b><small>Iedereen zijn eigen saus voorkomt discussie thuis.</small></span></label><label class="check"><input type="checkbox"><span><b>Betaalmiddel klaar</b><small>Contant voor de zekerheid.</small></span></label><label class="check"><input type="checkbox"><span><b>Sluitingsuur gecheckt</b><small>22:00 of 23:00, bevestig als je laat komt.</small></span></label></div><div class="note"><b>Voor de echte site:</b> een volledige menukaart met prijzen, duidelijke openingsuren inclusief feestdagen en een belknop om vooraf te bestellen. Nu is Facebook de enige online etalage, terwijl honderden klanten de zaak al kennen en waarderen.</div></div></div></section><section style="padding-top:0"><div class="wrap"><div class="split"><div><p class="sec-k">In Kessel-Lo</p><h2>Frieten aan het plein</h2><p class="sub">Het Prins-Regentplein is een herkenningspunt in Kessel-Lo. Frituur Giraffe hoort bij dat plein zoals de geur van verse frieten bij een vrijdagavond hoort.</p><p style="color:var(--mut);max-width:62ch">Deze conceptpagina toont hoe een eigen website eruit kan zien: duidelijk op gsm, met de belangrijkste info bovenaan, een belknop binnen handbereik en eerlijke vermeldingen waar gegevens nog te bevestigen zijn. Geen verzonnen prijzen, geen neppe online bestellingen, wel een etalage die past bij de zaak en de buurt.</p></div><div class="card"><span class="tag">Concept</span><h3>Wat deze pagina bewust niet doet</h3><p>Ze verzint geen prijzen, stock of beschikbaarheid. Ze neemt geen teksten of foto’s over van andere sites. En ze belooft geen online bestellen of reserveren zolang de zaak dat zelf niet aanbiedt. Alles wat onzeker is, staat als te bevestigen vermeld, zodat de eigenaar het in een gesprek kan rechtzetten en aanvullen met echte foto’s en actuele gegevens.</p></div></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Frituur Giraffe</a><p style="margin-top:12px">Prins-Regentplein 60, 3010 Kessel-Lo<br>Telefoon: <a href="tel:+3216885561">016 88 55 61</a></p><p class="concept">Conceptwebsite als voorbeeld. Dit is niet de officiele website van deze zaak. Uren, prijzen en aanbod zijn te bevestigen bij de zaak zelf voor je langskomt of bestelt.</p></div></footer>
+<div class="stickybar"><a class="" href="tel:+3216885561">Bel de frituur</a><a class="alt" href="#menu">Menu</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var scope=t.parentElement;scope.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(g){g.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){if(g.dataset.multi){c.classList.toggle('on')}else{g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on')}if(window.onTool)window.onTool();});});});
+document.querySelectorAll('.tool select,.tool input,.tool textarea').forEach(function(el){el.addEventListener('input',function(){if(window.onTool)window.onTool()});el.addEventListener('change',function(){if(window.onTool)window.onTool()});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('.hours tr').forEach(function(r){if(r.dataset.day===today)r.classList.add('today')});
+function chipVal(id){var e=document.querySelector('#'+id+' .chip.on');return e?e.textContent.trim():''}
+function chipVals(id){return Array.from(document.querySelectorAll('#'+id+' .chip.on')).map(function(e){return e.textContent.trim()})}
+function val(id){var e=document.getElementById(id);return e?e.value:''}
+function setOut(t){var o=document.getElementById('out');if(o)o.textContent=t}
+window.onTool=function(){var f=chipVal('formaat'),s=chipVal('saus'),sn=chipVals('snack');
+ setOut('Jouw frietje: '+f.toLowerCase()+' frieten met '+s.toLowerCase()+(sn.length&&sn[0]!=='Geen snack'?', erbij: '+sn.join(', ').toLowerCase():', zonder snack')+'.\nBel 016 88 55 61 om te vragen of je bestelling klaar kan staan, en bevestig prijs en betaalwijze.');};
+if(window.onTool)window.onTool();
+</script>
+</body>
+</html>

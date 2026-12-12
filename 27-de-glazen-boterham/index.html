@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>De Glazen Boterham in Werchter | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor cafe De Glazen Boterham in Werchter. Bruin cafe met terras, live muziek en voetbal op groot scherm."><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,serif;background:#f7efe3;color:#2b1a10;line-height:1.6}
+h1,h2,h3{font-family:'Arial Black',Arial,sans-serif;line-height:1.12;margin:.2em 0 .45em}h1{font-size:clamp(2.4rem,7vw,4.6rem)}h2{font-size:clamp(1.7rem,4.5vw,2.6rem)}h3{font-size:1.15rem}
+a{color:#b85c1e}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:#2b1a10;color:#f7efe3;backdrop-filter:blur(8px);border-bottom:3px solid #b85c1e}
+.top .wrap{display:flex;align-items:center;gap:16px;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:'Arial Black',Arial,sans-serif;font-weight:800;font-size:1.25rem;color:#f7efe3;text-decoration:none}
+nav.links{display:none;gap:18px}nav.links a{color:#f7efe3;text-decoration:none;font-weight:600;font-size:.95rem}
+@media(min-width:820px){nav.links{display:flex}}
+.btn{display:inline-block;background:#b85c1e;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:8px;border:2px solid #b85c1e;cursor:pointer;font-size:1rem}
+.btn.ghost{background:transparent;color:#b85c1e!important}
+.btn.light{background:#fff;color:#2b1a10!important;border-color:#fff}
+.hero{position:relative;overflow:hidden;background:#1d110a;color:#f7efe3;padding:64px 0 72px}
+.hero .kicker{letter-spacing:.18em;text-transform:uppercase;font-weight:800;font-size:.8rem;color:#e8a13a}
+.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.3rem);max-width:620px}
+.hero-grid{display:grid;gap:36px;align-items:center}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero.center{text-align:center}.hero.center p.lead{margin-inline:auto}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.hero.center .badges{justify-content:center}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;font-weight:700;font-size:.9rem}
+.hero-art{background:#fffaf2;border-radius:10px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-art svg{width:100%;height:auto;display:block}
+.strip{background:#b85c1e;color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;letter-spacing:.06em}
+.strip div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:58px 0}section.alt{background:#efe0cb}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-weight:800;font-size:.78rem;color:#b85c1e}
+.grid{display:grid;gap:18px}@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fffaf2;border:1px solid #ddc7a8;border-radius:10px;padding:24px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card .icon{font-size:1.7rem}.muted{opacity:.78}.small{font-size:.9rem}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.tab{border:2px solid #b85c1e;background:transparent;color:#2b1a10;padding:9px 17px;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
+.tab.on{background:#b85c1e;color:#fff}
+.item{display:flex;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px dashed #ddc7a8}
+.item b{display:block}.item span{opacity:.75;font-size:.93rem}.tag{flex:none;height:fit-content;background:#efe0cb;border:1px solid #ddc7a8;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:700}
+.note{background:#efe0cb;border-left:5px solid #b85c1e;padding:16px 20px;border-radius:0 10px 10px 0;margin:22px 0}
+table.hours{width:100%;border-collapse:collapse;background:#fffaf2;border-radius:10px;overflow:hidden}
+table.hours td{padding:12px 18px;border-bottom:1px solid #ddc7a8}table.hours tr.today td{background:#efe0cb;font-weight:800}
+details{background:#fffaf2;border:1px solid #ddc7a8;border-radius:10px;padding:6px 22px;margin:10px 0}
+summary{cursor:pointer;font-weight:800;padding:14px 0}
+.stars{color:#e8a13a;letter-spacing:2px;font-size:1.1rem}
+input[type=range]{width:100%;accent-color:#b85c1e}select,input[type=text],input[type=number],textarea{width:100%;padding:12px;border:1.5px solid #ddc7a8;border-radius:10px;font-family:inherit;background:#fff;color:#222;margin:6px 0 14px}
+label{font-weight:700}.check{display:flex;gap:11px;align-items:flex-start;background:#fffaf2;border:1px solid #ddc7a8;border-radius:10px;padding:14px 18px;margin:9px 0;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:#b85c1e;flex:none;margin-top:3px}
+.progress{height:14px;background:#efe0cb;border-radius:999px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:#b85c1e;transition:width .3s}
+.result{background:#1d110a;color:#f7efe3;border-radius:10px;padding:24px;margin-top:18px}
+footer{background:#140b06;color:#efe0cb;padding:44px 0 110px}footer a{color:#e8a13a}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.sticky a{flex:1;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+@media(min-width:820px){.sticky{left:auto;right:24px;bottom:24px}.sticky a{padding-inline:30px}}
+.big{font-size:2rem;font-weight:800;font-family:'Arial Black',Arial,sans-serif}
+ul.tick{list-style:none;padding:0}ul.tick li{padding:7px 0 7px 30px;position:relative}ul.tick li:before{content:"✓";position:absolute;left:2px;color:#b85c1e;font-weight:900}
+.steps{counter-reset:s}.step{position:relative;padding-left:64px;margin:22px 0}.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:#b85c1e;color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+
+.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+.btn{transition:transform .15s ease,opacity .15s ease}.btn:hover{transform:translateY(-2px);opacity:.94}
+details summary:hover{opacity:.75}details[open]{box-shadow:0 8px 22px rgba(0,0,0,.06)}
+.hero-art{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:560px){section{padding:42px 0}.hero{padding:44px 0 52px}.item{flex-direction:column;gap:4px}.sticky a{font-size:.92rem;padding:12px 8px}h1{font-size:2.15rem}}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+::selection{background:#f2c14e;color:#222}
+@media print{.top,.sticky,.strip,.tabs{display:none}body{background:#fff}section{padding:20px 0}.hero{padding:24px 0}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="#top">De Glazen Boterham</a>
+<nav class="links"><a href="#aanbod">Te doen</a><a href="#over">Over ons</a><a href="#ervaringen">Ervaringen</a><a href="#uren">Openingsuren</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+32476531317">Bel ons</a></div></header>
+<main id="top">
+<div class="hero"><div class="wrap hero-grid"><div>
+      <p class="kicker">Bruin cafe in Werchter</p><h1>Een pint, een glas wijn en muziek die blijft hangen.</h1>
+      <p class="lead">De Glazen Boterham is het bruine cafe in de Sint Jansstraat in Werchter, met een terras om te blijven zitten en cafeconcerten die voor sfeer zorgen.</p><div class="badges"><span class="badge">4,6 op 5 uit 137 beoordelingen</span><span class="badge">Terras en live muziek</span><span class="badge">Voetbal op groot scherm</span></div>
+      <p><a class="btn light" href="tel:+32476531317">Bel 0476 53 13 17</a> <a class="btn ghost" style="color:inherit!important;border-color:currentColor" href="#aanbod">Wat is er te doen?</a></p></div><div class="hero-art"><svg viewBox="0 0 520 360" role="img" aria-label="Illustratie van een cafe met gitaar en pint"><rect width="520" height="360" rx="18" fill="#2b1a10"/><rect x="40" y="40" width="440" height="280" rx="12" fill="none" stroke="#e8a13a" stroke-width="3"/><circle cx="185" cy="175" r="78" fill="#3d2617"/><circle cx="185" cy="175" r="30" fill="#1d110a"/><rect x="225" y="70" width="26" height="130" rx="8" fill="#8a5a33" transform="rotate(38 238 135)"/><g><path d="M340 120 h86 l-10 130 h-66 z" fill="#f2c14e"/><path d="M338 120 q45-34 90 0 q-8 22-30 14 q-16 12-32 2 q-20 6-28-16z" fill="#fff7ea"/><path d="M426 150 q44 6 36 46 q-6 34-44 32" fill="none" stroke="#f2c14e" stroke-width="14"/></g><text x="260" y="305" text-anchor="middle" font-size="24" letter-spacing="4" fill="#e8a13a">LIVE MUZIEK EN TERRAS</text></svg></div></div></div>
+<div class="strip"><div>Live muziek &nbsp;•&nbsp; Terras &nbsp;•&nbsp; Voetbal op groot scherm &nbsp;•&nbsp; Thema-avonden &nbsp;•&nbsp; Weekend tot laat open &nbsp;•&nbsp; Werchter &nbsp;•&nbsp; Live muziek &nbsp;•&nbsp; Terras &nbsp;•&nbsp; Voetbal op groot scherm &nbsp;•&nbsp; Thema-avonden &nbsp;•&nbsp; Weekend tot laat open &nbsp;•&nbsp; Werchter &nbsp;•&nbsp; </div></div>
+
+<section id="aanbod"><div class="wrap">
+<p class="eyebrow">Wat is er te doen</p><h2>Meer dan een cafe, een afspraak met het dorp</h2><p class="muted" style="max-width:720px">Van een rustige pint op maandag tot een volle tent op een thema-avond. Dit is het soort avonden waar De Glazen Boterham om bekend staat, op basis van openbare aankondigingen.</p>
+<div class="tabs"><button class="tab on" data-group="cat" data-key="k0">Muziek en feest</button><button class="tab" data-group="cat" data-key="k1">Sport op groot scherm</button><button class="tab" data-group="cat" data-key="k2">Gewoon cafe</button></div><div data-panel="cat" data-key="k0" style="display:block"><div class="item"><div><b>Cafeconcerten</b><span>Live muziek in een bruin cafe, dicht bij de muzikanten.</span></div><span class="tag">Agenda te bevestigen</span></div><div class="item"><div><b>Thema-avonden</b><span>Zoals een Oktoberfest met Duitse bieren, worst en pretzels, volgens eerdere aankondigingen.</span></div><span class="tag">Seizoen</span></div><div class="item"><div><b>Weekendavonden</b><span>Vrijdag en zaterdag open tot in de vroege uurtjes.</span></div><span class="tag">Tot 04:00 volgens vermeldingen</span></div></div><div data-panel="cat" data-key="k1" style="display:none"><div class="item"><div><b>Rode Duivels</b><span>Matchen van Belgie live op groot scherm, met de hele kroeg erbij.</span></div><span class="tag">Bij matchen</span></div><div class="item"><div><b>Grote voetbalavonden</b><span>Samen kijken, meeleven en vieren als er gescoord wordt.</span></div><span class="tag">Bij matchen</span></div><div class="item"><div><b>Classic rock sfeer</b><span>Voetbal en muziek gaan hier hand in hand, zo klinkt het in aankondigingen.</span></div><span class="tag">Altijd</span></div></div><div data-panel="cat" data-key="k2" style="display:none"><div class="item"><div><b>Terras</b><span>Een tussenstop in de zon tijdens een wandeling of fietstocht.</span></div><span class="tag">Bij mooi weer</span></div><div class="item"><div><b>Pint of glas wijn</b><span>Eerlijke cafe drankjes zonder poespas.</span></div><span class="tag">Altijd</span></div><div class="item"><div><b>Zondagmiddag</b><span>Vanaf 11:00 open, ideaal voor een aperitief of een rustige namiddag.</span></div><span class="tag">Zondag</span></div></div>
+<div class="note"><b>Conceptkaart.</b> Er is geen vaste online agenda te vinden. De aankondigingen staan nu op Facebook. Op een eigen website zou het programma hier per datum te zien zijn.</div>
+</div></section>
+
+<section class="alt"><div class="wrap"><p class="eyebrow">Waarom hier</p><h2>Waarom Werchter hier graag zit</h2>
+<div class="grid c3"><article class="card"><div class="icon">🎸</div><h3>Muziek in huis</h3><p>Bezoekers prijzen de muziek. Een cafe waar live gespeeld wordt, voelt anders.</p></article><article class="card"><div class="icon">🍺</div><h3>Bruin en gezellig</h3><p>Geen designbar, wel een echt dorpscafe met karakter en vaste gezichten.</p></article><article class="card"><div class="icon">⚽</div><h3>Samen match kijken</h3><p>Voetbal op groot scherm, met vrienden en een pint erbij.</p></article></div></div></section>
+
+<section id="over"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Over ons</p><h2>Een bruine kroeg met een naam die blijft hangen</h2><p>De Glazen Boterham ligt in de Sint Jansstraat 89 in Werchter, deelgemeente van Rotselaar. Cafe gidsen omschrijven het als een bruin cafe waar een pint, een glas wijn en muziek bij elkaar horen.</p><p>Het terras nodigt uit tot een tussenstop, binnen zorgen cafeconcerten mee voor het karakter. Daarnaast zijn er thema-avonden en wordt voetbal op groot scherm uitgezonden, zoals matchen van de Rode Duivels.</p><p>Online leeft het cafe vooral op Facebook. Een eigen website met agenda, openingsuren en contactgegevens zou nieuwe bezoekers veel sneller over de drempel helpen.</p></div>
+<div class="card"><h3>Zo plan je je avond</h3><div class="steps"><div class="step"><h3>Check de uren</h3><p>Maandag, woensdag en donderdag vanaf 16:00. Vrijdag en zaterdag tot laat. Dinsdag gesloten.</p></div><div class="step"><h3>Kijk wat er te doen is</h3><p>Concert, match of thema-avond? De aankondigingen staan op Facebook.</p></div><div class="step"><h3>Kom langs in Werchter</h3><p>Sint Jansstraat 89. Neem vrienden mee en regel je terugrit.</p></div></div></div>
+</div></div></section>
+
+<section class="alt" id="tool"><div class="wrap"><p class="eyebrow">Handig om te weten</p><h2>Checklist voor een geslaagde cafeavond</h2>
+<p class="muted" style="max-width:720px">Vink af voor je vertrekt, dan mis je niets van de avond.</p><div id="cafeavond"><div class="progress" style="margin:16px 0"><i></i></div><label class="check"><input type="checkbox"><span><b>Kijk of het cafe open is</b><br><span class="muted">Dinsdag is de sluitingsdag. In het weekend blijft het laat open.</span></span></label><label class="check"><input type="checkbox"><span><b>Check de agenda</b><br><span class="muted">Cafeconcert, voetbal op groot scherm of een thema-avond? Kijk op Facebook voor het programma.</span></span></label><label class="check"><input type="checkbox"><span><b>Spreek af met vrienden</b><br><span class="muted">Een bruin cafe is het leukst met gezelschap. Stuur het adres door: Sint Jansstraat 89 in Werchter.</span></span></label><label class="check"><input type="checkbox"><span><b>Regel je terugrit</b><br><span class="muted">Wie drinkt, rijdt niet. Spreek een bob af of regel vervoer naar huis.</span></span></label><label class="check"><input type="checkbox"><span><b>Kom op tijd voor een goede plek</b><br><span class="muted">Bij live muziek en voetbalmatchen zit het terras en het cafe snel vol.</span></span></label><div class="result" id="cafeavond-out"></div></div></div></section>
+
+<section id="ervaringen"><div class="wrap"><p class="eyebrow">Ervaringen</p><h2>4,6 op 5 uit 137 beoordelingen</h2>
+<p class="muted">Een sterke score voor een dorpscafe. De muziek en de sfeer worden in beoordelingen expliciet geprezen.</p><div class="grid c3"><article class="card"><div class="stars">★★★★★</div><h3>Geweldige muziek</h3><p>Een bezoeker gaf vijf sterren voor eten, service en sfeer, met als korte samenvatting: great music.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Sfeer die klopt</h3><p>Een bruin cafe zoals het hoort, met terras en een publiek dat voor de muziek komt.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Betaalbaar avondje uit</h3><p>Bezoekers plaatsen de prijs per persoon in de laagste categorie.</p></article></div></div></section>
+
+<section class="alt" id="uren"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Openingsuren</p><h2>Wanneer kan je langskomen?</h2>
+<table class="hours"><tr data-day="maandag"><td>Maandag<span class="todaytag"></span></td><td style="text-align:right">16:00-01:00</td></tr><tr data-day="dinsdag"><td>Dinsdag<span class="todaytag"></span></td><td style="text-align:right">Gesloten</td></tr><tr data-day="woensdag"><td>Woensdag<span class="todaytag"></span></td><td style="text-align:right">16:00-01:00</td></tr><tr data-day="donderdag"><td>Donderdag<span class="todaytag"></span></td><td style="text-align:right">16:00-01:00</td></tr><tr data-day="vrijdag"><td>Vrijdag<span class="todaytag"></span></td><td style="text-align:right">14:30-04:00</td></tr><tr data-day="zaterdag"><td>Zaterdag<span class="todaytag"></span></td><td style="text-align:right">13:00-04:00</td></tr><tr data-day="zondag"><td>Zondag<span class="todaytag"></span></td><td style="text-align:right">11:00-01:00</td></tr></table>
+<div class="note">Deze uren komen overeen in meerdere online vermeldingen. Bij evenementen, feestdagen of verlof kunnen ze afwijken. Kijk op Facebook voor de laatste aankondigingen.</div></div>
+<div><p class="eyebrow">Veelgestelde vragen</p><h2>Goed om te weten</h2><details><summary>Wanneer is er live muziek?</summary><p>Cafeconcerten worden via Facebook aangekondigd. Er is geen vaste online agenda, wat een eigen website zou kunnen oplossen.</p></details><details><summary>Kan ik het cafe afhuren voor een feest?</summary><p>Dat is online niet bevestigd. Bel 0476 53 13 17 om te horen wat er mogelijk is voor een verjaardag of groepsfeest.</p></details><details><summary>Is er een terras?</summary><p>Ja, het terras wordt in cafe gidsen en vermeldingen genoemd en is een van de troeven.</p></details><details><summary>Tot hoe laat zijn jullie open in het weekend?</summary><p>Volgens vermeldingen op vrijdag en zaterdag tot 04:00. Bij evenementen kan dat verschillen.</p></details></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Contact en locatie</p><h2>In de Sint Jansstraat in Werchter</h2><p class="muted">Je vindt De Glazen Boterham in het hart van Werchter, op wandelafstand van het festivalterrein, maar vooral een cafe van en voor het dorp.</p><p><b>Adres</b><br>Sint Jansstraat 89, 3118 Werchter (Rotselaar)</p><p><b>Telefoon</b><br><a href="tel:+32476531317">0476 53 13 17</a></p><p>Het programma en aankondigingen staan nu vooral op Facebook. Op een eigen website zou de agenda hier meteen te zien zijn.</p>
+<p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=De%20Glazen%20Boterham%20Sint%20Jansstraat%2089%20Werchter" target="_blank" rel="noopener">Route plannen</a></p></div>
+<div class="card"><svg viewBox="0 0 520 320" role="img" aria-label="Illustratie van de buurt"><rect width="520" height="320" rx="18" fill="#efe0cb"/><path d="M0 210 C120 180 200 240 320 200 S480 150 520 170 L520 320 L0 320 Z" fill="#b85c1e" opacity=".25"/><path d="M-10 250 L530 90" stroke="#fff" stroke-width="26"/><path d="M120 -10 L300 330" stroke="#fff" stroke-width="18"/><path d="M-10 90 L530 260" stroke="#fff" stroke-width="12" opacity=".7"/><circle cx="268" cy="168" r="34" fill="#b85c1e"/><path d="M268 132 c-20 0-32 14-32 30 0 24 32 52 32 52 s32-28 32-52 c0-16-12-30-32-30z" fill="#b85c1e"/><circle cx="268" cy="163" r="12" fill="#fff"/><text x="268" y="250" text-anchor="middle" font-size="24" font-weight="bold" fill="#333">De Glazen Boterham</text><text x="268" y="278" text-anchor="middle" font-size="16" fill="#666">Sint Jansstraat 89, Werchter</text></svg><p class="small muted">Illustratie, geen echte kaart. Gebruik de routeknop voor de juiste weg.</p></div>
+</div></div></section>
+<section><div class="wrap"><p class="eyebrow">Het dorp achter de muziek</p><h2>Werchter, meer dan een festival</h2><div class="grid c3"><article class="card"><div class="icon">🎪</div><h3>Bekend van Rock Werchter</h3><p>Werchter is wereldberoemd om het festival, maar het dorpsleven speelt zich het hele jaar af in cafes zoals De Glazen Boterham.</p></article><article class="card"><div class="icon">🚴</div><h3>Tussenstop voor fietsers</h3><p>De Dijle en de velden rond Werchter trekken fietsers en wandelaars. Het terras is een logische pauzeplek.</p></article><article class="card"><div class="icon">🎸</div><h3>Muziek als rode draad</h3><p>Van cafeconcerten tot classic rock bij het voetbal: muziek hoort bij dit cafe zoals schuim bij een pint.</p></article></div><p style="max-width:820px;margin-top:26px">De Glazen Boterham scoort 4,6 op 5 uit 137 beoordelingen en staat bekend om live muziek, een terras en voetbal op groot scherm. Toch leeft het cafe online bijna alleen op Facebook, waar aankondigingen snel wegzakken in de tijdlijn. Een eigen website met een agenda, de openingsuren en een contactknop voor feesten zou nieuwe bezoekers helpen om de weg naar de Sint Jansstraat te vinden, ook buiten het festivalseizoen.</p></div></section>
+</main>
+<footer><div class="wrap"><p class="big">De Glazen Boterham</p><p>Sint Jansstraat 89, 3118 Werchter (Rotselaar) · 0476 53 13 17</p>
+<p class="small">Concept of voorbeeldwebsite, niet de officiele website van De Glazen Boterham. Gegevens zoals openingsuren, prijzen en aanbod zijn samengesteld uit openbare vermeldingen en moeten nog door de zaak zelf bevestigd worden. Bel of controleer de sociale media van de zaak voor de meest actuele informatie.</p></div></footer>
+<div class="sticky"><a class="btn" href="tel:+32476531317">Bel nu: 0476 53 13 17</a><a class="btn ghost" style="background:#fff" href="#uren">Openingsuren</a></div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+ var g=t.dataset.group;document.querySelectorAll('.tab[data-group="'+g+'"]').forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+ document.querySelectorAll('[data-panel="'+g+'"]').forEach(function(p){p.style.display=(p.dataset.key===t.dataset.key)?'block':'none'});});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('table.hours tr').forEach(function(r){if(r.dataset.day===today){r.classList.add('today');var c=r.querySelector('.todaytag');if(c)c.textContent=' (vandaag)';}});
+function bindChecks(id,outId,msgs){var box=document.getElementById(id);if(!box)return;var out=document.getElementById(outId);var bar=box.querySelector('.progress i');
+ function upd(){var all=box.querySelectorAll('input[type=checkbox]');var n=0;all.forEach(function(c){if(c.checked)n++});
+  if(bar)bar.style.width=(all.length?Math.round(n/all.length*100):0)+'%';
+  var m=msgs[0];msgs.forEach(function(pair){if(n>=pair[0])m=pair;});out.innerHTML='<b>'+n+' van '+all.length+' aangevinkt.</b> '+m[1];}
+ box.addEventListener('change',upd);upd();}
+</script>
+<script>bindChecks('cafeavond','cafeavond-out',[[0, "Vink af en je avond in Werchter is geregeld."], [3, "Bijna klaar. Nog de terugrit regelen en je kan vertrekken."], [5, "Alles geregeld. Tot in De Glazen Boterham, en geniet ervan."]]);</script>
+</body></html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matisse Coiffure in Wezemaal | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Matisse Coiffure in Wezemaal. Knippen, kleur en styling op afspraak.">
+<style>:root{--bg:#fdf6ec;--ink:#23201c;--muted:#6b6257;--card:#ffffff;--line:#ecdfca;--soft:#f6e8d2;--acc:#c7512f;--onacc:#fff7ec;--acc2:#e9a13b;--nav:#23201c;--navink:#fdf6ec;--hero:linear-gradient(130deg,#f3dfC0,#fdf6ec 55%,#dce8d8);--heroink:#23201c;--band:#274156;--bandink:#f4efe4;--rad:22px;--font:Georgia,'Times New Roman',serif;--display:'Palatino Linotype',Georgia,serif}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+.hero{background:radial-gradient(circle at 85% 15%,#e9a13b55,transparent 40%),radial-gradient(circle at 10% 90%,#7a9b6d44,transparent 45%),linear-gradient(130deg,#f3dfc0,#fdf6ec 55%,#dce8d8)}h1 em{color:#c7512f;font-style:italic}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">Matisse <span>Coiffure</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+3216696928">016 69 69 28</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">★ 4,7 op 5 uit 25 reviews</span>
+<p class="eyebrow">Kapsalon in Wezemaal</p><h1>Haar als een <em>kunstwerk</em>,<br>elke dag draagbaar.</h1>
+<p class="lead">Bij Matisse Coiffure aan de Winkelveldbaan draait het om een kapsel dat bij jou past. Een frisse snit, zachte kleur of een brushing die blijft zitten, altijd met advies dat eerlijk is over wat je haar aankan.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+3216696928">Bel voor een afspraak</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Afspraak maken kan telefonisch op 016 69 69 28. Uren hieronder zijn te bevestigen.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Kleurrijke organische vormen"><path d="M20 110 Q60 20 120 55 T300 40 L300 150 L20 150Z" fill="#c7512f" opacity=".85"/><circle cx="90" cy="60" r="34" fill="#274156"/><path d="M180 130 Q210 50 275 80 Q240 140 180 130Z" fill="#7a9b6d"/><path d="M40 40 q30-25 55 0 q-28 18-55 0Z" fill="#e9a13b"/></svg><h3>Waarom klanten terugkomen</h3><ul><li>Persoonlijk advies voor je knipt</li><li>Kleur die natuurlijk uitgroeit</li><li>Rustige salon, geen haastwerk</li><li>Vlakbij in Wezemaal, makkelijk parkeren in de buurt (te bevestigen)</li></ul><p><strong>Winkelveldbaan 17, 3111 Wezemaal</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Knippen &nbsp;✦&nbsp; Balayage &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; Krullen &nbsp;✦&nbsp; Advies op maatKnippen &nbsp;✦&nbsp; Balayage &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; Krullen &nbsp;✦&nbsp; Advies op maat &nbsp;✦&nbsp; Knippen &nbsp;✦&nbsp; Balayage &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; Krullen &nbsp;✦&nbsp; Advies op maatKnippen &nbsp;✦&nbsp; Balayage &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; Krullen &nbsp;✦&nbsp; Advies op maat</div></div>
+
+<section id="aanbod"><p class="eyebrow">Behandelingen</p><h2>Van onderhoud tot make-over</h2><p class="sub">Het aanbod hieronder is een concept op basis van wat online over de salon te vinden is, onder meer balayage, damesknippen en krullen. Het definitieve menu en de prijzen bevestigt de salon zelf.</p>
+<div class="grid"><article class="card"><div class="ic">✂️</div><span class="tag">Knippen</span><h3>Damesknippen</h3><p>Een snit die valt zoals het hoort, ook als je het thuis zelf droogt. Inclusief wasbeurt en styling, te bevestigen.</p></article><article class="card"><div class="ic">🎨</div><span class="tag">Kleur</span><h3>Balayage en highlights</h3><p>Zachte overgangen en licht in het haar, afgestemd op je huidtoon en op hoe vaak je wil bijkleuren.</p></article><article class="card"><div class="ic">🌀</div><span class="tag">Textuur</span><h3>Krullen knippen en verzorgen</h3><p>Krullen vragen een andere aanpak. Snit, verzorging en productadvies voor definitie zonder pluis.</p></article><article class="card"><div class="ic">💨</div><span class="tag">Styling</span><h3>Brushing en finish</h3><p>Glad, volumineus of met een losse slag. Ideaal voor een feest, foto of gewoon omdat het kan.</p></article><article class="card"><div class="ic">🧴</div><span class="tag">Verzorging</span><h3>Herstel en glans</h3><p>Droog of beschadigd haar krijgt een verzorgende behandeling en een eerlijk thuisadvies.</p></article><article class="card"><div class="ic">👨</div><span class="tag">Ook welkom</span><h3>Heren en kinderen</h3><p>Concept: vraag telefonisch of heren en kinderen ook terechtkunnen en wat dat kost.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Behandelingen in detail</h3><p class="sub">Indicatief conceptmenu. Prijzen staan er bewust niet bij, die bevestigt Matisse Coiffure zelf.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Knippen en styling</button><button class="tab" data-p="p1">Kleur</button><button class="tab" data-p="p2">Verzorging</button></div><div class="panel on" id="p0"><table><tr><th>Knippen en styling</th><th></th></tr><tr><td><strong>Knippen en brushing</strong><br><small>Wassen, knippen, drogen en stylen.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Alleen brushing</strong><br><small>Voor een frisse look zonder schaar.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Punten bijwerken</strong><br><small>Tussendoor onderhoud van je snit.</small></td><td class="price">Prijs op aanvraag</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Kleur</th><th></th></tr><tr><td><strong>Balayage</strong><br><small>Handgeschilderde lichteffecten, zachte uitgroei.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Volledige kleuring</strong><br><small>Van aanzet tot punten in een nieuwe tint.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Aanzet bijkleuren</strong><br><small>Onderhoud van je bestaande kleur.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Glossing</strong><br><small>Extra glans en kleurdiepte.</small></td><td class="price">Prijs op aanvraag</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Verzorging</th><th></th></tr><tr><td><strong>Intensieve verzorging</strong><br><small>Voor droog of breekbaar haar.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Krullenbehandeling</strong><br><small>Verzorging en styling voor krullend haar.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Hoofdhuidadvies</strong><br><small>Wat je haar en hoofdhuid echt nodig hebben.</small></td><td class="price">Prijs op aanvraag</td></tr></table></div>
+<p class="note">Concept: er zijn online geen actuele prijzen gevonden. Op de echte site hoort hier een duidelijke prijslijst, bevestigd door de salon.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Welke behandeling past bij jou?</h3><p class="sub">Kies je doel en je haartype. Je krijgt een suggestie om te bespreken bij het boeken. Dit is geen boeking.</p>
+<label>Wat wil je bereiken?</label><div class="chips" id="goal"><button class="chip on">Frisse snit</button><button class="chip">Meer licht en kleur</button><button class="chip">Krullen in vorm</button><button class="chip">Gezonder haar</button></div><label>Hoeveel tijd wil je er thuis aan besteden?</label><div class="chips" id="time"><button class="chip on">Zo weinig mogelijk</button><button class="chip">Een paar minuten</button><button class="chip">Ik style graag</button></div><div class="out" id="out">Suggestie: knippen en brushing, met een snit die vanzelf goed valt.</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over de salon</p><h2>Klein, persoonlijk, in het hart van Wezemaal</h2>
+<p>Matisse Coiffure vind je aan de Winkelveldbaan 17 in Wezemaal, deelgemeente van Rotselaar. Online staat de salon vermeld in de gemeentelijke ondernemersgids en op boekingsplatformen, maar een eigen website ontbreekt nog. Dit concept toont hoe dat eruit kan zien.</p><p>Met een gemiddelde van 4,7 op 5 uit 25 reviews is de basis alvast sterk. Een eigen site maakt het klanten makkelijk om behandelingen te bekijken, uren te checken en meteen te bellen voor een afspraak.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+3216696928">Bel voor een afspraak</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Eerlijk advies</h3><p>Wat niet kan met je haar, hoor je vooraf. Geen beloftes die je haar niet waarmaakt.</p></article><article class="card"><h3>Rust in de stoel</h3><p>Een afspraak is jouw moment. Tijd nemen voor advies hoort erbij.</p></article><article class="card"><h3>Kleur met gevoel</h3><p>Natuurlijke overgangen die mooi uitgroeien, ook weken later.</p></article><article class="card"><h3>Lokaal en bereikbaar</h3><p>In Wezemaal zelf, zonder naar de stad te moeten voor een goede snit.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Zo werkt een afspraak</h3><div class="steps"><div class="step"><b>1</b><h3>Bel</h3><p>Bel 016 69 69 28 en vertel wat je wil laten doen.</p></div><div class="step"><b>2</b><h3>Advies</h3><p>In de salon bekijken we samen je haar, wens en onderhoud.</p></div><div class="step"><b>3</b><h3>Behandeling</h3><p>Knippen, kleur of verzorging, stap voor stap uitgelegd.</p></div><div class="step"><b>4</b><h3>Thuis</h3><p>Je krijgt tips en productadvies om het resultaat te houden.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Knippen</h3><p>Hier komt een echte foto van knippen bij Matisse Coiffure. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Balayage</h3><p>Hier komt een echte foto van balayage bij Matisse Coiffure. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Kleur</h3><p>Hier komt een echte foto van kleur bij Matisse Coiffure. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Brushing</h3><p>Hier komt een echte foto van brushing bij Matisse Coiffure. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>Persoonlijk advies voor je knipt</li><li>Kleur die natuurlijk uitgroeit</li><li>Rustige salon, geen haastwerk</li><li>Vlakbij in Wezemaal, makkelijk parkeren in de buurt (te bevestigen)</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>Matisse Coiffure</strong><br>Winkelveldbaan 17, 3111 Wezemaal</p><p>Telefoon: <a href="tel:+3216696928">016 69 69 28</a></p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>4,7 op 5, en dat voel je in de stoel</h2><p class="sub">De score komt uit de aangeleverde gegevens (25 reviews). Hieronder staan de thema's die bij zo een score passen, als concepttekst te vervangen door echte reviews.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Persoonlijke aanpak</h3><p>Klanten waarderen dat er geluisterd wordt voor de schaar erin gaat.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Kleur die klopt</h3><p>Zachte, natuurlijke kleurresultaten die mooi uitgroeien.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Rustige sfeer</h3><p>Geen lopende band, wel aandacht voor elke klant.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Damesknippen: zo pak je het aan</h3><p>Een snit die valt zoals het hoort, ook als je het thuis zelf droogt. Inclusief wasbeurt en styling, te bevestigen.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Matisse Coiffure het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>Balayage en highlights: zo pak je het aan</h3><p>Zachte overgangen en licht in het haar, afgestemd op je huidtoon en op hoe vaak je wil bijkleuren.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Matisse Coiffure het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Krullen knippen en verzorgen: zo pak je het aan</h3><p>Krullen vragen een andere aanpak. Snit, verzorging en productadvies voor definitie zonder pluis.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Matisse Coiffure het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van Matisse Coiffure. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>Moet ik een afspraak maken?</summary><p>Dat is aangeraden. Bel 016 69 69 28, dan staat er zeker tijd voor je klaar. Of walk-ins kunnen, is te bevestigen.</p></details><details><summary>Wat kost een knipbeurt of balayage?</summary><p>Er staan online geen actuele prijzen. Vraag de prijs bij het boeken, die hangt af van haarlengte en behandeling.</p></details><details><summary>Doen jullie ook heren en kinderen?</summary><p>Dat is online niet duidelijk terug te vinden. Bel even, dan weet je het meteen.</p></details><details><summary>Waar kan ik parkeren?</summary><p>De salon ligt aan de Winkelveldbaan in Wezemaal. Parkeermogelijkheden in de straat zijn te bevestigen.</p></details><details><summary>Kan ik online boeken?</summary><p>In dit concept nog niet. De salon staat wel op boekingsplatformen vermeld. Een eigen boekingspagina kan later toegevoegd worden.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Tot snel aan de Winkelveldbaan</h2>
+<p class="sub">Bel voor een afspraak of spring binnen tijdens de openingsuren. De uren hiernaast komen van online vermeldingen en zijn te bevestigen, want bronnen spreken elkaar tegen over de zaterdag.</p>
+<p><strong>Matisse Coiffure</strong><br>Winkelveldbaan 17, 3111 Wezemaal</p>
+<p>Telefoon: <a href="tel:+3216696928">016 69 69 28</a></p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=Matisse+Coiffure+Winkelveldbaan+17+3111+Wezemaal" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="tel:+3216696928">Bel voor een afspraak</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag tot vrijdag</td><td>9.00 tot 18.00 uur (te bevestigen)</td></tr><tr><td>Zaterdag</td><td>9.00 tot 16.00 uur (te bevestigen)</td></tr><tr><td>Zondag</td><td>Gesloten (te bevestigen)</td></tr></table>
+<p class="note">Let op: online bronnen vermelden verschillende uren. Bevestig de echte uren bij de salon voor je vertrekt.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">Matisse <span>Coiffure</span></a><p>Kapsalon in Wezemaal voor knippen, kleur en styling op afspraak.</p></div>
+<div><h3>Contact</h3><p>Winkelveldbaan 17, 3111 Wezemaal<br>Telefoon: <a href="tel:+3216696928">016 69 69 28</a></p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van Matisse Coiffure. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="tel:+3216696928">Bel voor een afspraak</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var g=document.querySelector('#goal .on').textContent,t=document.querySelector('#time .on').textContent;var m={'Frisse snit':'knippen en brushing, met een snit die vanzelf goed valt','Meer licht en kleur':'een balayage of glossing, bespreek eerst de staat van je haar','Krullen in vorm':'een krullensnit met verzorging en productadvies','Gezonder haar':'eerst een verzorgende behandeling, kleur kan daarna'};document.getElementById('out').textContent='Suggestie: '+m[g]+'. Thuis: '+t.toLowerCase()+'. Bel 016 69 69 28 om te boeken en vermeld dit idee.'};
+</script></body></html>

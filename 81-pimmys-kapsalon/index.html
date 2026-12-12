@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pimmy's Kapsalon Rotselaar, voor vrouwen, mannen en kinderen</title>
+<meta name="description" content="Kapsalon in Rotselaar voor vrouwen, mannen en kinderen. Zallakenstraat 8, afspraak via 0478 99 77 49.">
+<style>:root{--bg:#fdf7fb;--alt:#f7ecf3;--card:#ffffff;--ink:#3d2436;--muted:#7a5c6f;--line:#eed9e6;--accent:#b85c9e;--accent2:#e8a8d0;--accentdark:#8a3f76;--onaccent:#fff;--soft:#f9e8f2;--headbg:#6b3f5e;--headink:#fdf7fb;--herobg:linear-gradient(130deg,#6b3f5e 55%,#9c5c8a);--heroink:#fdf7fb;--radius:28px;--font:'Segoe UI',system-ui,sans-serif;--display:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headink);backdrop-filter:blur(8px);border-bottom:3px solid var(--accent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.nav nav{display:none;gap:22px;font-size:.95rem}
+.nav nav a{text-decoration:none;opacity:.9}.nav nav a:hover{opacity:1;color:var(--accent2)}
+.callbtn{background:var(--accent);color:var(--onaccent);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.callbtn:hover{filter:brightness(1.08)}
+@media(min-width:820px){.nav nav{display:flex}}
+.hero{position:relative;overflow:hidden;background:var(--herobg);color:var(--heroink)}
+.hero .wrap{padding:56px 20px 64px;display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding:84px 20px 96px}}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.75rem;font-weight:800;color:var(--accent2);margin-bottom:14px}
+h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;margin-bottom:18px}
+h1 em{color:var(--accent2);font-style:var(--emstyle,italic)}
+.lead{font-size:1.13rem;opacity:.92;max-width:34em;margin-bottom:26px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--accent)}
+.btn.solid{background:var(--accent);color:var(--onaccent)}
+.btn.ghost{color:var(--heroink);border-color:currentColor;background:transparent}
+.btn:hover{transform:translateY(-1px)}
+.proof{display:flex;flex-wrap:wrap;gap:10px}
+.proof span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:600}
+.heroart{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+section{padding:62px 0}
+section.alt{background:var(--alt)}
+h2{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--muted);max-width:44em;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card h3{font-family:var(--display);font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+.icon{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.tag{display:inline-block;background:var(--soft);color:var(--accentdark);font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.tabs button{font:inherit;font-weight:700;padding:10px 19px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.panel{display:none}.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-family:var(--display)}
+tr.today td{background:var(--soft);font-weight:800}
+tr:last-child td{border-bottom:none}
+.note{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;font-size:.95rem;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.faq p{color:var(--muted);margin-top:10px}
+.tool{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:28px}
+.tool label{font-weight:700;display:block;margin:16px 0 7px}
+.tool select,.tool input[type=number],.tool input[type=text]{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.tool input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{font:inherit;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.chips button.on{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.result{margin-top:22px;background:var(--soft);border-radius:14px;padding:20px;font-size:1.02rem}
+.result strong{font-family:var(--display)}
+.steps{display:grid;gap:16px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step b.num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--onaccent);font-family:var(--display);margin-bottom:14px}
+.quote{font-size:1.05rem}
+.stars{color:var(--accent);letter-spacing:.15em;font-size:1.05rem;margin-bottom:10px}
+.contactgrid{display:grid;gap:18px}
+@media(min-width:820px){.contactgrid{grid-template-columns:1fr 1fr}}
+.bigphone{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;text-decoration:none;color:var(--accentdark)}
+footer{background:var(--headbg);color:var(--headink);padding:44px 0 110px;font-size:.93rem}
+footer .wrap{display:grid;gap:14px}
+footer a{color:var(--accent2)}
+.concept{opacity:.75;font-size:.85rem;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--headbg);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.stickybar a{text-align:center;text-decoration:none;font-weight:800;padding:13px 8px;border-radius:12px}
+.stickybar a:first-child{background:var(--accent);color:var(--onaccent)}
+.stickybar a:last-child{color:var(--headink)}
+@media(min-width:820px){.stickybar{display:none}footer{padding-bottom:44px}}
+.checklist{list-style:none}
+.checklist li{padding:9px 0 9px 34px;position:relative;border-bottom:1px dashed var(--line)}
+.checklist li:before{content:"✓";position:absolute;left:2px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--accentdark);display:grid;place-items:center;font-size:.8rem;font-weight:900}
+.card{border-radius:28px}.heroart{border-radius:120px 120px 28px 28px}</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#top">Pimmy's Kapsalon<small>Rotselaar · kapsalon</small></a>
+<nav><a href="#voorwie">Voor wie</a><a href="#prijzen">Prijzen</a><a href="#tips">Haartips</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32478997749">Bel 0478 99 77 49</a>
+</div></header>
+<main id="top">
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Kapsalon · Zallakenstraat 8, Rotselaar</p>
+<h1>Mooi haar voor <em>het hele gezin</em>.</h1>
+<p class="lead">Pimmy's Kapsalon in Rotselaar knipt vrouwen, mannen en kinderen. Een vertrouwd buurtkapsalon waar iedereen van het gezin terechtkan, van eerste kinderknipbeurt tot frisse nieuwe coupe.</p>
+<div class="btnrow"><a class="btn solid" href="tel:+32478997749">Bel 0478 99 77 49</a><a class="btn ghost" href="#voorwie">Voor wie?</a></div>
+<div class="proof"><span>Vrouwen, mannen en kinderen</span><span>In het hart van Rotselaar</span><span>Afspraak via telefoon</span></div>
+</div>
+<div class="heroart"><svg viewBox="0 0 520 460" role="img" aria-label="Illustratie van een kapsalon spiegel">
+<rect width="520" height="460" fill="#f7ecf3"/>
+<circle cx="120" cy="100" r="70" fill="#ecd9f2"/>
+<circle cx="420" cy="370" r="85" fill="#f9dcc9"/>
+<rect x="150" y="55" width="220" height="300" rx="110" fill="#ffffff" stroke="#c98bb8" stroke-width="7"/>
+<circle cx="260" cy="185" r="58" fill="#f2c9a4"/>
+<path d="M202 185 q-6-78 58-82 q64 4 58 82 q-2 30-16 44 q6-52-20-66 q-44 18-64 4 q-14 22-8 62 q-12-16-8-44z" fill="#6b3f5e"/>
+<path d="M195 355 q10-62 65-62 q55 0 65 62 z" fill="#c98bb8"/>
+<g stroke="#6b3f5e" stroke-width="8" stroke-linecap="round" fill="none">
+<path d="M395 130 L455 210"/><path d="M455 130 L395 210"/>
+</g>
+<circle cx="388" cy="118" r="17" fill="none" stroke="#e8a20c" stroke-width="8"/>
+<circle cx="462" cy="118" r="17" fill="none" stroke="#e8a20c" stroke-width="8"/>
+<g fill="#c98bb8"><circle cx="105" cy="300" r="9"/><circle cx="135" cy="335" r="7"/><circle cx="415" cy="290" r="8"/></g>
+</svg></div>
+</div></section>
+
+
+<section id="voorwie"><div class="wrap">
+<h2>Voor wie is Pimmy's?</h2>
+<p class="sub">De gemeentelijke ondernemersgids van Rotselaar is duidelijk: vrouwen, mannen en kinderen. Klik door en ontdek wat er voor jou mogelijk is. Concrete diensten en prijzen zijn te bevestigen in het salon, want online staat geen prijslijst.</p>
+<div data-tabs>
+<div class="tabs"><button class="on">Vrouwen</button><button>Mannen</button><button>Kinderen</button></div>
+<div class="panel on"><div class="grid c2"><div class="card"><span class="tag">Dames</span><h3>Knippen en verzorgen</h3><p>Van een frisse puntjesbeurt tot een volledig nieuwe coupe. Bespreek vooraf wat je wil, dan denkt Pimmy mee over wat bij je haar en gezicht past.</p></div><div class="card"><h3>Goed om te weten</h3><ul class="checklist"><li>Breng gerust een foto mee als voorbeeld</li><li>Vraag of kleuren of brushing mogelijk is</li><li>Prijzen te bevestigen bij reservatie</li></ul></div></div></div>
+<div class="panel"><div class="grid c2"><div class="card"><span class="tag">Heren</span><h3>Strak en verzorgd</h3><p>Een verzorgde herencoupe zonder gedoe, in je eigen buurt. Handig te combineren met de afspraak van je partner of kinderen.</p></div><div class="card"><h3>Goed om te weten</h3><ul class="checklist"><li>Zeg hoe kort je de zijkanten wil</li><li>Vraag advies over styling thuis</li><li>Prijzen te bevestigen bij reservatie</li></ul></div></div></div>
+<div class="panel"><div class="grid c2"><div class="card"><span class="tag">Kids</span><h3>Kindvriendelijk knippen</h3><p>Kinderen zijn welkom bij Pimmy's. Een rustige aanpak maakt van de knipbeurt geen strijd maar een leuk moment.</p></div><div class="card"><h3>Goed om te weten</h3><ul class="checklist"><li>Vraag vanaf welke leeftijd kinderen kunnen komen</li><li>Plan het moment waarop je kind uitgerust is</li><li>Prijzen te bevestigen bij reservatie</li></ul></div></div></div>
+</div>
+</div></section>
+
+<section class="alt" id="prijzen"><div class="wrap">
+<h2>Prijslijst, concept</h2>
+<p class="sub">Er is online geen prijslijst gevonden. Onderstaande tabel is een voorstel voor hoe de prijslijst op een eigen website eruit kan zien. Alle bedragen zijn in te vullen door het salon.</p>
+<table>
+<tr><th>Behandeling</th><th>Voor wie</th><th>Prijs</th></tr>
+<tr><td><strong>Knippen</strong></td><td>Vrouwen</td><td>Te bevestigen</td></tr>
+<tr><td><strong>Knippen</strong></td><td>Mannen</td><td>Te bevestigen</td></tr>
+<tr><td><strong>Knippen</strong></td><td>Kinderen</td><td>Te bevestigen</td></tr>
+<tr><td><strong>Wassen en brushing</strong></td><td>Te bevestigen of aangeboden</td><td>Te bevestigen</td></tr>
+<tr><td><strong>Kleuren</strong></td><td>Te bevestigen of aangeboden</td><td>Te bevestigen</td></tr>
+</table>
+<div class="note">Bel op <a href="tel:+32478997749"><strong>0478 99 77 49</strong></a> voor de actuele prijzen en om je afspraak vast te leggen. Vraag meteen of een berichtje via WhatsApp ook kan, dat is online niet bevestigd.</div>
+</div></section>
+
+<section id="tips"><div class="wrap">
+<h2>Haartips tussen twee bezoeken door</h2>
+<p class="sub">Kleine gewoontes die je coupe langer mooi houden. Kies je haartype en krijg een tip op maat.</p>
+<div class="tool">
+<label>Wat voor haar heb je?</label>
+<div class="chips" id="hair"><button class="on">Fijn en slap</button><button>Dik en zwaar</button><button>Krullend</button><button>Gekleurd</button><button>Lang haar</button></div>
+<div class="result" id="tipOut"></div>
+</div>
+<div class="grid c3" style="margin-top:26px">
+<div class="card"><div class="icon">✂️</div><h3>Op tijd bijknippen</h3><p>Elke zes tot acht weken de puntjes bijwerken houdt je coupe in model en voorkomt gespleten punten.</p></div>
+<div class="card"><div class="icon">🧴</div><h3>Minder is meer</h3><p>Te veel product maakt haar zwaar. Begin met een kleine hoeveelheid en voeg pas toe als het nodig is.</p></div>
+<div class="card"><div class="icon">💧</div><h3>Zacht drogen</h3><p>Dep je haar droog in plaats van hard te wrijven met de handdoek. Dat scheelt klitten en pluizen.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Veelgestelde vragen</h2>
+<p class="sub">Voor je eerste bezoek aan de Zallakenstraat.</p>
+<div class="faq"><details><summary>Moet ik een afspraak maken?</summary><p>Online staan geen openingsuren of reservatiegegevens. Bel op 0478 99 77 49 om een afspraak te maken en vraag meteen naar de uren.</p></details><details><summary>Knippen jullie ook kinderen?</summary><p>Ja, volgens de ondernemersgids van Rotselaar is Pimmy's er voor vrouwen, mannen en kinderen. Vanaf welke leeftijd, vraag je best even na.</p></details><details><summary>Wat kost een knipbeurt?</summary><p>Er is online geen prijslijst gevonden. Vraag de prijs bij je reservatie, zo weet je het zeker.</p></details><details><summary>Kan ik ook kleuren of een brushing laten doen?</summary><p>Dat is online niet bevestigd. Vraag het telefonisch, dan hoor je wat er allemaal mogelijk is in het salon.</p></details><details><summary>Waar vind ik het salon?</summary><p>Zallakenstraat 8 in Rotselaar. Het salon staat vermeld in de gemeentelijke ondernemersgids.</p></details></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow" style="color:var(--accentdark)">Meer over het salon</p>
+<h2>Een buurtkapsalon voor het hele gezin</h2>
+<p class="sub">Pimmy's Kapsalon staat in de ondernemersgids van Rotselaar met een korte maar veelzeggende omschrijving: kapper voor vrouwen, mannen en kinderen. Geen website, geen online prijslijst, geen openingsuren. Alleen een adres in de Zallakenstraat en een gsm-nummer. Precies het soort zaak dat baat heeft bij een eenvoudige, warme eigen website.</p>
+<div class="grid c3"><div class="card"><div class="icon">👩</div><h3>Voor vrouwen</h3><p>Van puntjes bijknippen tot een nieuwe coupe. Een vertrouwde kapster in de buurt die je haar kent, dat is goud waard voor wie niet graag van salon wisselt.</p></div><div class="card"><div class="icon">👨</div><h3>Voor mannen</h3><p>Ook mannen kunnen hier terecht voor een verzorgde coupe. Handig als het hele gezin bij dezelfde kapper gaat en afspraken gecombineerd kunnen worden.</p></div><div class="card"><div class="icon">🧒</div><h3>Voor kinderen</h3><p>Kinderen zijn welkom, wat niet in elk salon vanzelfsprekend is. Een rustige, vertrouwde omgeving maakt de eerste knipbeurten een stuk leuker.</p></div><div class="card"><div class="icon">📍</div><h3>In de Zallakenstraat</h3><p>Het salon ligt in een woonstraat in Rotselaar, dicht bij de mensen. Geen drukke winkelstraat, wel makkelijk bereikbaar voor de buurt.</p></div><div class="card"><div class="icon">📞</div><h3>Afspraak via de gsm</h3><p>Bel 0478 99 77 49 om een afspraak te maken. Of een berichtje via WhatsApp ook kan, is online niet bevestigd, maar het is het vragen waard.</p></div><div class="card"><div class="icon">🌐</div><h3>Waarom een website helpt</h3><p>Met een eigen site vinden nieuwe inwoners van Rotselaar het salon meteen, met diensten, prijzen en uren. Nu is de zaak online bijna onzichtbaar.</p></div></div>
+<h2 style="margin-top:52px;font-size:1.6rem">Wat een eigen website zou tonen</h2>
+<p class="sub">Een overzicht om je bezoek of bestelling voor te bereiden. Alles wat hier staat is een conceptvoorstel en wordt bevestigd door de zaak zelf voor het definitief op een echte website komt.</p>
+<table><tr><th>Onderwerp</th><th>Wat je kan verwachten</th><th>Te bevestigen</th></tr><tr><td><strong>Diensten</strong></td><td>Knippen voor vrouwen, mannen en kinderen</td><td>Kleuren en brushing ja of nee</td></tr><tr><td><strong>Prijzen</strong></td><td>Prijslijst per behandeling</td><td>Bedragen invullen</td></tr><tr><td><strong>Uren</strong></td><td>Openingsuren per dag</td><td>Vakanties en feestdagen</td></tr><tr><td><strong>Afspraken</strong></td><td>Telefoon en eventueel WhatsApp</td><td>Online boeken ja of nee</td></tr><tr><td><strong>Foto's</strong></td><td>Salon en resultaten</td><td>Toestemming van klanten</td></tr></table>
+<h2 style="margin-top:52px;font-size:1.6rem">Zo verloopt het</h2>
+<p class="sub">Stap voor stap, zodat je weet waar je aan toe bent van eerste telefoontje tot afhaling of afronding.</p>
+<div class="steps"><div class="step"><b class="num">1</b><h3>Bel voor een afspraak</h3><p>Bel 0478 99 77 49 en kies een moment dat past voor jou of je gezin.</p></div><div class="step"><b class="num">2</b><h3>Bespreek je wens</h3><p>Vertel of toon wat je wil. Pimmy adviseert wat past bij je haar.</p></div><div class="step"><b class="num">3</b><h3>Geniet van je moment</h3><p>Even zitten, bijpraten en met fris haar weer buiten.</p></div><div class="step"><b class="num">4</b><h3>Plan je volgende bezoek</h3><p>Elke zes tot acht weken bijknippen houdt je coupe mooi.</p></div></div>
+<div class="note"><strong>Tip voor ouders.</strong> Plan de knipbeurt van je kind op een moment dat het uitgerust is, bijvoorbeeld in de voormiddag. Neem een favoriet speeltje mee en maak er een leuk uitje van in plaats van een verplichting.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Een kapsalon in Rotselaar voor het hele gezin</h2>
+<p style="color:var(--muted);margin-bottom:16px;max-width:52em">Wie in Rotselaar een kapsalon zoekt, vindt online vooral de grotere salons met websites en boekingssystemen. Pimmy's Kapsalon aan de Zallakenstraat staat enkel in de gemeentelijke ondernemersgids, met een gsm-nummer en de vermelding dat vrouwen, mannen en kinderen welkom zijn. Dat is bescheiden, maar het is ook precies de charme van een buurtkapsalon.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Voor gezinnen is een kapper waar iedereen terechtkan een zegen. Een afspraak voor jezelf, je partner en de kinderen op dezelfde plek scheelt ritten en planning. En een kapster die je haar en dat van je kinderen kent, knipt elke keer beter.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Een eenvoudige eigen website zou nieuwe klanten helpen om het salon te vinden, met diensten, prijzen en openingsuren. Tot die er is, geldt het oude recept: bel 0478 99 77 49, maak een afspraak en ervaar zelf waarom buurtkappers zo geliefd zijn.</p>
+<div class="card" style="text-align:center;padding:36px 26px;margin:30px 0">
+<p style="font-family:var(--display);font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35">"Vrouwen, mannen en kinderen. Een kapsalon voor het hele gezin in Rotselaar."</p>
+</div>
+<h2 style="font-size:1.6rem">Nog vragen?</h2>
+<p class="sub">Extra antwoorden op vragen die klanten vaak stellen. Staat je vraag er niet bij, bel de zaak gerust even.</p>
+<div class="faq"><details><summary>Kan ik samen met mijn kind een afspraak maken?</summary><p>Dat lijkt logisch bij een salon voor het hele gezin, maar bevestig het bij je reservatie zodat er genoeg tijd voorzien wordt.</p></details><details><summary>Hoe lang duurt een kinderknipbeurt?</summary><p>Dat hangt af van de leeftijd en het haar van je kind. Reken op een half uur en plan het moment waarop je kind uitgerust is.</p></details><details><summary>Kan ik pinnen in het salon?</summary><p>Dat is online niet vermeld. Vraag het bij je afspraak of neem voor de zekerheid een betaalmiddel mee.</p></details></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Contact en openingsuren</h2>
+<p class="sub">Kom langs, bel even vooraf of stuur je vraag door. Zo weet je zeker dat je niet voor een gesloten deur staat.</p>
+<div class="contactgrid">
+<div class="card"><span class="tag">Adres</span><h3>Pimmy's Kapsalon</h3>
+<p>Zallakenstraat 8, 3110 Rotselaar</p>
+<p style="margin-top:16px"><a class="bigphone" href="tel:+32478997749">0478 99 77 49</a></p>
+
+<p style="margin-top:16px"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Zallakenstraat+8+3110+Rotselaar" target="_blank" rel="noopener">Route plannen</a></p>
+</div>
+<div><table><tr><th>Dag</th><th>Openingsuren</th></tr><tr data-day="0"><td>Maandag</td><td>Te bevestigen</td></tr><tr data-day="1"><td>Dinsdag</td><td>Te bevestigen</td></tr><tr data-day="2"><td>Woensdag</td><td>Te bevestigen</td></tr><tr data-day="3"><td>Donderdag</td><td>Te bevestigen</td></tr><tr data-day="4"><td>Vrijdag</td><td>Te bevestigen</td></tr><tr data-day="5"><td>Zaterdag</td><td>Te bevestigen</td></tr><tr data-day="6"><td>Zondag</td><td>Te bevestigen</td></tr></table><div class="note"><strong>Uren niet online gevonden.</strong> Bel op 0478 99 77 49 voor de openingsuren en om een afspraak te maken. Deze conceptpagina vult bewust geen uren in die niet bevestigd zijn.</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><strong>Pimmy's Kapsalon</strong> · Rotselaar · kapsalon</div>
+<div>Telefoon: <a href="tel:+32478997749">0478 99 77 49</a></div>
+<p class="concept">Conceptwebsite, gemaakt als voorbeeld. Dit is niet de officiële website van Pimmy's Kapsalon. Openingsuren, prijzen en aanbod op deze pagina zijn te bevestigen bij de zaak zelf.</p>
+</div></footer>
+<div class="stickybar"><a href="tel:+32478997749">Bel nu</a><a href="#contact">Adres en uren</a></div>
+<script>
+document.querySelectorAll('[data-tabs]').forEach(function(g){
+ var btns=g.querySelectorAll('.tabs button'),panels=g.querySelectorAll('.panel');
+ btns.forEach(function(b,i){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on')});panels.forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');panels[i].classList.add('on');});});
+});
+var day=(new Date().getDay()+6)%7;
+document.querySelectorAll('tr[data-day]').forEach(function(r){if(+r.dataset.day===day)r.classList.add('today')});
+document.querySelectorAll('.chips').forEach(function(g){
+ g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  if(g.dataset.multi){b.classList.toggle('on')}else{g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
+  g.dispatchEvent(new Event('change',{bubbles:true}));});});
+});
+
+var tips={
+'Fijn en slap':'Was met een lichte shampoo, gebruik conditioner enkel in de punten en droog je haar ondersteboven voor extra volume. Een korte, gelaagde coupe helpt ook, bespreek het bij je volgende bezoek.',
+'Dik en zwaar':'Een uitdunnende kniptechniek haalt gewicht weg zonder lengte te verliezen. Gebruik een voedende conditioner en vermijd te veel stylingproduct aan de wortels.',
+'Krullend':'Knip krullen het best droog, zodat je ziet hoe ze vallen. Knijp conditioner in nat haar en laat het aan de lucht drogen voor de mooiste definitie.',
+'Gekleurd':'Gebruik een kleurvriendelijke shampoo, was minder vaak en spoel met lauw water. Zo blijft je kleur langer fris tussen twee kleurbeurten.',
+'Lang haar':'Laat elke acht weken de puntjes bijknippen, slaap met een losse vlecht en gebruik hittebescherming voor je föhnt of stijlt.'
+};
+function updTip(){
+ var h=document.querySelector('#hair button.on').textContent;
+ document.getElementById('tipOut').innerHTML='<strong>Tip voor '+h.toLowerCase()+' haar:</strong> '+tips[h];
+}
+document.getElementById('hair').addEventListener('change',updTip);updTip();
+</script>
+</body>
+</html>

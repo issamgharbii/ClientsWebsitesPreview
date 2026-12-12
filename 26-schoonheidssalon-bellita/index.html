@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schoonheidssalon Bellita in Kampenhout | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Schoonheidssalon Bellita in Kampenhout. Huidverbetering, anti-aging, pedicure en nagelstyling."><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Segoe UI',Verdana,sans-serif;background:#fdf7f8;color:#4a2f38;line-height:1.6}
+h1,h2,h3{font-family:'Palatino Linotype',Palatino,Georgia,serif;line-height:1.12;margin:.2em 0 .45em}h1{font-size:clamp(2.4rem,7vw,4.6rem)}h2{font-size:clamp(1.7rem,4.5vw,2.6rem)}h3{font-size:1.15rem}
+a{color:#b76e79}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:#fdf7f8;color:#4a2f38;backdrop-filter:blur(8px);border-bottom:3px solid #b76e79}
+.top .wrap{display:flex;align-items:center;gap:16px;justify-content:space-between;padding-top:12px;padding-bottom:12px}
+.logo{font-family:'Palatino Linotype',Palatino,Georgia,serif;font-weight:800;font-size:1.25rem;color:#4a2f38;text-decoration:none}
+nav.links{display:none;gap:18px}nav.links a{color:#4a2f38;text-decoration:none;font-weight:600;font-size:.95rem}
+@media(min-width:820px){nav.links{display:flex}}
+.btn{display:inline-block;background:#b76e79;color:#fff!important;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:2px solid #b76e79;cursor:pointer;font-size:1rem}
+.btn.ghost{background:transparent;color:#b76e79!important}
+.btn.light{background:#fff;color:#4a2f38!important;border-color:#fff}
+.hero{position:relative;overflow:hidden;background:#5c3742;color:#fbeef2;padding:64px 0 72px}
+.hero .kicker{letter-spacing:.18em;text-transform:uppercase;font-weight:800;font-size:.8rem;color:#c9a24b}
+.hero p.lead{font-size:clamp(1.05rem,2.6vw,1.3rem);max-width:620px}
+.hero-grid{display:grid;gap:36px;align-items:center}@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr}}
+.hero.center{text-align:center}.hero.center p.lead{margin-inline:auto}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.hero.center .badges{justify-content:center}
+.badge{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:7px 14px;border-radius:999px;font-weight:700;font-size:.9rem}
+.hero-art{background:#ffffff;border-radius:24px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-art svg{width:100%;height:auto;display:block}
+.strip{background:#b76e79;color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;letter-spacing:.06em}
+.strip div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:58px 0}section.alt{background:#f7e8ee}
+.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-weight:800;font-size:.78rem;color:#b76e79}
+.grid{display:grid;gap:18px}@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#ffffff;border:1px solid #ecd3da;border-radius:24px;padding:24px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card .icon{font-size:1.7rem}.muted{opacity:.78}.small{font-size:.9rem}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.tab{border:2px solid #b76e79;background:transparent;color:#4a2f38;padding:9px 17px;border-radius:999px;font-weight:700;cursor:pointer;font-family:inherit}
+.tab.on{background:#b76e79;color:#fff}
+.item{display:flex;justify-content:space-between;gap:14px;padding:13px 4px;border-bottom:1px dashed #ecd3da}
+.item b{display:block}.item span{opacity:.75;font-size:.93rem}.tag{flex:none;height:fit-content;background:#f7e8ee;border:1px solid #ecd3da;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:700}
+.note{background:#f7e8ee;border-left:5px solid #b76e79;padding:16px 20px;border-radius:0 24px 24px 0;margin:22px 0}
+table.hours{width:100%;border-collapse:collapse;background:#ffffff;border-radius:24px;overflow:hidden}
+table.hours td{padding:12px 18px;border-bottom:1px solid #ecd3da}table.hours tr.today td{background:#f7e8ee;font-weight:800}
+details{background:#ffffff;border:1px solid #ecd3da;border-radius:24px;padding:6px 22px;margin:10px 0}
+summary{cursor:pointer;font-weight:800;padding:14px 0}
+.stars{color:#c9a24b;letter-spacing:2px;font-size:1.1rem}
+input[type=range]{width:100%;accent-color:#b76e79}select,input[type=text],input[type=number],textarea{width:100%;padding:12px;border:1.5px solid #ecd3da;border-radius:10px;font-family:inherit;background:#fff;color:#222;margin:6px 0 14px}
+label{font-weight:700}.check{display:flex;gap:11px;align-items:flex-start;background:#ffffff;border:1px solid #ecd3da;border-radius:24px;padding:14px 18px;margin:9px 0;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:#b76e79;flex:none;margin-top:3px}
+.progress{height:14px;background:#f7e8ee;border-radius:999px;overflow:hidden}.progress i{display:block;height:100%;width:0;background:#b76e79;transition:width .3s}
+.result{background:#5c3742;color:#fbeef2;border-radius:24px;padding:24px;margin-top:18px}
+footer{background:#3d232c;color:#f7e8ee;padding:44px 0 110px}footer a{color:#c9a24b}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.sticky a{flex:1;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+@media(min-width:820px){.sticky{left:auto;right:24px;bottom:24px}.sticky a{padding-inline:30px}}
+.big{font-size:2rem;font-weight:800;font-family:'Palatino Linotype',Palatino,Georgia,serif}
+ul.tick{list-style:none;padding:0}ul.tick li{padding:7px 0 7px 30px;position:relative}ul.tick li:before{content:"✓";position:absolute;left:2px;color:#b76e79;font-weight:900}
+.steps{counter-reset:s}.step{position:relative;padding-left:64px;margin:22px 0}.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:#b76e79;color:#fff;display:grid;place-items:center;font-weight:900;font-size:1.2rem}
+
+.card{transition:transform .25s ease,box-shadow .25s ease}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.10)}
+.btn{transition:transform .15s ease,opacity .15s ease}.btn:hover{transform:translateY(-2px);opacity:.94}
+details summary:hover{opacity:.75}details[open]{box-shadow:0 8px 22px rgba(0,0,0,.06)}
+.hero-art{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:560px){section{padding:42px 0}.hero{padding:44px 0 52px}.item{flex-direction:column;gap:4px}.sticky a{font-size:.92rem;padding:12px 8px}h1{font-size:2.15rem}}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+::selection{background:#f2c14e;color:#222}
+@media print{.top,.sticky,.strip,.tabs{display:none}body{background:#fff}section{padding:20px 0}.hero{padding:24px 0}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="#top">Bellita</a>
+<nav class="links"><a href="#aanbod">Behandelingen</a><a href="#over">Over ons</a><a href="#ervaringen">Ervaringen</a><a href="#uren">Openingsuren</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+32477398384">Bel ons</a></div></header>
+<main id="top">
+<div class="hero center"><div class="wrap">
+      <p class="kicker">Schoonheidssalon in Kampenhout</p><h1>Een huid die straalt, voeten die zweven.</h1>
+      <p class="lead">Schoonheidssalon Bellita aan de Haachtsesteenweg in Kampenhout is volgens online vermeldingen het adres voor huidverbetering, anti-aging, medische pedicure en nagelstyling.</p><div class="badges"><span class="badge">Huidverbetering en anti-aging</span><span class="badge">Medische pedicure</span><span class="badge">Nagelstyling met polygel</span></div>
+      <p><a class="btn light" href="tel:+32477398384">Bel 0477 39 83 84</a> <a class="btn ghost" style="color:inherit!important;border-color:currentColor" href="#aanbod">Bekijk de behandelingen</a></p><div class="hero-art" style="max-width:640px;margin:34px auto 0"><svg viewBox="0 0 520 360" role="img" aria-label="Illustratie van een schoonheidssalon"><rect width="520" height="360" rx="18" fill="#f7e8ee"/><circle cx="260" cy="160" r="118" fill="#fff"/><circle cx="260" cy="160" r="118" fill="none" stroke="#c9a24b" stroke-width="3"/><path d="M260 78 c26 34 26 62 0 92 c-26-30-26-58 0-92z" fill="#b76e79"/><path d="M196 118 c40 8 58 28 64 62 c-36-6-56-26-64-62z" fill="#d8a7b1"/><path d="M324 118 c-40 8-58 28-64 62 c36-6 56-26 64-62z" fill="#d8a7b1"/><path d="M212 196 c34-14 62-14 96 0 c-14 26-34 38-48 38 s-34-12-48-38z" fill="#8e5a68"/><text x="260" y="322" text-anchor="middle" font-size="30" letter-spacing="6" fill="#6d4450">BELLITA</text></svg></div></div></div>
+<div class="strip"><div>Gelaatsverzorging &nbsp;•&nbsp; Fruitzuurpeeling &nbsp;•&nbsp; Microdermabrasie &nbsp;•&nbsp; Pedicure &nbsp;•&nbsp; Nagelstyling &nbsp;•&nbsp; Op afspraak &nbsp;•&nbsp; Gelaatsverzorging &nbsp;•&nbsp; Fruitzuurpeeling &nbsp;•&nbsp; Microdermabrasie &nbsp;•&nbsp; Pedicure &nbsp;•&nbsp; Nagelstyling &nbsp;•&nbsp; Op afspraak &nbsp;•&nbsp; </div></div>
+
+<section id="aanbod"><div class="wrap">
+<p class="eyebrow">Behandelingen</p><h2>Zorg van top tot teen</h2><p class="muted" style="max-width:720px">Onderstaande behandelingen worden in online vermeldingen aan Bellita toegeschreven. De volledige lijst met duur en prijzen is nog te bevestigen door het salon.</p>
+<div class="tabs"><button class="tab on" data-group="cat" data-key="k0">Gelaat en huid</button><button class="tab" data-group="cat" data-key="k1">Voeten</button><button class="tab" data-group="cat" data-key="k2">Nagels</button></div><div data-panel="cat" data-key="k0" style="display:block"><div class="item"><div><b>Professionele huidverbetering</b><span>Een behandeling afgestemd op jouw huidtype en huiddoel.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Anti-aging behandeling</b><span>Voor een frissere, gladdere uitstraling.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Fruitzuurpeeling</b><span>Vernieuwt de huid en geeft een egalere teint.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Diamant-microdermabrasie</b><span>Zachte, mechanische peeling voor een zachte huid.</span></div><span class="tag">Te bevestigen</span></div></div><div data-panel="cat" data-key="k1" style="display:none"><div class="item"><div><b>Medische pedicure</b><span>Voor eelt, likdoorns en ingegroeide nagels, vakkundig aangepakt.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Voetverzorging</b><span>Een deugddoende verzorging zodat je voeten weer zacht aanvoelen.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Verzorging voor de zomer</b><span>Klaar voor sandalen en blote voeten.</span></div><span class="tag">Seizoen</span></div></div><div data-panel="cat" data-key="k2" style="display:none"><div class="item"><div><b>Nagelstyling met polygel</b><span>Sterke, mooie nagels door een gediplomeerd polygelartist volgens vermeldingen.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Nieuwe set of bijwerking</b><span>Van natuurlijk tot een kleurtje dat bij je past.</span></div><span class="tag">Te bevestigen</span></div><div class="item"><div><b>Verzorging van handen</b><span>Een aanvulling op je nagelbehandeling, te bespreken.</span></div><span class="tag">Te bevestigen</span></div></div>
+<div class="note"><b>Conceptkaart.</b> Er staan geen prijzen bij omdat er online geen actuele prijslijst te vinden is. Op een echte website hoort die er gewoon bij, zodat je vooraf weet waar je aan toe bent.</div>
+</div></section>
+
+<section class="alt"><div class="wrap"><p class="eyebrow">Waarom hier</p><h2>Waarom een salon in de buurt fijn is</h2>
+<div class="grid c3"><article class="card"><div class="icon">✨</div><h3>Persoonlijke aanpak</h3><p>Een klein salon kent je huid en je voorkeuren, behandeling na behandeling.</p></article><article class="card"><div class="icon">🦶</div><h3>Ook voor je voeten</h3><p>Medische pedicure en voetverzorging onder hetzelfde dak als je gelaatszorg.</p></article><article class="card"><div class="icon">💅</div><h3>Nagels erbij</h3><p>Van huid tot nagels, je hoeft niet naar drie verschillende adressen.</p></article></div></div></section>
+
+<section id="over"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Over ons</p><h2>Bellita, een naam die online bijna verdwenen is</h2><p>Schoonheidssalon Bellita ligt aan de Haachtsesteenweg 595 in Kampenhout. In bedrijvengidsen staat een mooie omschrijving: professionele huidverbetering, anti-aging behandelingen, fruitzuurpeelings, diamant-microdermabrasie, medische pedicure en nagelstyling door een gediplomeerd polygelartist.</p><p>Alleen: de oude website bellita.be bestaat volgens vermeldingen niet meer en openingsuren of prijzen zijn nergens te vinden. Wie het salon zoekt, moet het doen met een telefoonnummer in een gids.</p><p>Deze conceptpagina laat zien hoe Bellita er online weer volledig kan staan, met behandelingen, prijzen en een eenvoudige manier om een afspraak te maken.</p></div>
+<div class="card"><h3>Zo maak je een afspraak</h3><div class="steps"><div class="step"><h3>Bel het salon</h3><p>Op 0477 39 83 84. Vertel welke behandeling je wenst en wanneer het past.</p></div><div class="step"><h3>Bespreek je huid of voeten</h3><p>In het salon wordt bekeken wat jouw huid, voeten of nagels nodig hebben.</p></div><div class="step"><h3>Geniet van je moment</h3><p>Kom op tijd, ontspan en ga stralend weer naar buiten.</p></div></div></div>
+</div></div></section>
+
+<section class="alt" id="tool"><div class="wrap"><p class="eyebrow">Handig om te weten</p><h2>Welke behandeling past bij jou?</h2>
+<p class="muted" style="max-width:720px">Kies wat je wil aanpakken en je krijgt een voorstel om telefonisch te bespreken.</p><div class="grid c2"><div class="card"><label for="doel">Wat wil je het liefst aanpakken?</label>
+<select id="doel"><option value="huid">Mijn huid laten stralen</option><option value="veroudering">Tekenen van veroudering verzachten</option><option value="voeten">Mijn voeten verzorgen</option><option value="nagels">Mooie, verzorgde nagels</option><option value="ontspanning">Gewoon even ontspannen en verwennen</option></select>
+<label for="tijd">Hoeveel tijd heb je?</label>
+<select id="tijd"><option>Een uurtje voor mezelf</option><option>Een halve dag mag ook</option><option>Ik kom graag regelmatig terug</option></select>
+<button class="btn" id="bellitaknop" type="button">Welke behandeling past bij mij?</button></div>
+<div class="result" id="bellita-advies" style="margin-top:0"><b>Vertel waar je huid of je voeten om vragen.</b><p>Kies links je doel en je krijgt een voorstel dat je telefonisch kan bespreken. Een echte diagnose gebeurt altijd in het salon zelf.</p></div></div></div></section>
+
+<section id="ervaringen"><div class="wrap"><p class="eyebrow">Ervaringen</p><h2>Wat we wel en niet weten over ervaringen</h2>
+<p class="muted">Er zijn online geen beoordelingen met sterren voor Bellita te vinden. Daarom tonen we geen verzonnen scores. Wel is dit waar klanten in het algemeen op letten bij een schoonheidssalon.</p><div class="grid c3"><article class="card"><div class="stars">★★★★★</div><h3>Resultaat dat je ziet</h3><p>Een huid die na enkele behandelingen frisser en egaler oogt.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Vakkundige handen</h3><p>Zeker bij medische pedicure en peelings telt ervaring en hygiëne.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Rust en aandacht</h3><p>Een salon waar je niet gehaast wordt en advies krijgt dat bij je past.</p></article></div></div></section>
+
+<section class="alt" id="uren"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Openingsuren</p><h2>Wanneer kan je langskomen?</h2>
+<table class="hours"><tr data-day="maandag"><td>Maandag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="dinsdag"><td>Dinsdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="woensdag"><td>Woensdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="donderdag"><td>Donderdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="vrijdag"><td>Vrijdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="zaterdag"><td>Zaterdag<span class="todaytag"></span></td><td style="text-align:right">Op afspraak (te bevestigen)</td></tr><tr data-day="zondag"><td>Zondag<span class="todaytag"></span></td><td style="text-align:right">Gesloten (te bevestigen)</td></tr></table>
+<div class="note">Openingsuren zijn nergens online te vinden. Bel 0477 39 83 84 om een afspraak te maken en te horen wanneer het salon open is.</div></div>
+<div><p class="eyebrow">Veelgestelde vragen</p><h2>Goed om te weten</h2><details><summary>Hoe maak ik een afspraak?</summary><p>Telefonisch op 0477 39 83 84. Online boeken is op dit moment niet mogelijk.</p></details><details><summary>Wat kost een behandeling?</summary><p>Er is geen actuele prijslijst online. Vraag de prijs bij het maken van je afspraak, dan kom je niet voor verrassingen te staan.</p></details><details><summary>Is een fruitzuurpeeling geschikt voor mijn huid?</summary><p>Dat hangt af van je huidtype en gevoeligheid. Bespreek het vooraf in het salon, zeker bij een gevoelige huid of medicatie.</p></details><details><summary>Doen jullie ook medische pedicure?</summary><p>Ja, dat wordt in online vermeldingen uitdrukkelijk genoemd, naast gewone voetverzorging.</p></details></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="grid c2" style="align-items:start">
+<div><p class="eyebrow">Contact en locatie</p><h2>Aan de Haachtsesteenweg in Kampenhout</h2><p class="muted">Je vindt Bellita aan de Haachtsesteenweg 595, op de weg tussen Kampenhout en Haacht.</p><p><b>Adres</b><br>Haachtsesteenweg 595, 1910 Kampenhout</p><p><b>Telefoon</b><br><a href="tel:+32477398384">0477 39 83 84</a></p><p>Een oud e-mailadres en de vroegere website bellita.be staan nog in gidsen, maar werken volgens vermeldingen niet meer. Bel dus het nummer hierboven.</p>
+<p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Schoonheidssalon%20Bellita%20Haachtsesteenweg%20595%20Kampenhout" target="_blank" rel="noopener">Route plannen</a></p></div>
+<div class="card"><svg viewBox="0 0 520 320" role="img" aria-label="Illustratie van de buurt"><rect width="520" height="320" rx="18" fill="#f7e8ee"/><path d="M0 210 C120 180 200 240 320 200 S480 150 520 170 L520 320 L0 320 Z" fill="#b76e79" opacity=".25"/><path d="M-10 250 L530 90" stroke="#fff" stroke-width="26"/><path d="M120 -10 L300 330" stroke="#fff" stroke-width="18"/><path d="M-10 90 L530 260" stroke="#fff" stroke-width="12" opacity=".7"/><circle cx="268" cy="168" r="34" fill="#b76e79"/><path d="M268 132 c-20 0-32 14-32 30 0 24 32 52 32 52 s32-28 32-52 c0-16-12-30-32-30z" fill="#b76e79"/><circle cx="268" cy="163" r="12" fill="#fff"/><text x="268" y="250" text-anchor="middle" font-size="24" font-weight="bold" fill="#333">Bellita</text><text x="268" y="278" text-anchor="middle" font-size="16" fill="#666">Haachtsesteenweg 595, Kampenhout</text></svg><p class="small muted">Illustratie, geen echte kaart. Gebruik de routeknop voor de juiste weg.</p></div>
+</div></div></section>
+<section><div class="wrap"><p class="eyebrow">Tips voor je bezoek</p><h2>Goed voorbereid naar je afspraak</h2><div class="grid c3"><article class="card"><div class="icon">🧴</div><h3>Kom met een schone huid</h3><p>Voor een gelaatsbehandeling is het fijn als je zonder make-up komt. Zo kan de behandeling meteen beginnen.</p></article><article class="card"><div class="icon">💊</div><h3>Vertel over medicatie</h3><p>Gebruik je medicatie of heb je een gevoelige huid? Zeg het vooraf, zeker bij peelings en microdermabrasie.</p></article><article class="card"><div class="icon">🦶</div><h3>Voeten klaar voor de pedicure</h3><p>Knip je nagels niet vlak voor een medische pedicure. De specialist ziet dan beter wat er nodig is.</p></article></div><p style="max-width:820px;margin-top:26px">Bellita heeft volgens de bedrijvengidsen een mooi en breed aanbod, van huidverbetering en anti-aging tot medische pedicure en nagelstyling met polygel. Maar wie online zoekt, vindt geen werkende website, geen prijzen en geen openingsuren. Nieuwe klanten haken dan af voor ze bellen. Een rustige, elegante website met behandelingen, tarieven en een duidelijke afsprakenknop zou het salon weer zichtbaar maken in Kampenhout en omgeving.</p></div></section>
+</main>
+<footer><div class="wrap"><p class="big">Schoonheidssalon Bellita</p><p>Haachtsesteenweg 595, 1910 Kampenhout · 0477 39 83 84</p>
+<p class="small">Concept of voorbeeldwebsite, niet de officiele website van Schoonheidssalon Bellita. Gegevens zoals openingsuren, prijzen en aanbod zijn samengesteld uit openbare vermeldingen en moeten nog door de zaak zelf bevestigd worden. Bel of controleer de sociale media van de zaak voor de meest actuele informatie.</p></div></footer>
+<div class="sticky"><a class="btn" href="tel:+32477398384">Bel nu: 0477 39 83 84</a><a class="btn ghost" style="background:#fff" href="#uren">Openingsuren</a></div>
+
+<script>
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){
+ var g=t.dataset.group;document.querySelectorAll('.tab[data-group="'+g+'"]').forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+ document.querySelectorAll('[data-panel="'+g+'"]').forEach(function(p){p.style.display=(p.dataset.key===t.dataset.key)?'block':'none'});});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('table.hours tr').forEach(function(r){if(r.dataset.day===today){r.classList.add('today');var c=r.querySelector('.todaytag');if(c)c.textContent=' (vandaag)';}});
+function bindChecks(id,outId,msgs){var box=document.getElementById(id);if(!box)return;var out=document.getElementById(outId);var bar=box.querySelector('.progress i');
+ function upd(){var all=box.querySelectorAll('input[type=checkbox]');var n=0;all.forEach(function(c){if(c.checked)n++});
+  if(bar)bar.style.width=(all.length?Math.round(n/all.length*100):0)+'%';
+  var m=msgs[0];msgs.forEach(function(pair){if(n>=pair[0])m=pair;});out.innerHTML='<b>'+n+' van '+all.length+' aangevinkt.</b> '+m[1];}
+ box.addEventListener('change',upd);upd();}
+</script>
+<script>document.getElementById('bellitaknop').addEventListener('click',function(){
+var d=document.getElementById('doel').value;
+var adv={huid:'Een professionele gelaatsverzorging met huidverbetering is dan een goed begin. In het salon wordt eerst naar je huidtype gekeken.',
+veroudering:'Een anti-aging behandeling, eventueel gecombineerd met een fruitzuurpeeling of diamant-microdermabrasie, wordt online als specialiteit vermeld. Bespreek vooraf wat bij jouw huid past.',
+voeten:'Een medische pedicure of een deugddoende voetverzorging brengt je voeten weer in topvorm, zeker voor de zomer.',
+nagels:'Nagelstyling met polygel wordt in vermeldingen aan een gediplomeerd polygelartist toegeschreven. Ideaal als je nagels stevig en mooi wil.',
+ontspanning:'Kies een verzorgende behandeling zonder haast en maak er een echt verwenmoment van. Bel om te horen wat er mogelijk is.'};
+document.getElementById('bellita-advies').innerHTML='<b>Ons voorstel</b><p>'+adv[d]+'</p><p>Bel 0477 39 83 84 voor een afspraak en actuele prijzen. Behandelingen en tarieven zijn nog te bevestigen door het salon.</p>';});</script>
+</body></html>

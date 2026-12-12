@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bakkerij Van Aeken | Brood en patisserie in Wakkerzeel</title>
+<meta name="description" content="Conceptsite voor Bakkerij Van Aeken in Wakkerzeel. Vers brood, koffiekoeken en patisserie.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fbf3e4;--ink:#33240f;--mut:#7d6540;--acc:#a86a12;--acc2:#a86a122;--card:#fffdf6;--line:#ecd9b8;--dark:#4a3312;--rad:18px;--font:Georgia,serif;--head:Georgia,serif}
+html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:74px}
+a{color:inherit}img,svg{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:auto}
+.logo{font-family:var(--head);font-weight:800;font-size:1.15rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{display:none;gap:20px;font-size:.92rem;font-weight:600}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--acc)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:999px;border:2px solid var(--acc);cursor:pointer;font-size:1rem;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.light{background:#fff;color:var(--dark);border-color:#fff}
+.hero{position:relative;overflow:hidden;background:var(--dark);color:#fff}
+.hero .wrap{padding:64px 20px 72px;position:relative;z-index:2}
+.kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+h1{font-family:var(--head);font-size:clamp(2.3rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.01em;max-width:14ch}
+h1 em{color:var(--acc2);font-style:normal}
+.lead{font-size:1.12rem;max-width:56ch;margin:20px 0 26px;opacity:.93}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.proof div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 16px;font-size:.92rem}
+.proof b{font-size:1.15rem;color:var(--acc2)}
+.art{position:absolute;right:-30px;bottom:-20px;width:min(46vw,460px);opacity:.95;z-index:1;pointer-events:none}
+.strip{background:var(--acc);color:#fff;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:700;letter-spacing:.04em}
+.strip div{display:inline-block;animation:mv 28s linear infinite}
+@keyframes mv{to{transform:translateX(-50%)}}
+section{padding:64px 0}
+.sec-k{color:var(--acc);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:8px}
+h2{font-family:var(--head);font-size:clamp(1.8rem,4.5vw,2.7rem);line-height:1.15;margin-bottom:14px;max-width:22ch}
+.sub{color:var(--mut);max-width:62ch;margin-bottom:30px}
+.grid{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;transition:.2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.09)}
+.card .ic{width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,var(--acc) 14%,transparent);display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{font-family:var(--head);font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.96rem}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
+.tab.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.panel{display:none}.panel.on{display:block;animation:fade .35s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.menurow{display:flex;justify-content:space-between;gap:16px;padding:15px 4px;border-bottom:1px dashed var(--line)}
+.menurow b{font-family:var(--head)} .menurow p{color:var(--mut);font-size:.92rem;max-width:52ch}
+.price{font-weight:800;color:var(--acc);white-space:nowrap;font-size:.9rem;text-align:right}
+.split{display:grid;gap:28px;align-items:start}
+.note{background:color-mix(in srgb,var(--acc2) 22%,var(--card));border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:14px;padding:18px 20px;font-size:.95rem}
+.note b{color:var(--acc)}
+.bigquote{font-family:var(--head);font-size:clamp(1.4rem,3.5vw,2rem);line-height:1.35}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.hours{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden}
+.hours td{padding:12px 18px;border-bottom:1px solid var(--line)}
+.hours tr:last-child td{border:0}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today{background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.closed{color:var(--acc)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;font-family:var(--head)}
+details p{color:var(--mut);margin-top:10px}
+.tool{background:var(--dark);color:#fff;border-radius:calc(var(--rad) + 8px);padding:30px}
+.tool h2{color:#fff}.tool .sub{color:rgba(255,255,255,.78)}
+.tool label{display:block;font-weight:700;margin:16px 0 8px;font-size:.92rem;letter-spacing:.03em}
+.tool select,.tool input,.tool textarea{width:100%;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:1rem;font-family:inherit}
+.tool select option{color:#111}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:9px 15px;border-radius:999px;cursor:pointer;font-weight:600}
+.chip.on{background:var(--acc2);border-color:var(--acc2);color:var(--dark)}
+.out{background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.45);border-radius:14px;padding:18px;margin-top:22px;white-space:pre-line;min-height:64px}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px;cursor:pointer;margin-bottom:10px}
+.check input{width:20px;height:20px;accent-color:var(--acc);margin-top:3px}
+.check small{display:block;color:var(--mut)}
+footer{background:var(--dark);color:rgba(255,255,255,.85);padding:48px 0 30px;font-size:.94rem}
+footer .logo{color:#fff}footer a{color:var(--acc2)}
+.concept{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.83rem;opacity:.75}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.stickybar a{flex:1;text-align:center;background:var(--acc);color:#fff;text-decoration:none;font-weight:800;padding:15px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.stickybar a.alt{background:var(--dark)}
+@media(min-width:760px){nav{display:flex}.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}.split{grid-template-columns:1.1fr .9fr}body{padding-bottom:0}.stickybar{display:none}.hero .wrap{padding:92px 20px 104px}}
+.hero{background:radial-gradient(circle at 85% 15%,#7a5518,#4a3312 65%)}h1{font-style:italic}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><a class="logo" href="#top">Bakkerij <span>Van Aeken</span></a><nav><a href="#assortiment">Assortiment</a><a href="#tool">Bestellijst</a><a href="#over">De bakkerij</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="hero"><div class="wrap"><span class="kicker">Bakkerij · Wakkerzeel</span><h1>Vers brood, <em>elke ochtend.</em></h1><p class="lead">In de Pastoriestraat in Wakkerzeel bakken ze brood en patisserie waar het dorp voor omrijdt. Groot assortiment, vriendelijke bediening en de geur van vers gebakken.</p><div class="ctas"><a class="btn" href="tel:+3216605671">Bel 016 60 56 71</a><a class="btn ghost" style="color:#fff;border-color:rgba(255,255,255,.5)" href="#assortiment">Bekijk het assortiment</a></div><div class="proof"><div><b>4,7 / 5</b> uit 50 beoordelingen</div><div><b>Vanaf 6:30</b> op weekdagen</div><div><b>Zondag</b> open tot 13u</div></div></div><svg class="art" viewBox="0 0 320 240" aria-hidden="true"><g><ellipse cx="175" cy="150" rx="105" ry="62" fill="#e9c46a"/><path d="M110 118 q22 -20 44 -4 M160 105 q22 -20 44 -4 M205 118 q20 -16 38 -2" fill="none" stroke="#a86a12" stroke-width="7" stroke-linecap="round"/><path d="M70 205 h220" stroke="#e9c46a" stroke-width="6" stroke-linecap="round"/></g></svg></div>
+<div class="strip" aria-hidden="true"><div>Vers brood &nbsp;✦&nbsp; Pistolets &nbsp;✦&nbsp; Koffiekoeken &nbsp;✦&nbsp; Patisserie &nbsp;✦&nbsp; Wakkerzeel &nbsp;✦&nbsp; Vers brood &nbsp;✦&nbsp; Pistolets &nbsp;✦&nbsp; Koffiekoeken &nbsp;✦&nbsp; Patisserie &nbsp;✦&nbsp; Wakkerzeel &nbsp;✦&nbsp; </div></div>
+<section id="assortiment" style=""><div class="wrap"><p class="sec-k">Assortiment</p><h2>Groot assortiment voor een klein dorp</h2><p class="sub">Zo vat een klant het samen, en andere reviews bevestigen: veel soorten brood, lekkere koeken en patisserie, met vriendelijke bediening. Het dagelijkse aanbod wisselt, dus dit is een richting, geen vaste kaart.</p><div class="tabs" role="tablist"><button class="tab on" data-p="brood">Brood</button><button class="tab" data-p="koeken">Koffiekoeken en zoet</button><button class="tab" data-p="extra">Erbij</button></div><div class="panel on" id="brood"><div class="menurow"><div><b>Dagelijks brood</b><p>Vers gebakken brood in meerdere soorten, volgens klanten een ruime keuze.</p></div><div class="price">prijs in de winkel</div></div><div class="menurow"><div><b>Speciaal brood</b><p>Broden met granen en zaden, aanbod te bevestigen in de winkel.</p></div><div class="price">prijs in de winkel</div></div><div class="menurow"><div><b>VollerKoren brood</b><p>Bakkerij Van Aeken staat vermeld als verkooppunt van VollerKoren brood.</p></div><div class="price">prijs in de winkel</div></div><div class="menurow"><div><b>Pistolets</b><p>Voor het ontbijt of de lunch, vers in de ochtend.</p></div><div class="price">prijs in de winkel</div></div></div><div class="panel" id="koeken"><div class="menurow"><div><b>Koffiekoeken</b><p>Altijd lekker vers volgens klanten, keuze wisselt per dag.</p></div><div class="price">prijs in de winkel</div></div><div class="menurow"><div><b>Koeken</b><p>Lekkere koeken om mee te nemen voor bij de koffie.</p></div><div class="price">prijs in de winkel</div></div><div class="menurow"><div><b>Patisserie</b><p>Ruime keuze aan zeer lekkere patisserie volgens reviews.</p></div><div class="price">prijs in de winkel</div></div></div><div class="panel" id="extra"><div class="menurow"><div><b>Hartig en zoet beleg</b><p>Klanten vermelden ook beleg in het aanbod, te bevestigen.</p></div><div class="price">prijs in de winkel</div></div><div class="menurow"><div><b>Bestellingen voor feesten</b><p>Vraag tijdig naar taarten of grotere bestellingen voor een feest of feestdag.</p></div><div class="price">op aanvraag</div></div></div></div></section><section id="tool" style=""><div class="wrap"><p class="sec-k">Weekend bestelling</p><h2>Zet je bestelling klaar</h2><p class="sub">Voor het weekend is vooraf bestellen slim, dan ligt alles klaar en vis je niet achter het net. Vink aan wat je wil, je krijgt een lijstje om door te geven aan de bakkerij. Dit is geen online bestelling, bevestig altijd telefonisch.</p><div class="tool"><h2>Bestellijst samenstellen</h2><p class="sub">Concepttool. Bevestig je bestelling via 016 60 56 71.</p><label>Voor wanneer?</label><div class="chips" id="wanneer"><button class="chip on">Zaterdag</button><button class="chip">Zondag</button><button class="chip">Feestdag</button></div><label>Wat wil je?</label><div class="chips" id="wat" data-multi="1"><button class="chip on">Brood</button><button class="chip on">Pistolets</button><button class="chip">Koffiekoeken</button><button class="chip">Taart of patisserie</button><button class="chip">Koeken</button></div><label>Aantal personen</label><select id="personen"><option>2 personen</option><option selected>4 personen</option><option>6 personen</option><option>Grote groep</option></select><label>Naam voor de bestelling</label><input id="naam" placeholder="Je naam"><div class="out" id="out"></div><p style="margin-top:18px"><a class="btn light" href="tel:+3216605671">Bel 016 60 56 71</a></p></div></div></section><section id="over" style=""><div class="wrap"><p class="sec-k">De bakkerij</p><h2>Ambachtelijk brood in Wakkerzeel</h2><p class="sub">Bakkerij Van Aeken aan de Pastoriestraat is zo een dorpsbakker waar de geur je al aan de deur tegemoetkomt. Ambachtelijke vervaardiging van brood en vers banketbakkerswerk, met een assortiment dat klanten verrassend groot noemen voor een kleine bakker in een klein dorp.</p><div class="grid c3"><article class="card"><div class="ic">🍞</div><span class="tag">Vers</span><h3>Elke ochtend gebakken</h3><p>Open vanaf 6:30 op weekdagen volgens bronnen, zodat je brood vers op tafel komt.</p></article><article class="card"><div class="ic">🥐</div><span class="tag">Keuze</span><h3>Brood, koeken, patisserie</h3><p>Van pistolets tot patisserie, de keuze is ruimer dan je verwacht.</p></article><article class="card"><div class="ic">😊</div><span class="tag">Bediening</span><h3>Vriendelijk en vlot</h3><p>Super vriendelijke bediening is het meest terugkerende compliment.</p></article></div></div></section><section id="reviews" style=""><div class="wrap"><p class="sec-k">Klanten</p><h2>Wat klanten waarderen</h2><div class="split"><div><p class="stars">★★★★★</p><p class="bigquote">“Groot assortiment voor een kleine bakker in een klein dorp.”</p><p style="margin-top:14px;color:var(--mut)">Gemiddeld 4,7 op 5 uit 50 beoordelingen online. Samenvatting van terugkerende thema in reviews, geen letterlijke citaten.</p></div><div><div class="grid c1"><article class="card"><div class="ic">🍞</div><h3>Heerlijke broden</h3><p>Diverse heerlijke broden en ruime keuze aan patisserie volgens klanten.</p></article><article class="card"><div class="ic">🥐</div><h3>Altijd vers</h3><p>Veel keuze en altijd lekker vers, van brood tot koffiekoeken.</p></article><article class="card"><div class="ic">🤝</div><h3>Fijne service</h3><p>Vlotte en vriendelijke bediening wordt vaak genoemd.</p></article></div></div></div></div></section><section id="faq" style=""><div class="wrap"><p class="sec-k">Vragen</p><h2>Voor je langskomt</h2><details><summary>Wanneer is de bakkerij open?</summary><p>De meeste bronnen vermelden dinsdag, donderdag en vrijdag van 6:30 tot 14:00, zaterdag van 7:00 tot 14:00 en zondag van 7:00 tot 13:00. Maandag en woensdag gesloten. Een bron vermeldt donderdag als gesloten, dus bevestig dat als je op donderdag komt.</p></details><details><summary>Kan ik bestellen voor het weekend of een feestdag?</summary><p>Dat is te bevestigen bij de bakkerij. Bel vooraf naar 016 60 56 71, zeker rond feestdagen wanneer het druk is.</p></details><details><summary>Verkopen jullie ook beleg?</summary><p>Klanten vermelden hartig en zoet beleg in het aanbod. Het actuele aanbod zie je in de winkel.</p></details><details><summary>Kan ik met de kaart betalen?</summary><p>Online bronnen vermelden debetkaart en NFC. Neem voor de zekerheid ook contant geld mee.</p></details></div></section><section id="contact" style=""><div class="wrap"><p class="sec-k">Praktisch</p><h2>Openingsuren en contact</h2><div class="split"><div><table class="hours"><tr data-day="maandag"><td>Maandag</td><td class="closed">Gesloten</td></tr><tr data-day="dinsdag"><td>Dinsdag</td><td>6:30 tot 14:00</td></tr><tr data-day="woensdag"><td>Woensdag</td><td class="closed">Gesloten</td></tr><tr data-day="donderdag"><td>Donderdag</td><td>6:30 tot 14:00, te bevestigen</td></tr><tr data-day="vrijdag"><td>Vrijdag</td><td>6:30 tot 14:00</td></tr><tr data-day="zaterdag"><td>Zaterdag</td><td>7:00 tot 14:00</td></tr><tr data-day="zondag"><td>Zondag</td><td>7:00 tot 13:00</td></tr></table><p style="margin-top:14px;color:var(--mut);font-size:.92rem">Let op: een bron vermeldt donderdag als gesloten en andere bronnen als open. Bevestig de donderdaguren telefonisch.</p></div><div class="card"><span class="tag">Wakkerzeel</span><h3>Bakkerij Van Aeken</h3><p>Pastoriestraat 46<br>3150 Wakkerzeel (Haacht)</p><p style="margin:14px 0"><a class="btn" href="tel:+3216605671">Bel 016 60 56 71</a></p><p style="color:var(--mut)">Kom vroeg voor de ruimste keuze, zeker op zondag.</p></div></div></div></section>
+<section><div class="wrap"><p class="sec-k">Bakkerijgewoontes</p><h2>Zo mis je nooit je favoriete brood</h2><p class="sub">Een dorpsbakkerij werkt met dagverse aantallen. Wie vroeg komt of bestelt, heeft de meeste keuze.</p><div class="grid c3" style="margin-bottom:28px"><article class="card"><div class="ic">🌅</div><h3>Kom vroeg</h3><p>In de ochtend is de keuze het grootst. Tegen sluitingstijd kan je favoriete brood op zijn.</p></article><article class="card"><div class="ic">📞</div><h3>Bestel voor het weekend</h3><p>Bel je bestelling vooraf door, zeker voor taarten en grotere aantallen rond feestdagen.</p></article><article class="card"><div class="ic">🥖</div><h3>Probeer eens iets nieuws</h3><p>Met zoveel soorten brood en patisserie is er altijd iets dat je nog niet geproefd hebt.</p></article></div><div class="split"><div><label class="check"><input type="checkbox"><span><b>Bestellijst gemaakt</b><small>Gebruik de tool hierboven voor het weekend.</small></span></label><label class="check"><input type="checkbox"><span><b>Afhaaluur afgesproken</b><small>Bevestig telefonisch wanneer je langskomt.</small></span></label><label class="check"><input type="checkbox"><span><b>Dag gecheckt</b><small>Maandag en woensdag gesloten volgens bronnen, donderdag te bevestigen.</small></span></label><label class="check"><input type="checkbox"><span><b>Tas meegebracht</b><small>Handig voor brood en koeken samen.</small></span></label></div><div class="note"><b>Voor de echte site:</b> het assortiment met foto’s, correcte openingsuren en een manier om weekendbestellingen door te geven. Nu bestaat de bakkerij online enkel op openingsurenpagina’s, terwijl klanten met 4,7 op 5 duidelijk fan zijn.</div></div></div></section><section style="padding-top:0"><div class="wrap"><div class="split"><div><p class="sec-k">In Wakkerzeel</p><h2>De bakker van het dorp</h2><p class="sub">Aan de Pastoriestraat, vlak bij de school en het hart van Wakkerzeel. Zo een bakkerij waar de ochtend begint met de geur van vers brood en een vriendelijke goeiemorgen.</p><p style="color:var(--mut);max-width:62ch">Deze conceptpagina toont hoe een eigen website eruit kan zien: duidelijk op gsm, met de belangrijkste info bovenaan, een belknop binnen handbereik en eerlijke vermeldingen waar gegevens nog te bevestigen zijn. Geen verzonnen prijzen, geen neppe online bestellingen, wel een etalage die past bij de zaak en de buurt.</p></div><div class="card"><span class="tag">Concept</span><h3>Wat deze pagina bewust niet doet</h3><p>Ze verzint geen prijzen, stock of beschikbaarheid. Ze neemt geen teksten of foto’s over van andere sites. En ze belooft geen online bestellen of reserveren zolang de zaak dat zelf niet aanbiedt. Alles wat onzeker is, staat als te bevestigen vermeld, zodat de eigenaar het in een gesprek kan rechtzetten en aanvullen met echte foto’s en actuele gegevens.</p></div></div></div></section></main>
+<footer><div class="wrap"><a class="logo" href="#top">Bakkerij Van Aeken</a><p style="margin-top:12px">Pastoriestraat 46, 3150 Wakkerzeel (Haacht)<br>Telefoon: <a href="tel:+3216605671">016 60 56 71</a></p><p class="concept">Conceptwebsite als voorbeeld. Dit is niet de officiele website van deze zaak. Uren, prijzen en aanbod zijn te bevestigen bij de zaak zelf voor je langskomt of bestelt.</p></div></footer>
+<div class="stickybar"><a class="" href="tel:+3216605671">Bel de bakkerij</a><a class="alt" href="#assortiment">Assortiment</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var scope=t.parentElement;scope.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(g){g.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){if(g.dataset.multi){c.classList.toggle('on')}else{g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on')}if(window.onTool)window.onTool();});});});
+document.querySelectorAll('.tool select,.tool input,.tool textarea').forEach(function(el){el.addEventListener('input',function(){if(window.onTool)window.onTool()});el.addEventListener('change',function(){if(window.onTool)window.onTool()});});
+var days=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+var today=days[new Date().getDay()];
+document.querySelectorAll('.hours tr').forEach(function(r){if(r.dataset.day===today)r.classList.add('today')});
+function chipVal(id){var e=document.querySelector('#'+id+' .chip.on');return e?e.textContent.trim():''}
+function chipVals(id){return Array.from(document.querySelectorAll('#'+id+' .chip.on')).map(function(e){return e.textContent.trim()})}
+function val(id){var e=document.getElementById(id);return e?e.value:''}
+function setOut(t){var o=document.getElementById('out');if(o)o.textContent=t}
+window.onTool=function(){var w=chipVal('wanneer'),wat=chipVals('wat'),p=val('personen'),n=val('naam');
+ setOut('Bestellijst voor '+w.toLowerCase()+' ('+p+')'+(n?', op naam van '+n:'')+':\n'+(wat.length?wat.map(function(x){return '- '+x}).join('\n'):'- Nog niets gekozen')+'\nBel 016 60 56 71 om aantallen en afhaaluur te bevestigen.');};
+if(window.onTool)window.onTool();
+</script>
+</body>
+</html>

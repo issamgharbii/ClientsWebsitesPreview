@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green &amp; Flowers Wijgmaal, bloemen, planten en vers van het veld</title>
+<meta name="description" content="Bloemist en seizoenswinkel in Wijgmaal met boeketten, planten, decoratie, workshops en vers gekweekte groenten en fruit.">
+<style>:root{--bg:#fbf7ee;--alt:#f1ead9;--card:#ffffff;--ink:#2e3a26;--muted:#5d6b52;--line:#e3d9c3;--accent:#d96f4e;--accent2:#f2b04e;--accentdark:#4a6b3a;--onaccent:#fff;--soft:#e8efdc;--headbg:#33452a;--headink:#fbf7ee;--herobg:linear-gradient(135deg,#33452a,#4a6b3a 60%,#7d9b6a);--heroink:#fbf7ee;--radius:26px;--font:Georgia,'Times New Roman',serif;--display:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headink);backdrop-filter:blur(8px);border-bottom:3px solid var(--accent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.nav nav{display:none;gap:22px;font-size:.95rem}
+.nav nav a{text-decoration:none;opacity:.9}.nav nav a:hover{opacity:1;color:var(--accent2)}
+.callbtn{background:var(--accent);color:var(--onaccent);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.callbtn:hover{filter:brightness(1.08)}
+@media(min-width:820px){.nav nav{display:flex}}
+.hero{position:relative;overflow:hidden;background:var(--herobg);color:var(--heroink)}
+.hero .wrap{padding:56px 20px 64px;display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding:84px 20px 96px}}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.75rem;font-weight:800;color:var(--accent2);margin-bottom:14px}
+h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;margin-bottom:18px}
+h1 em{color:var(--accent2);font-style:var(--emstyle,italic)}
+.lead{font-size:1.13rem;opacity:.92;max-width:34em;margin-bottom:26px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--accent)}
+.btn.solid{background:var(--accent);color:var(--onaccent)}
+.btn.ghost{color:var(--heroink);border-color:currentColor;background:transparent}
+.btn:hover{transform:translateY(-1px)}
+.proof{display:flex;flex-wrap:wrap;gap:10px}
+.proof span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:600}
+.heroart{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+section{padding:62px 0}
+section.alt{background:var(--alt)}
+h2{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--muted);max-width:44em;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card h3{font-family:var(--display);font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+.icon{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.tag{display:inline-block;background:var(--soft);color:var(--accentdark);font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.tabs button{font:inherit;font-weight:700;padding:10px 19px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.panel{display:none}.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-family:var(--display)}
+tr.today td{background:var(--soft);font-weight:800}
+tr:last-child td{border-bottom:none}
+.note{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;font-size:.95rem;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.faq p{color:var(--muted);margin-top:10px}
+.tool{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:28px}
+.tool label{font-weight:700;display:block;margin:16px 0 7px}
+.tool select,.tool input[type=number],.tool input[type=text]{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.tool input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{font:inherit;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.chips button.on{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.result{margin-top:22px;background:var(--soft);border-radius:14px;padding:20px;font-size:1.02rem}
+.result strong{font-family:var(--display)}
+.steps{display:grid;gap:16px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step b.num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--onaccent);font-family:var(--display);margin-bottom:14px}
+.quote{font-size:1.05rem}
+.stars{color:var(--accent);letter-spacing:.15em;font-size:1.05rem;margin-bottom:10px}
+.contactgrid{display:grid;gap:18px}
+@media(min-width:820px){.contactgrid{grid-template-columns:1fr 1fr}}
+.bigphone{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;text-decoration:none;color:var(--accentdark)}
+footer{background:var(--headbg);color:var(--headink);padding:44px 0 110px;font-size:.93rem}
+footer .wrap{display:grid;gap:14px}
+footer a{color:var(--accent2)}
+.concept{opacity:.75;font-size:.85rem;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--headbg);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.stickybar a{text-align:center;text-decoration:none;font-weight:800;padding:13px 8px;border-radius:12px}
+.stickybar a:first-child{background:var(--accent);color:var(--onaccent)}
+.stickybar a:last-child{color:var(--headink)}
+@media(min-width:820px){.stickybar{display:none}footer{padding-bottom:44px}}
+.checklist{list-style:none}
+.checklist li{padding:9px 0 9px 34px;position:relative;border-bottom:1px dashed var(--line)}
+.checklist li:before{content:"✓";position:absolute;left:2px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--accentdark);display:grid;place-items:center;font-size:.8rem;font-weight:900}
+.heroart{border-radius:180px 180px 26px 26px}.card{border-radius:26px}</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#top">Green &amp; Flowers<small>Wijgmaal · bloemen en vers</small></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#seizoen">Seizoen</a><a href="#boeket">Boeketwens</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32471513410">Bel 0471 51 34 10</a>
+</div></header>
+<main id="top">
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Bloemen, planten en vers van het veld · Wijgmaal</p>
+<h1>Een boeket dat ruikt naar <em>het seizoen</em>, niet naar de fabriek.</h1>
+<p class="lead">Bij Green &amp; Flowers in Wijgmaal vind je boeketten, planten, decoratie en vers gekweekte groenten en fruit. Seizoensgebonden open, bestellingen afhalen kan elke dag op afspraak.</p>
+<div class="btnrow"><a class="btn solid" href="tel:+32471513410">Bel 0471 51 34 10</a><a class="btn ghost" href="#seizoen">Bekijk het seizoen</a></div>
+<div class="proof"><span>★ 4,4 op 5 in online vermeldingen</span><span>Afhaling elke dag op afspraak</span><span>Ook workshops</span></div>
+</div>
+<div class="heroart"><svg viewBox="0 0 520 460" role="img" aria-label="Illustratie van bloemen in een vaas">
+<rect width="520" height="460" fill="#f3ead8"/>
+<circle cx="260" cy="180" r="150" fill="#dfe8cf"/>
+<g stroke="#4a6b3a" stroke-width="7" stroke-linecap="round">
+<path d="M260 330 L200 190"/><path d="M260 330 L260 160"/><path d="M260 330 L325 195"/><path d="M260 330 L160 250"/><path d="M260 330 L365 255"/>
+</g>
+<g>
+<circle cx="200" cy="170" r="42" fill="#d96f4e"/><circle cx="200" cy="170" r="17" fill="#f6c453"/>
+<circle cx="262" cy="138" r="48" fill="#e58aa5"/><circle cx="262" cy="138" r="19" fill="#fdf3d8"/>
+<circle cx="328" cy="178" r="40" fill="#f2b04e"/><circle cx="328" cy="178" r="16" fill="#8a4b2a"/>
+<circle cx="152" cy="238" r="30" fill="#f6e3ec"/><circle cx="152" cy="238" r="12" fill="#d96f4e"/>
+<circle cx="372" cy="242" r="30" fill="#b7c99a"/><circle cx="372" cy="242" r="12" fill="#4a6b3a"/>
+</g>
+<path d="M205 320 h110 l-14 118 a14 14 0 0 1 -14 12 h-54 a14 14 0 0 1 -14 -12 z" fill="#7d9b6a"/>
+<path d="M205 320 h110 l-3 26 h-104 z" fill="#4a6b3a"/>
+<ellipse cx="260" cy="448" rx="150" ry="8" fill="#e2d5b8"/>
+</svg></div>
+</div></section>
+
+
+<section id="aanbod"><div class="wrap">
+<h2>Wat je hier vindt</h2>
+<p class="sub">Geen anonieme bloemenautomaat, maar een kleine seizoenszaak waar bloemen, planten en streekproducten naast elkaar staan. Het aanbod wisselt mee met wat er groeit en bloeit.</p>
+<div class="grid c3">
+<div class="card"><div class="icon">💐</div><h3>Boeketten en bloemstukken</h3><p>Voor een verjaardag, een bedankje, een huwelijk of een afscheid. Rond Allerheiligen maakt de zaak ook bloemstukjes op bestelling, met oog voor kwaliteit en duurzaamheid.</p></div>
+<div class="card"><div class="icon">🪴</div><h3>Planten en decoratie</h3><p>Planten voor binnen en buiten, aangevuld met decoratie om je huis of terras af te werken. Vraag gerust wat er dat seizoen het mooist staat.</p></div>
+<div class="card"><div class="icon">🥕</div><h3>Groenten, fruit en streek</h3><p>Vers gekweekte groenten en fruit en streekproducten. Wat er precies ligt, hangt af van het seizoen en de oogst van dat moment.</p></div>
+<div class="card"><div class="icon">✂️</div><h3>Workshops</h3><p>Zelf aan de slag met bloemen? De zaak organiseert workshops. Data en thema's worden via Facebook en de webshop aangekondigd, te bevestigen bij de zaak.</p></div>
+<div class="card"><div class="icon">📦</div><h3>Bestellen en afhalen</h3><p>Bestellen kan via de bestaande webshop of met een berichtje of telefoontje. Afhaling van bestellingen kan volgens de zaak elke dag, ook buiten de vaste openingsuren.</p></div>
+<div class="card"><div class="icon">🚚</div><h3>Levering aan huis</h3><p>Voor bloemstukken werd levering aan huis aangeboden in de omgeving. Of dat voor jouw adres en datum kan, bevestig je best even telefonisch.</p></div>
+</div>
+<div class="note"><strong>Let op, twee adressen.</strong> De winkel in Wijgmaal ligt aan de Wakkerzeelsebaan 186. Bestellingen afhalen gebeurde volgens recente berichten ook op de hoofdzetel in Wezemaal, Steenweg op Nieuwrode 178. Vraag bij je bestelling altijd even waar je bestelling klaarstaat.</div>
+</div></section>
+
+<section class="alt" id="seizoen"><div class="wrap">
+<h2>Het jaar rond bij Green &amp; Flowers</h2>
+<p class="sub">Deze zaak werkt met seizoenen. Soms is de winkel fysiek open, soms enkel op afspraak en online. Klik door de seizoenen om te zien waar je aan moet denken. Concrete data en uren zijn altijd te bevestigen.</p>
+<div data-tabs>
+<div class="tabs"><button class="on">Lente</button><button>Zomer</button><button>Herfst</button><button>Winter</button></div>
+<div class="panel on"><div class="grid c2"><div class="card"><h3>🌷 Lente</h3><p>De eerste seizoensbloemen, jonge planten en frisse kleuren voor Pasen en Moederdag. Ideaal moment om een boeket op maat te laten samenstellen met wat net in bloei staat.</p></div><div class="card"><h3>Tip</h3><p>Bestel voor drukke dagen zoals Moederdag enkele dagen vooraf. Dan kan de zaak je kleuren en budget rustig inplannen.</p></div></div></div>
+<div class="panel"><div class="grid c2"><div class="card"><h3>🌻 Zomer</h3><p>Volle boeketten, tuinplanten en verse groenten en fruit van het veld. In juni en juli was de winkel niet elke week fysiek open, wel op afspraak en online, met wekelijkse deals via Facebook.</p></div><div class="card"><h3>Tip</h3><p>Zie je iets moois op Facebook? Bel dezelfde dag. Vandaag besteld was in die periode vaak morgen geleverd of afhaalbaar, te bevestigen.</p></div></div></div>
+<div class="panel"><div class="grid c2"><div class="card"><h3>🍂 Herfst</h3><p>Warme tinten, droogbloemen en bloemstukjes voor Allerheiligen. Vanaf eind september gaat er volgens de zaak opnieuw een seizoen open in Wijgmaal.</p></div><div class="card"><h3>Tip</h3><p>Voor Allerheiligen bestel je best tijdig via de webshop of een berichtje, zodat je stuk klaarstaat voor afhaling of levering.</p></div></div></div>
+<div class="panel"><div class="grid c2"><div class="card"><h3>❄️ Winter</h3><p>Kerststukken, winterse decoratie en planten die tegen een stootje kunnen. De fysieke openingsuren kunnen in de winter beperkter zijn.</p></div><div class="card"><h3>Tip</h3><p>Wil je iets speciaals voor de feestdagen? Bel vooraf, dan hoor je meteen wat er mogelijk is en wanneer je kan afhalen.</p></div></div></div>
+</div>
+</div></section>
+
+<section id="boeket"><div class="wrap">
+<h2>Stel je boeketwens samen</h2>
+<p class="sub">Geen online bestelling, wel een handige voorbereiding. Kies je gelegenheid, formaat en kleuren en bel je wens door. Zo kan de zaak meteen zeggen wat er die week vers beschikbaar is.</p>
+<div class="tool">
+<label>Voor welke gelegenheid?</label>
+<div class="chips" id="occ"><button class="on">Verjaardag</button><button>Bedankt</button><button>Huwelijk</button><button>Afscheid</button><button>Allerheiligen</button><button>Zomaar</button></div>
+<label>Welk formaat?</label>
+<div class="chips" id="size"><button>Klein en fijn</button><button class="on">Middelgroot</button><button>Groots</button></div>
+<label>Welke kleuren spreken je aan? (meerdere mogelijk)</label>
+<div class="chips" id="col" data-multi="1"><button class="on">Zacht pastel</button><button>Warm oranje en rood</button><button>Wit en groen</button><button>Fel en vrolijk</button><button>Laat de bloemist kiezen</button></div>
+<div class="result" id="bouquetOut"></div>
+<p style="margin-top:18px"><a class="btn solid" href="tel:+32471513410">Bel je wens door: 0471 51 34 10</a></p>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Waarom klanten hier terugkomen</h2>
+<p class="sub">Online vermeldingen geven Green &amp; Flowers een score van 4,4 op 5. De thema's die terugkomen: vers en seizoensgebonden aanbod, persoonlijke service en de combinatie van bloemen met groenten, fruit en streekproducten op een plek.</p>
+<div class="grid c3">
+<div class="card"><div class="stars">★★★★☆</div><p class="quote">Bloemen, planten, decoratie en workshops onder een dak, met een goede service. Dat is hoe de zaak zichzelf voorstelt en dat herkennen klanten.</p></div>
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Bestellen kan ook als de winkel gesloten is. Afhaling van bestellingen kan elke dag op afspraak, handig als je werkuren niet meewerken.</p></div>
+<div class="card"><div class="stars">★★★★☆</div><p class="quote">Seizoenswerk betekent eerlijk advies: wat nu mooi staat, gaat mee. Wat niet in het seizoen past, wordt niet opgedrongen.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Veelgestelde vragen</h2>
+<p class="sub">De uren van een seizoenszaak bewegen mee met het jaar. Dit zijn de vragen die het vaakst terugkomen.</p>
+<div class="faq"><details><summary>Wanneer is de winkel in Wijgmaal open?</summary><p>Dat wisselt per seizoen. Online vermeldingen tonen onder meer donderdag en vrijdag van 12.00 tot 18.00 uur en zondag van 10.00 tot 14.00 uur, maar andere bronnen tonen andere uren en in de zomer was de winkel soms enkel op afspraak open. Bel of check Facebook voor de actuele uren van deze week.</p></details><details><summary>Kan ik bestellen als de winkel gesloten is?</summary><p>Ja, bestellen kan via de webshop of telefonisch. Afhaling van bestellingen kan volgens de zaak elke dag op afspraak.</p></details><details><summary>Waar haal ik mijn bestelling af?</summary><p>Dat kan in Wijgmaal aan de Wakkerzeelsebaan 186 zijn, of op de hoofdzetel in Wezemaal aan de Steenweg op Nieuwrode 178. Vraag het bij je bestelling, dan sta je zeker aan de juiste deur.</p></details><details><summary>Leveren jullie aan huis?</summary><p>Voor bloemstukken werd levering aan huis in de omgeving aangeboden. Of levering kan voor jouw adres en datum, bevestig je best telefonisch.</p></details><details><summary>Organiseren jullie workshops?</summary><p>Ja, workshops horen bij het aanbod. Data, thema's en inschrijvingen worden via Facebook en de webshop gedeeld, te bevestigen bij de zaak.</p></details></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow" style="color:var(--accentdark)">Meer over de zaak</p>
+<h2>Van veld tot vaas, met de seizoenen mee</h2>
+<p class="sub">Green &amp; Flowers is geen klassieke bloemenwinkel met vaste uren en een vast assortiment. Het is een seizoenszaak waar bloemen, planten, groenten en fruit elkaar afwisselen. Wie dat ritme kent, haalt er het meeste uit: bestel op tijd, vraag wat er vers is en laat je verrassen door wat het seizoen brengt.</p>
+<div class="grid c3"><div class="card"><div class="icon">🌱</div><h3>Vers gekweekt</h3><p>Groenten en fruit worden vers gekweekt aangeboden, naast bloemen en planten. Dat betekent dat het aanbod per week kan verschillen. Wat vandaag in de rekken ligt, hangt af van groei, weer en oogst. Vraag gerust wat er deze week op zijn best is, dat is precies waar een seizoenszaak in uitblinkt.</p></div><div class="card"><div class="icon">🎨</div><h3>Decoratie en sfeer</h3><p>Naast bloemen en planten vind je er decoratie om je interieur of terras af te werken. Denk aan stukken die passen bij het seizoen, van lenteachtige accenten tot warme herfsttinten en winterse decoratie rond de feestdagen.</p></div><div class="card"><div class="icon">🤲</div><h3>Workshops met je handen</h3><p>Zelf een bloemstuk maken onder begeleiding is een van de leukste manieren om de zaak te leren kennen. Workshops worden aangekondigd via Facebook en de webshop. Data, thema's, prijs en inschrijving zijn altijd te bevestigen bij de zaak.</p></div><div class="card"><div class="icon">📱</div><h3>Online en op afspraak</h3><p>Als de winkel fysiek gesloten is, blijft bestellen mogelijk via de webshop of telefonisch. Afhaling van bestellingen kan elke dag op afspraak. Zo hoef je nooit zonder bloemen te zitten omdat de openingsuren niet pasten.</p></div><div class="card"><div class="icon">🕯️</div><h3>Allerheiligen en afscheid</h3><p>Rond Allerheiligen maakt de zaak bloemstukjes op bestelling, met oog voor kwaliteit en duurzaamheid. Bestel tijdig via de webshop of een berichtje en kies voor afhaling of levering aan huis in de omgeving.</p></div><div class="card"><div class="icon">📍</div><h3>Twee afhaalpunten</h3><p>Wijgmaal aan de Wakkerzeelsebaan 186 is het gekende adres. Recente berichten vermelden ook afhaling op de hoofdzetel in Wezemaal, Steenweg op Nieuwrode 178. Vraag bij elke bestelling waar je stuk klaarstaat, dan vermijd je een nutteloze rit.</p></div></div>
+<h2 style="margin-top:52px;font-size:1.6rem">Seizoenskalender als concept</h2>
+<p class="sub">Een overzicht om je bezoek of bestelling voor te bereiden. Alles wat hier staat is een conceptvoorstel en wordt bevestigd door de zaak zelf voor het definitief op een echte website komt.</p>
+<table><tr><th>Onderwerp</th><th>Wat je kan verwachten</th><th>Te bevestigen</th></tr><tr><td><strong>Lente</strong></td><td>Eerste seizoensbloemen, jonge planten, Moederdag</td><td>Exacte openingsdata</td></tr><tr><td><strong>Zomer</strong></td><td>Volle boeketten, groenten en fruit, wekelijkse deals</td><td>Fysieke openingsuren per week</td></tr><tr><td><strong>Herfst</strong></td><td>Allerheiligenstukken, warme tinten, nieuw seizoen vanaf eind september</td><td>Besteldata Allerheiligen</td></tr><tr><td><strong>Winter</strong></td><td>Kerststukken en winterse decoratie</td><td>Feestdagenuren</td></tr><tr><td><strong>Hele jaar</strong></td><td>Bestellen via webshop of telefoon, afhaling op afspraak</td><td>Leveringsgebied en kosten</td></tr></table>
+<h2 style="margin-top:52px;font-size:1.6rem">Zo verloopt het</h2>
+<p class="sub">Stap voor stap, zodat je weet waar je aan toe bent van eerste telefoontje tot afhaling of afronding.</p>
+<div class="steps"><div class="step"><b class="num">1</b><h3>Bel of bestel online</h3><p>Geef je gelegenheid, kleuren en budget door, of bestel via de bestaande webshop.</p></div><div class="step"><b class="num">2</b><h3>Bevestiging</h3><p>De zaak bevestigt wat er vers beschikbaar is, de prijs en het afhaalpunt.</p></div><div class="step"><b class="num">3</b><h3>Afhalen of levering</h3><p>Haal af op afspraak in Wijgmaal of Wezemaal, of vraag naar levering aan huis.</p></div><div class="step"><b class="num">4</b><h3>Geniet ervan</h3><p>Zet je boeket in vers water, snij de stelen schuin af en ververs het water om de twee dagen.</p></div></div>
+<div class="note"><strong>Verzorgingstip.</strong> Bloemen blijven langer mooi als je de stelen schuin afsnijdt, bladeren onder de waterlijn verwijdert en de vaas wegzet van fruit en direct zonlicht. Vraag bij afhaling gerust naar voeding voor in het water.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Lokaal bloemen kopen in Wijgmaal en omgeving</h2>
+<p style="color:var(--muted);margin-bottom:16px;max-width:52em">Wie in Wijgmaal, Leuven, Herent of Rotselaar bloemen zoekt, heeft keuze genoeg aan grote ketens. Maar een boeket van een seizoenszaak smaakt anders: het is samengesteld met wat er die week bloeit, niet met wat er maanden in een koelcel lag. Bij Green &amp; Flowers koop je bovendien rechtstreeks bij de mensen die de bloemen, planten en groenten zelf in handen hebben gehad.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Dat seizoensritme vraagt wel een kleine aanpassing van de klant. De winkel is niet elke dag fysiek open en het aanbod wisselt. Daar staat tegenover dat bestellen altijd kan, afhaling elke dag op afspraak mogelijk is en je advies krijgt van iemand die de bloemen kent. Voor Allerheiligen, Moederdag en de feestdagen bestel je best tijdig, want dan is de vraag het grootst.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Ook voor workshops en decoratie is de zaak een adres in de streek. En wie naast bloemen ook verse groenten, fruit en streekproducten meeneemt, doet in een rit alles tegelijk. Dat is het voordeel van een zaak die bloemist en boerderijwinkel in een is.</p>
+<div class="card" style="text-align:center;padding:36px 26px;margin:30px 0">
+<p style="font-family:var(--display);font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35">"Bloemen, planten en vers van het veld. Bestel vandaag, haal af op afspraak, geniet morgen."</p>
+</div>
+<h2 style="font-size:1.6rem">Nog vragen?</h2>
+<p class="sub">Extra antwoorden op vragen die klanten vaak stellen. Staat je vraag er niet bij, bel de zaak gerust even.</p>
+<div class="faq"><details><summary>Kan ik een boeket laten bezorgen bij iemand anders?</summary><p>Levering aan huis werd aangeboden voor bloemstukken in de omgeving. Of bezorging bij een derde adres kan en wat dat kost, bevestig je best telefonisch bij je bestelling.</p></details><details><summary>Verkopen jullie ook droogbloemen?</summary><p>Dat is online niet bevestigd. In de herfst past droogbloemen perfect bij het seizoen, dus vraag het gerust in de winkel of aan de telefoon.</p></details><details><summary>Kan ik met de kaart betalen?</summary><p>De webshop werkt via SumUp, wat kaartbetalingen online mogelijk maakt. Of je in de winkel met de kaart kan betalen, vraag je best vooraf na.</p></details></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Contact en openingsuren</h2>
+<p class="sub">Kom langs, bel even vooraf of stuur je vraag door. Zo weet je zeker dat je niet voor een gesloten deur staat.</p>
+<div class="contactgrid">
+<div class="card"><span class="tag">Adres</span><h3>Green &amp; Flowers</h3>
+<p>Wakkerzeelsebaan 186, 3018 Wijgmaal</p>
+<p style="margin-top:16px"><a class="bigphone" href="tel:+32471513410">0471 51 34 10</a></p>
+<p style="margin-top:10px;color:var(--muted)">Tweede afhaalpunt volgens recente berichten: Steenweg op Nieuwrode 178, 3111 Wezemaal. Te bevestigen bij bestelling.</p>
+<p style="margin-top:16px"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Wakkerzeelsebaan+186+3018+Wijgmaal" target="_blank" rel="noopener">Route plannen</a></p>
+</div>
+<div><table><tr><th>Dag</th><th>Openingsuren</th></tr><tr data-day="0"><td>Maandag</td><td>Gesloten of op afspraak</td></tr><tr data-day="1"><td>Dinsdag</td><td>Gesloten of op afspraak</td></tr><tr data-day="2"><td>Woensdag</td><td>Gesloten of op afspraak</td></tr><tr data-day="3"><td>Donderdag</td><td>12.00 tot 18.00 uur</td></tr><tr data-day="4"><td>Vrijdag</td><td>12.00 tot 18.00 uur</td></tr><tr data-day="5"><td>Zaterdag</td><td>Te bevestigen</td></tr><tr data-day="6"><td>Zondag</td><td>10.00 tot 14.00 uur</td></tr></table><div class="note"><strong>Uren te bevestigen.</strong> De openingsuren verschillen per seizoen en online bronnen spreken elkaar tegen. Bovenstaande uren komen uit online vermeldingen. Bel vooraf of check de Facebookpagina voor de uren van deze week. Afhaling van bestellingen kan elke dag op afspraak.</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><strong>Green &amp; Flowers</strong> · Wijgmaal · bloemen en vers</div>
+<div>Telefoon: <a href="tel:+32471513410">0471 51 34 10</a></div>
+<p class="concept">Conceptwebsite, gemaakt als voorbeeld. Dit is niet de officiële website van Green &amp; Flowers. Openingsuren, prijzen en aanbod op deze pagina zijn te bevestigen bij de zaak zelf.</p>
+</div></footer>
+<div class="stickybar"><a href="tel:+32471513410">Bel nu</a><a href="#contact">Adres en uren</a></div>
+<script>
+document.querySelectorAll('[data-tabs]').forEach(function(g){
+ var btns=g.querySelectorAll('.tabs button'),panels=g.querySelectorAll('.panel');
+ btns.forEach(function(b,i){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on')});panels.forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');panels[i].classList.add('on');});});
+});
+var day=(new Date().getDay()+6)%7;
+document.querySelectorAll('tr[data-day]').forEach(function(r){if(+r.dataset.day===day)r.classList.add('today')});
+document.querySelectorAll('.chips').forEach(function(g){
+ g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  if(g.dataset.multi){b.classList.toggle('on')}else{g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
+  g.dispatchEvent(new Event('change',{bubbles:true}));});});
+});
+
+function pick(id){var b=document.querySelector('#'+id+' button.on');return b?b.textContent:''}
+function picks(id){return Array.from(document.querySelectorAll('#'+id+' button.on')).map(function(b){return b.textContent}).join(', ')||'geen voorkeur'}
+function upd(){document.getElementById('bouquetOut').innerHTML='<strong>Je wens:</strong> een '+pick('size').toLowerCase()+' boeket voor: '+pick('occ').toLowerCase()+'. Kleuren: '+picks('col').toLowerCase()+'. Bel dit door en vraag wat er deze week vers in bloei staat. Prijs en beschikbaarheid bevestigt de zaak zelf.'}
+['occ','size','col'].forEach(function(id){document.getElementById(id).addEventListener('change',upd)});upd();
+</script>
+</body>
+</html>

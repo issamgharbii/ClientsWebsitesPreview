@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garage Peeters C. Kampenhout, onderhoud en herstellingen</title>
+<meta name="description" content="Onafhankelijke garage in Kampenhout voor onderhoud, herstellingen, banden, airco en tweedehandswagens. Laureaat Vriendelijkste Handelaar.">
+<style>:root{--bg:#f4f6f8;--alt:#e8edf2;--card:#ffffff;--ink:#16222e;--muted:#54657a;--line:#d3dde6;--accent:#e8762d;--accent2:#ffb27a;--accentdark:#b8551a;--onaccent:#fff;--soft:#fdeadd;--headbg:#16222e;--headink:#f4f6f8;--herobg:linear-gradient(125deg,#16222e 55%,#27435c);--heroink:#f4f6f8;--radius:16px;--font:'Segoe UI',system-ui,sans-serif;--display:'Segoe UI',system-ui,sans-serif;--emstyle:normal}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.65;font-size:17px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headink);backdrop-filter:blur(8px);border-bottom:3px solid var(--accent)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 20px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo small{display:block;font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.nav nav{display:none;gap:22px;font-size:.95rem}
+.nav nav a{text-decoration:none;opacity:.9}.nav nav a:hover{opacity:1;color:var(--accent2)}
+.callbtn{background:var(--accent);color:var(--onaccent);padding:10px 18px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.callbtn:hover{filter:brightness(1.08)}
+@media(min-width:820px){.nav nav{display:flex}}
+.hero{position:relative;overflow:hidden;background:var(--herobg);color:var(--heroink)}
+.hero .wrap{padding:56px 20px 64px;display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding:84px 20px 96px}}
+.eyebrow{text-transform:uppercase;letter-spacing:.24em;font-size:.75rem;font-weight:800;color:var(--accent2);margin-bottom:14px}
+h1{font-family:var(--display);font-size:clamp(2.2rem,6vw,3.9rem);line-height:1.08;margin-bottom:18px}
+h1 em{color:var(--accent2);font-style:var(--emstyle,italic)}
+.lead{font-size:1.13rem;opacity:.92;max-width:34em;margin-bottom:26px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;border:2px solid var(--accent)}
+.btn.solid{background:var(--accent);color:var(--onaccent)}
+.btn.ghost{color:var(--heroink);border-color:currentColor;background:transparent}
+.btn:hover{transform:translateY(-1px)}
+.proof{display:flex;flex-wrap:wrap;gap:10px}
+.proof span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px;font-size:.9rem;font-weight:600}
+.heroart{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+section{padding:62px 0}
+section.alt{background:var(--alt)}
+h2{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin-bottom:12px}
+.sub{color:var(--muted);max-width:44em;margin-bottom:34px}
+.grid{display:grid;gap:18px}
+@media(min-width:700px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.card h3{font-family:var(--display);font-size:1.22rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.98rem}
+.icon{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:16px}
+.tag{display:inline-block;background:var(--soft);color:var(--accentdark);font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 11px;border-radius:999px;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.tabs button{font:inherit;font-weight:700;padding:10px 19px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.panel{display:none}.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--soft);font-family:var(--display)}
+tr.today td{background:var(--soft);font-weight:800}
+tr:last-child td{border-bottom:none}
+.note{background:var(--soft);border-left:5px solid var(--accent);border-radius:12px;padding:16px 20px;font-size:.95rem;margin-top:20px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+.faq summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.faq p{color:var(--muted);margin-top:10px}
+.tool{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:28px}
+.tool label{font-weight:700;display:block;margin:16px 0 7px}
+.tool select,.tool input[type=number],.tool input[type=text]{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.tool input[type=range]{width:100%;accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chips button{font:inherit;padding:9px 16px;border-radius:999px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-weight:600}
+.chips button.on{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.result{margin-top:22px;background:var(--soft);border-radius:14px;padding:20px;font-size:1.02rem}
+.result strong{font-family:var(--display)}
+.steps{display:grid;gap:16px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.step b.num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);color:var(--onaccent);font-family:var(--display);margin-bottom:14px}
+.quote{font-size:1.05rem}
+.stars{color:var(--accent);letter-spacing:.15em;font-size:1.05rem;margin-bottom:10px}
+.contactgrid{display:grid;gap:18px}
+@media(min-width:820px){.contactgrid{grid-template-columns:1fr 1fr}}
+.bigphone{font-family:var(--display);font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;text-decoration:none;color:var(--accentdark)}
+footer{background:var(--headbg);color:var(--headink);padding:44px 0 110px;font-size:.93rem}
+footer .wrap{display:grid;gap:14px}
+footer a{color:var(--accent2)}
+.concept{opacity:.75;font-size:.85rem;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--headbg);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.stickybar a{text-align:center;text-decoration:none;font-weight:800;padding:13px 8px;border-radius:12px}
+.stickybar a:first-child{background:var(--accent);color:var(--onaccent)}
+.stickybar a:last-child{color:var(--headink)}
+@media(min-width:820px){.stickybar{display:none}footer{padding-bottom:44px}}
+.checklist{list-style:none}
+.checklist li{padding:9px 0 9px 34px;position:relative;border-bottom:1px dashed var(--line)}
+.checklist li:before{content:"✓";position:absolute;left:2px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--accentdark);display:grid;place-items:center;font-size:.8rem;font-weight:900}
+h1{letter-spacing:-.02em}.logo{text-transform:uppercase;letter-spacing:.04em}</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#top">Garage Peeters C.<small>Kampenhout · garage</small></a>
+<nav><a href="#diensten">Diensten</a><a href="#check">Onderhoudscheck</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32486070735">Bel 0486 07 07 35</a>
+</div></header>
+<main id="top">
+
+<section class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Onafhankelijke garage · Kampenhout</p>
+<h1>De vriendelijkste garage van Kampenhout. <em>Echt waar.</em></h1>
+<p class="lead">Garage Chris Peeters werd uitgeroepen tot laureaat Vriendelijkste Handelaar van Kampenhout. Onderhoud, herstellingen, banden, airco en tweedehandswagens, met duidelijke uitleg en eerlijke prijzen.</p>
+<div class="btnrow"><a class="btn solid" href="tel:+32486070735">Bel 0486 07 07 35</a><a class="btn ghost" href="#diensten">Bekijk diensten</a></div>
+<div class="proof"><span>★ 4,9 op 5 · 41 beoordelingen</span><span>Laureaat Vriendelijkste Handelaar 2024</span><span>Score 9,11 op 10</span></div>
+</div>
+<div class="heroart"><svg viewBox="0 0 520 460" role="img" aria-label="Illustratie van een auto op een brug">
+<rect width="520" height="460" fill="#16222e"/>
+<circle cx="260" cy="205" r="160" fill="#1f3040"/>
+<g>
+<path d="M90 285 q10-52 70-58 l42-44 q10-10 28-10 h72 q18 0 30 12 l38 42 q58 8 66 58 l-4 22 h-338 z" fill="#e8762d"/>
+<path d="M205 222 l34-36 h58 l32 36 z" fill="#bfe0f2"/>
+<rect x="258" y="186" width="8" height="36" fill="#16222e"/>
+<circle cx="165" cy="312" r="34" fill="#10181f"/><circle cx="165" cy="312" r="16" fill="#c8d4de"/>
+<circle cx="368" cy="312" r="34" fill="#10181f"/><circle cx="368" cy="312" r="16" fill="#c8d4de"/>
+<rect x="96" y="262" width="36" height="14" rx="7" fill="#ffd98a"/>
+<rect x="402" y="262" width="30" height="14" rx="7" fill="#ff8a7a"/>
+</g>
+<g stroke="#3f5a72" stroke-width="10" stroke-linecap="round"><path d="M120 392 h280"/><path d="M150 392 v34"/><path d="M380 392 v34"/></g>
+<path d="M410 96 l14 30 32 4 -24 22 7 32 -29-17 -29 17 7-32 -24-22 32-4 z" fill="#f2b04e"/>
+</svg></div>
+</div></section>
+
+
+<section id="diensten"><div class="wrap">
+<h2>Waarvoor je hier terechtkan</h2>
+<p class="sub">Van een kleine onderhoudsbeurt tot een complexe herstelling. Filter op wat je nodig hebt. De garage is volgens vermeldingen gespecialiseerd in onder meer Opel en Volkswagen, maar onderhoudt alle types voertuigen.</p>
+<div data-tabs>
+<div class="tabs"><button class="on">Onderhoud</button><button>Herstellingen</button><button>Banden en airco</button><button>Tweedehands</button></div>
+<div class="panel on"><div class="grid c3">
+<div class="card"><div class="icon">🛢️</div><h3>Klein en groot onderhoud</h3><p>Olie, filters en controles volgens het schema van je wagen. Je krijgt vooraf te horen wat er gebeurt en wat het kost.</p></div>
+<div class="card"><div class="icon">🔍</div><h3>Diagnose</h3><p>Een lampje dat brandt of een geluid dat er niet hoort? De garage zoekt de oorzaak en legt in gewone taal uit wat er aan de hand is.</p></div>
+<div class="card"><div class="icon">✅</div><h3>Klaar voor de keuring</h3><p>Laat je wagen vooraf nakijken zodat je niet voor verrassingen staat bij de technische keuring. Vraag naar de mogelijkheden.</p></div>
+</div></div>
+<div class="panel"><div class="grid c3">
+<div class="card"><div class="icon">🔧</div><h3>Mechanische herstellingen</h3><p>Remmen, uitlaat, ophanging en andere mechanische problemen worden snel en vakkundig aangepakt, aldus de reviews.</p></div>
+<div class="card"><div class="icon">🔋</div><h3>Batterij</h3><p>Start je wagen moeilijk? Laat de batterij testen en indien nodig vervangen, zodat je niet stilvalt op een koude ochtend.</p></div>
+<div class="card"><div class="icon">🚐</div><h3>Ook bestelwagens</h3><p>Volgens vermeldingen herstelt de garage ook bestelwagens. Bel even met je voertuigtype, dan hoor je meteen of het past.</p></div>
+</div></div>
+<div class="panel"><div class="grid c3">
+<div class="card"><div class="icon">🛞</div><h3>Bandenwissel</h3><p>Zomer naar winter en terug, inclusief controle van de bandenspanning en slijtage. Plan je wissel op tijd in het seizoen.</p></div>
+<div class="card"><div class="icon">❄️</div><h3>Airco-service</h3><p>Airco die niet meer koelt of muf ruikt? Een airco-service brengt de frisse lucht terug. Vraag naar de prijs voor jouw wagen.</p></div>
+<div class="card"><div class="icon">🪟</div><h3>Autoruit</h3><p>Een sterretje of barst in de ruit wordt volgens vermeldingen ook aangepakt. Bel voor advies over herstel of vervanging.</p></div>
+</div></div>
+<div class="panel"><div class="grid c3">
+<div class="card"><div class="icon">🚗</div><h3>Tweedehandswagens</h3><p>De garage verkoopt ook tweedehandswagens. Het aanbod wisselt, dus bel of kom langs om te zien wat er op dat moment staat.</p></div>
+<div class="card"><div class="icon">🤝</div><h3>Advies bij aankoop</h3><p>Twijfel je over een wagen die je elders zag? Vraag of Chris even meekijkt of advies geeft. Te bevestigen bij de garage.</p></div>
+<div class="card"><div class="icon">🧾</div><h3>Eerlijke uitleg</h3><p>Reviews prijzen de duidelijke uitleg en eerlijke, betaalbare prijzen. Je beslist zelf wat er uitgevoerd wordt.</p></div>
+</div></div>
+</div>
+</div></section>
+
+<section class="alt" id="check"><div class="wrap">
+<h2>Wanneer is je wagen aan onderhoud toe?</h2>
+<p class="sub">Een ruwe richtlijn, geen diagnose. Vul in hoeveel je rijdt en wanneer je laatste onderhoud was. De garage bevestigt het juiste schema voor jouw wagen.</p>
+<div class="tool">
+<label>Hoeveel kilometer rij je per jaar?</label>
+<input type="range" id="km" min="3000" max="40000" step="1000" value="12000">
+<p style="margin-top:8px">Ongeveer <strong id="kmOut">12.000 km</strong> per jaar</p>
+<label>Hoeveel maanden geleden was je laatste onderhoud?</label>
+<input type="range" id="months" min="0" max="30" step="1" value="8">
+<p style="margin-top:8px"><strong id="monthsOut">8 maanden</strong> geleden</p>
+<div class="result" id="maintOut"></div>
+<p style="margin-top:18px"><a class="btn solid" href="tel:+32486070735">Plan je onderhoud: 0486 07 07 35</a></p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Wat klanten zeggen</h2>
+<p class="sub">41 beoordelingen met een gemiddelde van 4,9 op 5. In maart 2025 werd Garage Chris Peeters gehuldigd als laureaat Vriendelijkste Handelaar van Kampenhout, met een score van 9,11 op 10.</p>
+<div class="grid c3">
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Vriendelijke en professionele service, met duidelijke uitleg over wat er aan je wagen gebeurt. Dat thema komt in reviews steeds terug.</p></div>
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Eerlijke en betaalbare prijzen en werken die snel uitgevoerd worden. Geen verrassingen achteraf.</p></div>
+<div class="card"><div class="stars">★★★★★</div><p class="quote">Een zaakvoerder die behulpzaam meedenkt en goede oplossingen vindt voor diverse problemen, ook als het ingewikkeld wordt.</p></div>
+</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Veelgestelde vragen</h2>
+<p class="sub">Praktisch, voor je belt of langskomt.</p>
+<div class="faq"><details><summary>Moet ik een afspraak maken?</summary><p>Online vermeldingen geven aan dat een afspraak aanbevolen of nodig is. Bel op 0486 07 07 35 en leg je moment vast.</p></details><details><summary>Welke merken onderhouden jullie?</summary><p>Alle types voertuigen, met volgens vermeldingen een specialisatie in onder meer Opel en Volkswagen. Bel gerust met je merk en model.</p></details><details><summary>Verkopen jullie ook wagens?</summary><p>Ja, tweedehandswagens horen bij het aanbod. Het aanbod wisselt, dus vraag telefonisch wat er momenteel beschikbaar is.</p></details><details><summary>Zijn jullie open op zaterdag?</summary><p>Daarover spreken bronnen elkaar tegen: de ene zegt gesloten, de andere op afspraak. Bel vooraf als je op zaterdag wil langskomen.</p></details><details><summary>Waar vind ik de garage?</summary><p>Wildersedreef 24 in Kampenhout. Volgens vermeldingen is er rolstoeltoegankelijke parking en ingang.</p></details></div>
+</div></section>
+
+<section><div class="wrap">
+<p class="eyebrow" style="color:var(--accentdark)">Meer over de zaak</p>
+<h2>Vriendelijkste Handelaar van Kampenhout</h2>
+<p class="sub">In maart 2025 werd Garage Chris Peeters in De Krop gehuldigd als laureaat Vriendelijkste Handelaar van Kampenhout, een initiatief van Handelsgids.be. Met een score van 9,11 op 10 liet de garage de andere handelaars achter zich. Die erkenning past bij de reviews: vriendelijk, professioneel, duidelijke uitleg en eerlijke prijzen.</p>
+<div class="grid c3"><div class="card"><div class="icon">🏆</div><h3>Laureaat 2024</h3><p>De titel Vriendelijkste Handelaar wordt toegekend op basis van klantenscores. Een 9,11 op 10 haal je niet met mooie woorden, maar met jaren van correct werk en vriendelijke service.</p></div><div class="card"><div class="icon">🚗</div><h3>Opel en Volkswagen</h3><p>Volgens vermeldingen is de garage gespecialiseerd in merken als Opel en Volkswagen. Tegelijk onderhoudt en herstelt de zaak alle types voertuigen, dus ook andere merken zijn welkom.</p></div><div class="card"><div class="icon">🔑</div><h3>Tweedehandswagens</h3><p>Naast onderhoud en herstellingen verkoopt de garage tweedehandswagens. Een wagen kopen bij de garage die hem daarna ook onderhoudt, geeft extra vertrouwen.</p></div><div class="card"><div class="icon">🛞</div><h3>Banden en uitlaat</h3><p>Bandenwissels en uitlaatproblemen worden expliciet vermeld bij de diensten, net als airco-service. Alle seizoens- en slijtagewerken onder een dak.</p></div><div class="card"><div class="icon">💬</div><h3>Duidelijke uitleg</h3><p>Reviews benadrukken dat de technische kennis hoog is en de uitleg duidelijk. Je hoort wat er aan de hand is, wat het kost en wat er gebeurt als je het uitstelt.</p></div><div class="card"><div class="icon">♿</div><h3>Toegankelijk</h3><p>Volgens vermeldingen is er rolstoeltoegankelijke parking, ingang en sanitair aan de Wildersedreef 24.</p></div></div>
+<h2 style="margin-top:52px;font-size:1.6rem">Dienstenoverzicht als concept</h2>
+<p class="sub">Een overzicht om je bezoek of bestelling voor te bereiden. Alles wat hier staat is een conceptvoorstel en wordt bevestigd door de zaak zelf voor het definitief op een echte website komt.</p>
+<table><tr><th>Onderwerp</th><th>Wat je kan verwachten</th><th>Te bevestigen</th></tr><tr><td><strong>Onderhoud</strong></td><td>Klein en groot onderhoud alle merken</td><td>Prijzen per model</td></tr><tr><td><strong>Herstellingen</strong></td><td>Mechaniek, uitlaat, batterij, diagnose</td><td>Offerte vooraf</td></tr><tr><td><strong>Banden en airco</strong></td><td>Wissel, montage, airco-service</td><td>Seizoensplanning</td></tr><tr><td><strong>Verkoop</strong></td><td>Tweedehandswagens, aanbod wisselt</td><td>Actueel aanbod online zetten</td></tr><tr><td><strong>Afspraak</strong></td><td>Aanbevolen of nodig volgens vermeldingen</td><td>Zaterdag open of niet</td></tr></table>
+<h2 style="margin-top:52px;font-size:1.6rem">Zo verloopt het</h2>
+<p class="sub">Stap voor stap, zodat je weet waar je aan toe bent van eerste telefoontje tot afhaling of afronding.</p>
+<div class="steps"><div class="step"><b class="num">1</b><h3>Bel met je vraag</h3><p>Bel 0486 07 07 35 en beschrijf het probleem of het onderhoud dat nodig is.</p></div><div class="step"><b class="num">2</b><h3>Afspraak en inschatting</h3><p>Je krijgt een moment en, waar mogelijk, een eerste inschatting van de kost.</p></div><div class="step"><b class="num">3</b><h3>Werkplaats</h3><p>De monteurs voeren het werk uit en bellen als er iets extra opduikt.</p></div><div class="step"><b class="num">4</b><h3>Ophalen met uitleg</h3><p>Je haalt je wagen op met uitleg over wat er gedaan is en wat eraan komt.</p></div></div>
+<div class="note"><strong>Tip voor de keuring.</strong> Laat je wagen enkele weken voor de keuringsdatum nakijken. Dan is er tijd om eventuele herstellingen rustig in te plannen in plaats van op het laatste moment.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Een onafhankelijke garage in Kampenhout kiezen</h2>
+<p style="color:var(--muted);margin-bottom:16px;max-width:52em">Bij een onafhankelijke garage betaal je geen merkshowroom mee en spreek je rechtstreeks met de mensen die aan je wagen werken. Garage Chris Peeters aan de Wildersedreef is daar een schoolvoorbeeld van: een kleine zaak met een groot hart, bekroond als Vriendelijkste Handelaar van Kampenhout.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Klanten prijzen in reviews de vriendelijke en professionele service, de duidelijke uitleg, de eerlijke prijzen en de snelle uitvoering. Dat zijn precies de dingen waar je als autobezitter wakker van ligt. Niemand wil een factuur krijgen voor werk dat hij niet begreep of niet goedgekeurd had.</p><p style="color:var(--muted);margin-bottom:16px;max-width:52em">Of het nu gaat om onderhoud, een herstelling, banden, airco of een tweedehandswagen: een telefoontje naar 0486 07 07 35 brengt je verder. De garage onderhoudt alle merken, met een specialisatie in onder meer Opel en Volkswagen volgens vermeldingen.</p>
+<div class="card" style="text-align:center;padding:36px 26px;margin:30px 0">
+<p style="font-family:var(--display);font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35">"Vriendelijkste Handelaar van Kampenhout, met een score van 9,11 op 10. Dat verzin je niet, dat verdien je."</p>
+</div>
+<h2 style="font-size:1.6rem">Nog vragen?</h2>
+<p class="sub">Extra antwoorden op vragen die klanten vaak stellen. Staat je vraag er niet bij, bel de zaak gerust even.</p>
+<div class="faq"><details><summary>Krijg ik een prijs vooraf?</summary><p>Reviews vermelden eerlijke en betaalbare prijzen en duidelijke uitleg. Vraag bij je afspraak naar een inschatting, dan weet je waar je aan toe bent.</p></details><details><summary>Hoe lang duurt een onderhoud?</summary><p>Dat hangt af van het type onderhoud en de staat van de wagen. De garage geeft je bij de afspraak een realistische inschatting.</p></details><details><summary>Kan ik een vervangwagen krijgen?</summary><p>Dat is online niet bevestigd. Vraag het bij je reservatie als je je wagen een dag moet missen.</p></details></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Contact en openingsuren</h2>
+<p class="sub">Kom langs, bel even vooraf of stuur je vraag door. Zo weet je zeker dat je niet voor een gesloten deur staat.</p>
+<div class="contactgrid">
+<div class="card"><span class="tag">Adres</span><h3>Garage Peeters C.</h3>
+<p>Wildersedreef 24, 1910 Kampenhout</p>
+<p style="margin-top:16px"><a class="bigphone" href="tel:+32486070735">0486 07 07 35</a></p>
+<p style="margin-top:10px;color:var(--muted)">E-mail volgens een vermelding: garage.chrispeeters@gmail.com, te bevestigen.</p>
+<p style="margin-top:16px"><a class="btn solid" href="https://www.google.com/maps/search/?api=1&query=Wildersedreef+24+1910+Kampenhout" target="_blank" rel="noopener">Route plannen</a></p>
+</div>
+<div><table><tr><th>Dag</th><th>Openingsuren</th></tr><tr data-day="0"><td>Maandag</td><td>8.30 tot 18.00 uur</td></tr><tr data-day="1"><td>Dinsdag</td><td>8.30 tot 18.00 uur</td></tr><tr data-day="2"><td>Woensdag</td><td>8.30 tot 18.00 uur</td></tr><tr data-day="3"><td>Donderdag</td><td>8.30 tot 18.00 uur</td></tr><tr data-day="4"><td>Vrijdag</td><td>8.30 tot 18.00 uur</td></tr><tr data-day="5"><td>Zaterdag</td><td>Gesloten of op afspraak</td></tr><tr data-day="6"><td>Zondag</td><td>Gesloten</td></tr></table><div class="note"><strong>Uren te bevestigen.</strong> Weekdagen 8.30 tot 18.00 uur volgens meerdere bronnen, mogelijk met middagpauze van 12.30 tot 13.00 uur. Zaterdag is onduidelijk in de bronnen. Bel vooraf.</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div><strong>Garage Peeters C.</strong> · Kampenhout · garage</div>
+<div>Telefoon: <a href="tel:+32486070735">0486 07 07 35</a></div>
+<p class="concept">Conceptwebsite, gemaakt als voorbeeld. Dit is niet de officiële website van Garage Peeters C.. Openingsuren, prijzen en aanbod op deze pagina zijn te bevestigen bij de zaak zelf.</p>
+</div></footer>
+<div class="stickybar"><a href="tel:+32486070735">Bel nu</a><a href="#contact">Adres en uren</a></div>
+<script>
+document.querySelectorAll('[data-tabs]').forEach(function(g){
+ var btns=g.querySelectorAll('.tabs button'),panels=g.querySelectorAll('.panel');
+ btns.forEach(function(b,i){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on')});panels.forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');panels[i].classList.add('on');});});
+});
+var day=(new Date().getDay()+6)%7;
+document.querySelectorAll('tr[data-day]').forEach(function(r){if(+r.dataset.day===day)r.classList.add('today')});
+document.querySelectorAll('.chips').forEach(function(g){
+ g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+  if(g.dataset.multi){b.classList.toggle('on')}else{g.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
+  g.dispatchEvent(new Event('change',{bubbles:true}));});});
+});
+
+function fmt(n){return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+function updM(){
+ var km=+document.getElementById('km').value,m=+document.getElementById('months').value;
+ document.getElementById('kmOut').textContent=fmt(km)+' km';
+ document.getElementById('monthsOut').textContent=m+' maanden';
+ var driven=Math.round(km*m/12),out=document.getElementById('maintOut');
+ var msg='<strong>Richtlijn:</strong> sinds je laatste onderhoud reed je ongeveer '+fmt(driven)+' km. ';
+ if(m>=12||driven>=15000){msg+='Dat is voor de meeste wagens het moment voor een onderhoudsbeurt. Bel de garage en vermeld je merk, model en kilometerstand.'}
+ else if(m>=9||driven>=10000){msg+='Je nadert het onderhoudsmoment. Plan alvast een afspraak in de komende weken, zeker voor een lange rit of de keuring.'}
+ else{msg+='Dat ziet er nog goed uit. Hou wel oliepeil, bandenspanning en ruitensproeiervloeistof in de gaten tussen de beurten door.'}
+ out.innerHTML=msg+' Het exacte schema hangt af van je wagen en wordt bevestigd door de garage.';
+}
+document.getElementById('km').addEventListener('input',updM);
+document.getElementById('months').addEventListener('input',updM);updM();
+</script>
+</body>
+</html>
