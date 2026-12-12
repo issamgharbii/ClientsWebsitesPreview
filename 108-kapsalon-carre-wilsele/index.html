@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kapsalon Carré in Wilsele | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Kapsalon Carré in Wilsele. Knippen, kleur en verzorging met vriendelijke ontvangst.">
+<style>:root{--bg:#fbfaf8;--ink:#1c1a18;--muted:#6e675f;--card:#ffffff;--line:#e9e2da;--soft:#f6e9e4;--acc:#a34a5e;--onacc:#fff7f4;--acc2:#d99a8c;--nav:#1c1a18;--navink:#fbfaf8;--hero:linear-gradient(140deg,#f6e9e4,#fbfaf8 55%,#efe7dc);--heroink:#1c1a18;--band:#2a2320;--bandink:#f6efe8;--rad:4px;--font:'Helvetica Neue',Arial,sans-serif;--display:'Helvetica Neue',Arial,sans-serif}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+h1{font-weight:200;letter-spacing:-.02em}h1 em{color:#a34a5e;font-style:normal;font-weight:700}.card{border-radius:0;border-top:5px solid #1c1a18}.btn{border-radius:0}.tab,.chip{border-radius:0}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">CARRÉ <span>Wilsele</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+3216232443">016 23 24 43</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">★ 4,9 op 5 uit 8 reviews</span>
+<p class="eyebrow">Kapsalon in Wilsele bij Leuven</p><h1>Strak geknipt.<br>Zacht ontvangen.<br><em>Helemaal Carré.</em></h1>
+<p class="lead">Aan de Bleydenberglaan in Wilsele vind je Kapsalon Carré: vriendelijke en professionele ontvangst, betaalbare prijzen en haarbehandelingen van goede kwaliteit. Dat zeggen klanten, en daar bouwen wij op verder.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+3216232443">Bel voor een afspraak</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Afspraak maken kan op 016 23 24 43. Dinsdag tot zaterdag open volgens online vermelding.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Geometrische vierkanten"><rect x="30" y="25" width="95" height="95" fill="#1c1a18"/><rect x="115" y="45" width="95" height="95" fill="#a34a5e" opacity=".9"/><rect x="200" y="15" width="80" height="80" fill="none" stroke="#c9a227" stroke-width="7"/><circle cx="255" cy="115" r="24" fill="#d99a8c"/></svg><h3>Waarom Carré in Wilsele</h3><ul><li>4,9 op 5 uit 8 reviews</li><li>Vriendelijk en professioneel onthaal</li><li>Betaalbare prijzen volgens klanten</li><li>Vroeg open, zaterdag vanaf 7.00 uur</li></ul><p><strong>Bleydenberglaan 44, 3012 Wilsele (Leuven)</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Knippen &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Keratine &nbsp;✦&nbsp; Kinderen &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; VerzorgingKnippen &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Keratine &nbsp;✦&nbsp; Kinderen &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; Verzorging &nbsp;✦&nbsp; Knippen &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Keratine &nbsp;✦&nbsp; Kinderen &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; VerzorgingKnippen &nbsp;✦&nbsp; Kleur &nbsp;✦&nbsp; Keratine &nbsp;✦&nbsp; Kinderen &nbsp;✦&nbsp; Brushing &nbsp;✦&nbsp; Verzorging</div></div>
+
+<section id="aanbod"><p class="eyebrow">Behandelingen</p><h2>Alles voor haar dat goed zit</h2><p class="sub">Online vermeldingen noemen onder meer damesknippen, kinderknippen en keratinebehandelingen. Het volledige menu en de prijzen bevestigt de salon zelf, dit is een conceptinvulling.</p>
+<div class="grid"><article class="card"><div class="ic">■</div><span class="tag">Knippen</span><h3>Damesknippen</h3><p>Een snit die past bij je gezicht, haarstructuur en dagelijkse routine.</p></article><article class="card"><div class="ic">■</div><span class="tag">Kleur</span><h3>Kleuren en highlights</h3><p>Van een natuurlijke tint tot een frisse nieuwe kleur, met advies vooraf.</p></article><article class="card"><div class="ic">■</div><span class="tag">Verzorging</span><h3>Keratinebehandeling</h3><p>Voor gladder, rustiger haar dat makkelijker te stylen is. Vraag of het bij je haar past.</p></article><article class="card"><div class="ic">■</div><span class="tag">Kinderen</span><h3>Kinderknippen</h3><p>Geduldig en vriendelijk, zodat ook kleine klanten graag terugkomen.</p></article><article class="card"><div class="ic">■</div><span class="tag">Styling</span><h3>Brushing en finish</h3><p>Glad, met volume of met slag, klaar voor elke gelegenheid.</p></article><article class="card"><div class="ic">■</div><span class="tag">Advies</span><h3>Haaradvies op maat</h3><p>Welke producten en routine passen echt bij jouw haar? Vraag het in de salon.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Behandelingen in detail</h3><p class="sub">Conceptmenu zonder prijzen, want actuele tarieven staan nergens online. Klanten noemen de prijzen betaalbaar.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Knippen</button><button class="tab" data-p="p1">Kleur en verzorging</button><button class="tab" data-p="p2">Styling</button></div><div class="panel on" id="p0"><table><tr><th>Knippen</th><th></th></tr><tr><td><strong>Damesknippen</strong><br><small>Wassen, knippen en stylen.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Kinderknippen</strong><br><small>Voor de jongste klanten.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Punten bijwerken</strong><br><small>Tussendoor onderhoud.</small></td><td class="price">Prijs op aanvraag</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Kleur en verzorging</th><th></th></tr><tr><td><strong>Volledige kleuring</strong><br><small>Nieuwe tint van aanzet tot punten.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Highlights</strong><br><small>Licht en diepte in het haar.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Keratinebehandeling</strong><br><small>Glad en handelbaar haar.</small></td><td class="price">Prijs op aanvraag</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Styling</th><th></th></tr><tr><td><strong>Brushing</strong><br><small>Fris en verzorgd de deur uit.</small></td><td class="price">Prijs op aanvraag</td></tr><tr><td><strong>Feestkapsel</strong><br><small>Op afspraak, bespreek je wens vooraf.</small></td><td class="price">Prijs op aanvraag</td></tr></table></div>
+<p class="note">Concept: op de echte site hoort een duidelijke prijslijst. Die bevestigt de salon, inclusief verschillen per haarlengte.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Plan je bezoek</h3><p class="sub">Kies een behandeling en een voorkeursmoment. Je krijgt een zin om te gebruiken aan de telefoon. Boeken doe je telefonisch.</p>
+<label>Behandeling</label><div class="chips" id="treat"><button class="chip on">Knippen</button><button class="chip">Kleur</button><button class="chip">Keratine</button><button class="chip">Kinderknippen</button></div><label>Voorkeur</label><div class="chips" id="when"><button class="chip on">Weekdag overdag</button><button class="chip">Weekdag na het werk</button><button class="chip">Zaterdagochtend</button></div><div class="out" id="out">Hallo, ik wil graag een afspraak voor knippen, bij voorkeur op een weekdag overdag. Wanneer kan dat?</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over de salon</p><h2>Een vaste waarde aan de Bleydenberglaan</h2>
+<p>Kapsalon Carré aan de Bleydenberglaan 44 in Wilsele scoort 4,9 op 5. Klanten omschrijven de ontvangst als zeer vriendelijk en professioneel, met betaalbare prijzen en haarbehandelingen van goede kwaliteit.</p><p>Let op: er bestaan andere salons met de naam Carré in de regio, onder meer in Wezemaal. Dit concept gaat alleen over de salon in Wilsele. De bestaande website is verouderd, een frisse pagina met uren, behandelingen en een belknop maakt boeken meteen makkelijker.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+3216232443">Bel voor een afspraak</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Vriendelijk onthaal</h3><p>Je voelt je welkom vanaf je binnenstapt.</p></article><article class="card"><h3>Eerlijke prijzen</h3><p>Betaalbaar, zeggen klanten zelf.</p></article><article class="card"><h3>Vroeg open</h3><p>Zaterdag al vanaf 7.00 uur, handig voor vroege vogels.</p></article><article class="card"><h3>Kwaliteit</h3><p>Behandelingen waar klanten tevreden buiten stappen.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Van belletje tot nieuwe look</h3><div class="steps"><div class="step"><b>1</b><h3>Bel</h3><p>016 23 24 43 voor een afspraak op jouw moment.</p></div><div class="step"><b>2</b><h3>Bespreek</h3><p>Vertel wat je wil, wij adviseren wat kan.</p></div><div class="step"><b>3</b><h3>Ontspan</h3><p>Wassen, knippen, kleur of verzorging.</p></div><div class="step"><b>4</b><h3>Straal</h3><p>Met tips om het thuis mooi te houden.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Knippen</h3><p>Hier komt een echte foto van knippen bij Kapsalon Carré. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Kleur</h3><p>Hier komt een echte foto van kleur bij Kapsalon Carré. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Keratine</h3><p>Hier komt een echte foto van keratine bij Kapsalon Carré. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Kinderen</h3><p>Hier komt een echte foto van kinderen bij Kapsalon Carré. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>4,9 op 5 uit 8 reviews</li><li>Vriendelijk en professioneel onthaal</li><li>Betaalbare prijzen volgens klanten</li><li>Vroeg open, zaterdag vanaf 7.00 uur</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>Kapsalon Carré</strong><br>Bleydenberglaan 44, 3012 Wilsele (Leuven)</p><p>Telefoon: <a href="tel:+3216232443">016 23 24 43</a></p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>4,9 op 5, kleine salon, grote tevredenheid</h2><p class="sub">Score uit de aangeleverde gegevens (8 reviews). De thema's komen uit de online samenvatting van klantreacties.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Zeer vriendelijk</h3><p>De ontvangst wordt als zeer vriendelijk en professioneel omschreven.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Betaalbaar</h3><p>Prijzen die klanten als betaalbaar ervaren.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Goede kwaliteit</h3><p>Haarbehandelingen van goede kwaliteit, keer op keer.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Damesknippen: zo pak je het aan</h3><p>Een snit die past bij je gezicht, haarstructuur en dagelijkse routine.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Kapsalon Carré het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>Kleuren en highlights: zo pak je het aan</h3><p>Van een natuurlijke tint tot een frisse nieuwe kleur, met advies vooraf.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Kapsalon Carré het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Keratinebehandeling: zo pak je het aan</h3><p>Voor gladder, rustiger haar dat makkelijker te stylen is. Vraag of het bij je haar past.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Kapsalon Carré het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van Kapsalon Carré. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>Moet ik een afspraak maken?</summary><p>Bel 016 23 24 43, dan ben je zeker van je moment. Zaterdag is populair en vroeg open.</p></details><details><summary>Wat zijn de openingsuren?</summary><p>Dinsdag 8.00 tot 16.00 uur, woensdag tot vrijdag 8.00 tot 18.00 uur, zaterdag vanaf 7.00 uur. Over het sluitingsuur op zaterdag spreken bronnen elkaar tegen, 15.00 of 16.00 uur. Bevestig het even.</p></details><details><summary>Doen jullie keratinebehandelingen?</summary><p>Dat staat vermeld op een boekingsplatform. Vraag in de salon of het geschikt is voor je haar en wat het kost.</p></details><details><summary>Knippen jullie ook kinderen?</summary><p>Kinderknippen staat online vermeld. Bel voor een afspraak op een rustig moment.</p></details><details><summary>Is dit dezelfde Carré als in Wezemaal?</summary><p>Nee, dat is een andere salon met dezelfde naam. Deze pagina gaat over Carré aan de Bleydenberglaan in Wilsele.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Tot in Wilsele</h2>
+<p class="sub">Bleydenberglaan 44, 3012 Wilsele bij Leuven. Bel voor een afspraak of spring binnen tijdens de uren.</p>
+<p><strong>Kapsalon Carré</strong><br>Bleydenberglaan 44, 3012 Wilsele (Leuven)</p>
+<p>Telefoon: <a href="tel:+3216232443">016 23 24 43</a></p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=Kapsalon+Carre+Bleydenberglaan+44+3012+Wilsele" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="tel:+3216232443">Bel voor een afspraak</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag</td><td>Gesloten</td></tr><tr><td>Dinsdag</td><td>8.00 tot 16.00 uur</td></tr><tr><td>Woensdag tot vrijdag</td><td>8.00 tot 18.00 uur</td></tr><tr><td>Zaterdag</td><td>7.00 tot 15.00 of 16.00 uur (bronnen verschillen)</td></tr><tr><td>Zondag</td><td>Gesloten</td></tr></table>
+<p class="note">Uren volgens online vermeldingen. Het zaterdagse sluitingsuur is te bevestigen bij de salon.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">CARRÉ <span>Wilsele</span></a><p>Kapsalon aan de Bleydenberglaan in Wilsele. Strak geknipt, zacht ontvangen.</p></div>
+<div><h3>Contact</h3><p>Bleydenberglaan 44, 3012 Wilsele (Leuven)<br>Telefoon: <a href="tel:+3216232443">016 23 24 43</a></p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van Kapsalon Carré. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="tel:+3216232443">Bel voor een afspraak</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var t=document.querySelector('#treat .on').textContent.toLowerCase(),w=document.querySelector('#when .on').textContent.toLowerCase();document.getElementById('out').textContent='Hallo, ik wil graag een afspraak voor '+t+', bij voorkeur '+w+'. Wanneer kan dat? Bel hiervoor 016 23 24 43.'};
+</script></body></html>

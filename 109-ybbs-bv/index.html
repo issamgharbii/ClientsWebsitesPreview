@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YBBS BV in Wilsele | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor YBBS BV in Wilsele. Verwarming, sanitair en elektriciteit in de regio Leuven.">
+<style>:root{--bg:#eef0ee;--ink:#1a2226;--muted:#5a666c;--card:#ffffff;--line:#d9dfdc;--soft:#e3ebe8;--acc:#0f766e;--onacc:#ecfdf9;--acc2:#f59e0b;--nav:#1a2226;--navink:#eef4f2;--hero:linear-gradient(135deg,#12262b,#0f4a44 60%,#0f766e);--heroink:#ecfdf9;--band:#12262b;--bandink:#e8f2ef;--rad:10px;--font:'Segoe UI',Arial,sans-serif;--display:'Segoe UI',Arial,sans-serif}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+h1 em{color:#f59e0b;font-style:normal}.card{border-left:5px solid #0f766e}.logo{letter-spacing:.14em}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">YBBS <span>BV</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32474405863">0474 40 58 63</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">★ 4,2 op 5 uit 17 reviews</span>
+<p class="eyebrow">Verwarming, sanitair en elektriciteit</p><h1>Eén vakman voor<br>warmte, water<br>en <em>stroom</em>.</h1>
+<p class="lead">YBBS uit Wilsele plaatst en onderhoudt verwarmingsketels van Vaillant en Weishaupt, verzorgt je sanitair en legt elektrische installaties keuringsklaar aan. In Leuven en de ruime omgeving, met attesten en schema's zoals het hoort.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32474405863">Bel YBBS</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Bel 0474 40 58 63 of mail patrice.deroey@telenet.be. Maandag tot donderdag 8.00 tot 18.00 uur, vrijdag tot 14.00 uur.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Vlam, druppel en bliksem"><path d="M70 30 q30 40 0 75 q-30-35 0-75Z" fill="#f59e0b"/><path d="M160 25 q32 48 0 82 q-32-34 0-82Z" fill="#38bdf8"/><path d="M245 20 L215 85 h28 L225 135 L275 62 h-30Z" fill="#facc15"/></svg><h3>Drie vakken, een adres</h3><ul><li>Verwarmingsinstallateur Vaillant en Weishaupt</li><li>CERGA label en lid van Mazoutexpert volgens eigen site</li><li>Sanitair, depannages en badkamers</li><li>Elektriciteit keuringsklaar met schema's</li></ul><p><strong>Zwanenberglaan 6, 3012 Wilsele (Leuven)</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Centrale verwarming &nbsp;✦&nbsp; Sanitair &nbsp;✦&nbsp; Elektriciteit &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; DepannageCentrale verwarming &nbsp;✦&nbsp; Sanitair &nbsp;✦&nbsp; Elektriciteit &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; Depannage &nbsp;✦&nbsp; Centrale verwarming &nbsp;✦&nbsp; Sanitair &nbsp;✦&nbsp; Elektriciteit &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; DepannageCentrale verwarming &nbsp;✦&nbsp; Sanitair &nbsp;✦&nbsp; Elektriciteit &nbsp;✦&nbsp; Warmtepompen &nbsp;✦&nbsp; Vloerverwarming &nbsp;✦&nbsp; Depannage</div></div>
+
+<section id="aanbod"><p class="eyebrow">Diensten</p><h2>Verwarming, sanitair en elektriciteit onder een dak</h2><p class="sub">Het aanbod hieronder komt van de bestaande website van YBBS, herschreven zonder de herhalende gemeentepagina's. Een schone site met echte projectfoto's doet het vakmanschap meer recht.</p>
+<div class="grid"><article class="card"><div class="ic">🔥</div><span class="tag">Verwarming</span><h3>Ketels, vloerverwarming en warmtepompen</h3><p>Levering en installatie van ketels met of zonder boiler, op aardgas, stookolie of als warmtepomp.</p></article><article class="card"><div class="ic">🛠️</div><span class="tag">Onderhoud</span><h3>Onderhoud en herstelling met attest</h3><p>Gas om de twee jaar, stookolie elk jaar, inclusief verwarmingsaudit vanaf vijf jaar.</p></article><article class="card"><div class="ic">🚿</div><span class="tag">Sanitair</span><h3>Loodgieter en badkamers</h3><p>Boilers, toiletten, leidingen en kleine renovaties. Ook waterontharders en badkamerprojecten.</p></article><article class="card"><div class="ic">⚡</div><span class="tag">Elektriciteit</span><h3>Installatie en herstellingen</h3><p>Totale elektrische installatie bij renovatie, keuringsklaar met eendraadsschema en situatieschets.</p></article><article class="card"><div class="ic">🚨</div><span class="tag">Depannage</span><h3>Dringende herstellingen</h3><p>Toilet dat blijft lopen, kraan stuk, verlies op de elektriciteit. YBBS zoekt het uit en herstelt.</p></article><article class="card"><div class="ic">🏠</div><span class="tag">Totaalproject</span><h3>Renovatie van A tot Z</h3><p>Verwarming, sanitair en elektriciteit op elkaar afgestemd, een aanspreekpunt voor alles.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Waarmee kunnen we helpen?</h3><p class="sub">Conceptoverzicht op basis van de bestaande site. Prijzen op offerte, na een blik op de situatie ter plaatse.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Verwarming</button><button class="tab" data-p="p1">Sanitair</button><button class="tab" data-p="p2">Elektriciteit</button></div><div class="panel on" id="p0"><table><tr><th>Verwarming</th><th></th></tr><tr><td><strong>Nieuwe ketel Vaillant of Weishaupt</strong><br><small>Gas of stookolie, met of zonder boiler.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Vloerverwarming</strong><br><small>Comfortabel en zuinig verwarmen.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Warmtepomp</strong><br><small>Advies en plaatsing in totaalproject.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Onderhoud met attest</strong><br><small>Gas tweejaarlijks, stookolie jaarlijks.</small></td><td class="price">Op offerte</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Sanitair</th><th></th></tr><tr><td><strong>Depannage</strong><br><small>Lek, kraan of toilet dat het begeeft.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Boiler plaatsen</strong><br><small>Warm water zonder zorgen.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Badkamer vernieuwen</strong><br><small>Van bad naar douche of volledige renovatie.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Waterontharder</strong><br><small>Minder kalk, langere levensduur van toestellen.</small></td><td class="price">Op offerte</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Elektriciteit</th><th></th></tr><tr><td><strong>Installatie bij renovatie</strong><br><small>Keuringsklaar, met schema en situatieschets.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Zekeringkast vernieuwen</strong><br><small>Veilig en overzichtelijk.</small></td><td class="price">Op offerte</td></tr><tr><td><strong>Herstellingen</strong><br><small>Automaten, stopcontacten, aarding, verliezen opsporen.</small></td><td class="price">Op offerte</td></tr></table></div>
+<p class="note">Concept: geen tarieven overgenomen, die staan ook niet op de huidige site. Een richtprijs voor onderhoud en depannage zou klanten helpen beslissen.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Is je ketelonderhoud aan de beurt?</h3><p class="sub">Kies je brandstof en het jaar van het laatste onderhoud. Je krijgt meteen te zien of het tijd is.</p>
+<label>Brandstof</label><div class="chips" id="fuel"><button class="chip on">Aardgas</button><button class="chip">Stookolie</button></div><label>Laatste onderhoud</label><div class="chips" id="last"><button class="chip">Dit jaar</button><button class="chip on">Vorig jaar</button><button class="chip">Twee jaar geleden</button><button class="chip">Langer of onbekend</button></div><div class="out" id="out">Aardgas onderhoud is om de twee jaar verplicht. Vorig jaar gedaan? Dan ben je nog in orde, plan wel alvast het volgende in.</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over YBBS</p><h2>Vakmanschap uit Wilsele, voor de hele regio Leuven</h2>
+<p>YBBS BV is gevestigd aan de Zwanenberglaan in Wilsele en richt zich op Leuven (behalve het centrum), Wilsele, Kessel-Lo, Wijgmaal, Heverlee, Herent, Haacht, Holsbeek, Rotselaar en de omliggende gemeenten. Zo blijft de service snel en persoonlijk.</p><p>Als verwarmingsinstallateur voor Vaillant en Weishaupt, met CERGA label, combineert YBBS verwarming met sanitair en elektriciteit. De huidige website bestaat vooral uit herhalende pagina's per gemeente. Dit concept toont de rustige, duidelijke site die daarbij past.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32474405863">Bel YBBS</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Erkend en verzekerd werk</h3><p>Attesten bij onderhoud en audit, zoals de wet vraagt.</p></article><article class="card"><h3>Keuringsklaar</h3><p>Elektriciteit met eendraadsschema en situatieschets erbij.</p></article><article class="card"><h3>Regio bewust</h3><p>Bewust actief in een afgebakende regio voor snelle service.</p></article><article class="card"><h3>Alles in een hand</h3><p>Warmte, water en stroom zonder drie firma's te bellen.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Zo werken we samen</h3><div class="steps"><div class="step"><b>1</b><h3>Bel of mail</h3><p>Beschrijf je project of defect, foto's helpen.</p></div><div class="step"><b>2</b><h3>Advies</h3><p>We bekijken wat nodig is en wat het kost.</p></div><div class="step"><b>3</b><h3>Uitvoering</h3><p>Netjes geplaatst of hersteld, volgens de regels.</p></div><div class="step"><b>4</b><h3>Attesten</h3><p>Onderhoudsattest en schema's netjes overhandigd.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Centrale verwarming</h3><p>Hier komt een echte foto van centrale verwarming bij YBBS BV. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Sanitair</h3><p>Hier komt een echte foto van sanitair bij YBBS BV. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Elektriciteit</h3><p>Hier komt een echte foto van elektriciteit bij YBBS BV. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Warmtepompen</h3><p>Hier komt een echte foto van warmtepompen bij YBBS BV. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>Verwarmingsinstallateur Vaillant en Weishaupt</li><li>CERGA label en lid van Mazoutexpert volgens eigen site</li><li>Sanitair, depannages en badkamers</li><li>Elektriciteit keuringsklaar met schema's</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>YBBS BV</strong><br>Zwanenberglaan 6, 3012 Wilsele (Leuven)</p><p>Telefoon: <a href="tel:+32474405863">0474 40 58 63</a><br>E-mail: <a href="mailto:patrice.deroey@telenet.be">patrice.deroey@telenet.be</a></p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>4,2 op 5, met ruimte om te groeien</h2><p class="sub">Score uit de aangeleverde gegevens (17 reviews). Online klinkt ook dat communicatie soms moeizaam verloopt. Een duidelijke site met snelle contactknoppen helpt precies daar.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Breed inzetbaar</h3><p>Verwarming, sanitair en elektriciteit bij dezelfde vakman.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Erkende installateur</h3><p>Vaillant en Weishaupt, met CERGA label volgens de eigen site.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Lokaal verankerd</h3><p>Uit Wilsele, actief in de hele regio rond Leuven.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Ketels, vloerverwarming en warmtepompen: zo pak je het aan</h3><p>Levering en installatie van ketels met of zonder boiler, op aardgas, stookolie of als warmtepomp.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan YBBS BV het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>Onderhoud en herstelling met attest: zo pak je het aan</h3><p>Gas om de twee jaar, stookolie elk jaar, inclusief verwarmingsaudit vanaf vijf jaar.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan YBBS BV het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Loodgieter en badkamers: zo pak je het aan</h3><p>Boilers, toiletten, leidingen en kleine renovaties. Ook waterontharders en badkamerprojecten.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan YBBS BV het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van YBBS BV. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>Welke ketelmerken onderhoudt YBBS?</summary><p>Volgens de eigen site: Vaillant en Weishaupt, op gas en stookolie, met attesten.</p></details><details><summary>Hoe vaak moet mijn ketel onderhouden worden?</summary><p>Aardgas om de twee jaar, stookolie elk jaar. Vanaf vijf jaar komt daar om de vijf jaar een verwarmingsaudit bij.</p></details><details><summary>Werkt YBBS ook in mijn gemeente?</summary><p>De regio omvat onder meer Wilsele, Kessel-Lo, Wijgmaal, Heverlee, Herent, Haacht, Holsbeek en Rotselaar, maar niet Leuven centrum. Vraag het even na.</p></details><details><summary>Doen jullie ook kleine herstellingen?</summary><p>Ja, van een lopend toilet tot een defecte kraan of een elektrisch verlies. Depannages staan expliciet in het aanbod.</p></details><details><summary>Hoe snel krijg ik antwoord?</summary><p>Bel 0474 40 58 63 tijdens de uren, maandag tot donderdag 8.00 tot 18.00 uur en vrijdag tot 14.00 uur.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Een project of een defect?</h2>
+<p class="sub">Bel of mail met je vraag. Vermeld je gemeente en kort wat er moet gebeuren, dan kan YBBS meteen inschatten of het in de regio en planning past.</p>
+<p><strong>YBBS BV</strong><br>Zwanenberglaan 6, 3012 Wilsele (Leuven)</p>
+<p>Telefoon: <a href="tel:+32474405863">0474 40 58 63</a><br>E-mail: <a href="mailto:patrice.deroey@telenet.be">patrice.deroey@telenet.be</a></p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=YBBS+Zwanenberglaan+6+3012+Wilsele" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="tel:+32474405863">Bel YBBS</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag tot donderdag</td><td>8.00 tot 18.00 uur</td></tr><tr><td>Vrijdag</td><td>8.00 tot 14.00 uur</td></tr><tr><td>Zaterdag en zondag</td><td>Gesloten</td></tr></table>
+<p class="note">Uren volgens de bestaande website van YBBS.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">YBBS <span>BV</span></a><p>Verwarming, sanitair en elektriciteit in Wilsele en de regio Leuven.</p></div>
+<div><h3>Contact</h3><p>Zwanenberglaan 6, 3012 Wilsele (Leuven)<br>Telefoon: <a href="tel:+32474405863">0474 40 58 63</a><br>E-mail: <a href="mailto:patrice.deroey@telenet.be">patrice.deroey@telenet.be</a></p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van YBBS BV. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="tel:+32474405863">Bel YBBS</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var f=document.querySelector('#fuel .on').textContent,l=document.querySelector('#last .on').textContent;var m='';if(f==='Stookolie'){m=(l==='Dit jaar')?'Stookolie onderhoud is elk jaar verplicht. Dit jaar gedaan, dus in orde tot volgend jaar.':'Stookolie onderhoud is elk jaar verplicht. Tijd om een afspraak te maken bij YBBS.'}else{m=(l==='Dit jaar'||l==='Vorig jaar')?'Aardgas onderhoud is om de twee jaar verplicht. Je bent nog in orde, plan het volgende alvast in.':'Aardgas onderhoud is om de twee jaar verplicht. Je bent aan de beurt, maak een afspraak bij YBBS.'}document.getElementById('out').textContent=m+' Bel 0474 40 58 63.'};
+</script></body></html>

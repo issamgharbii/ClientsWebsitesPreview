@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sportlokaal Wezemaal in Wezemaal | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor café Sportlokaal Wezemaal. Sport op groot scherm, verenigingen en feestjes in de Langestraat.">
+<style>:root{--bg:#f7f2e7;--ink:#22201a;--muted:#6a6455;--card:#fffdf6;--line:#e6dcc4;--soft:#efe6cf;--acc:#b3232a;--onacc:#fff6ec;--acc2:#e0a81c;--nav:#17301f;--navink:#f2ecd9;--hero:linear-gradient(135deg,#17301f,#245233 60%,#2f6b3e);--heroink:#f7f2e0;--band:#17301f;--bandink:#f2ecd9;--rad:14px;--font:'Segoe UI',Verdana,sans-serif;--display:Impact,'Arial Narrow',sans-serif}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+h1{letter-spacing:.01em;text-transform:uppercase}h1 em{color:#e0a81c;font-style:normal}.card{border-left:6px solid #b3232a}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">SPORTLOKAAL <span>WEZEMAAL</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="tel:+32486250804">+32 486 25 08 04</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">Al 20 jaar uitgebaat door Francine en Sven</span>
+<p class="eyebrow">Café en verenigingsleven in Wezemaal</p><h1>Waar Wezemaal<br><em>samen</em> supportert.</h1>
+<p class="lead">Groot scherm, drie tv's en een toog waar het dorp elkaar vindt. Café Sportlokaal is al twintig jaar de thuisbasis van voetbal, mountainbike, motorcross, vissers, duivenmelkers en iedereen die graag een pint drinkt onder vrienden.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32486250804">Bel het café</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Elke dag open vanaf 10 uur, maandag gesloten volgens online vermelding. Te bevestigen.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Televisiescherm met voetbal"><rect x="35" y="15" width="250" height="105" rx="10" fill="#10241a"/><rect x="48" y="28" width="224" height="79" fill="#2f6b3e"/><line x1="160" y1="28" x2="160" y2="107" stroke="#fff" stroke-width="3"/><circle cx="160" cy="67" r="17" fill="none" stroke="#fff" stroke-width="3"/><circle cx="205" cy="80" r="8" fill="#fff"/><rect x="140" y="122" width="40" height="8" fill="#10241a"/></svg><h3>In het Sportlokaal</h3><ul><li>Grote sportwedstrijden op groot scherm en 3 tv's</li><li>Thuisbasis van tal van verenigingen</li><li>Muziekinstallatie voor feestjes</li><li>Aparte verwarmde ruimte voor rokers</li></ul><p><strong>Langestraat 3, 3111 Wezemaal</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Voetbal &nbsp;✦&nbsp; Wielrennen &nbsp;✦&nbsp; Motorcross &nbsp;✦&nbsp; Red Flames &nbsp;✦&nbsp; Mountainbike &nbsp;✦&nbsp; Petanque &nbsp;✦&nbsp; FeestjesVoetbal &nbsp;✦&nbsp; Wielrennen &nbsp;✦&nbsp; Motorcross &nbsp;✦&nbsp; Red Flames &nbsp;✦&nbsp; Mountainbike &nbsp;✦&nbsp; Petanque &nbsp;✦&nbsp; Feestjes &nbsp;✦&nbsp; Voetbal &nbsp;✦&nbsp; Wielrennen &nbsp;✦&nbsp; Motorcross &nbsp;✦&nbsp; Red Flames &nbsp;✦&nbsp; Mountainbike &nbsp;✦&nbsp; Petanque &nbsp;✦&nbsp; FeestjesVoetbal &nbsp;✦&nbsp; Wielrennen &nbsp;✦&nbsp; Motorcross &nbsp;✦&nbsp; Red Flames &nbsp;✦&nbsp; Mountainbike &nbsp;✦&nbsp; Petanque &nbsp;✦&nbsp; Feestjes</div></div>
+
+<section id="aanbod"><p class="eyebrow">Wat er leeft</p><h2>Meer dan een café, een clublokaal voor het dorp</h2><p class="sub">Francine en Sven baten het Sportlokaal al twintig jaar uit als ontmoetingsplaats voor verenigingen. Dit overzicht komt uit de gemeentelijke vermelding, aangevuld als concept.</p>
+<div class="grid"><article class="card"><div class="ic">⚽</div><span class="tag">Voetbal</span><h3>Rapide Wezemaal en de Red Flames</h3><p>Supporters van KFC Rapide Wezemaal en de supportersclub van de Red Flames vinden hier hun vaste stek.</p></article><article class="card"><div class="ic">🚵</div><span class="tag">Mountainbike</span><h3>De Kaa Petaten</h3><p>De mountainbikers vertrekken en eindigen graag waar de pint koud staat.</p></article><article class="card"><div class="ic">🏍️</div><span class="tag">Motorcross</span><h3>Racing Team Cross 2000</h3><p>Motorcrossfans volgen de wedstrijden samen op het grote scherm.</p></article><article class="card"><div class="ic">🎣</div><span class="tag">Vissen</span><h3>De Loempe Vissers</h3><p>Vissersverhalen worden hier aan de toog nog een tikje groter.</p></article><article class="card"><div class="ic">🕊️</div><span class="tag">Duivensport</span><h3>Duivenbond De Eerlijke Duif</h3><p>Ook de duivenmelkers hebben hier hun thuisbasis.</p></article><article class="card"><div class="ic">🎉</div><span class="tag">Feesten</span><h3>Feestjes en activiteiten</h3><p>Muziekinstallatie aanwezig, pannenkoekennamiddagen en thema-avonden door het jaar heen.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Aan de toog en op het scherm</h3><p class="sub">Conceptkaart. Wat er precies op de kaart staat en wat het kost, bevestigt het café zelf.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Drank</button><button class="tab" data-p="p1">Op tv</button><button class="tab" data-p="p2">Activiteiten</button></div><div class="panel on" id="p0"><table><tr><th>Drank</th><th></th></tr><tr><td><strong>Van het vat</strong><br><small>Een frisse pint, zoals het hoort in een sportcafé.</small></td><td class="price">Prijs aan de toog</td></tr><tr><td><strong>Speciale bieren</strong><br><small>Vraag wat er koud staat in de frigo.</small></td><td class="price">Prijs aan de toog</td></tr><tr><td><strong>Fris en koffie</strong><br><small>Voor chauffeurs, wandelaars en vroege vogels.</small></td><td class="price">Prijs aan de toog</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Op tv</th><th></th></tr><tr><td><strong>Voetbal live</strong><br><small>Belgische competitie en grote toernooien op groot scherm.</small></td><td class="price">Concept</td></tr><tr><td><strong>Wielrennen</strong><br><small>Klassiekers en rondes met het hele café.</small></td><td class="price">Concept</td></tr><tr><td><strong>Motorcross en meer</strong><br><small>Grote sportmanifestaties worden geprojecteerd.</small></td><td class="price">Concept</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Activiteiten</th><th></th></tr><tr><td><strong>Pannenkoekennamiddag</strong><br><small>Jaarlijkse traditie voor jong en oud.</small></td><td class="price">Concept</td></tr><tr><td><strong>Thema-avonden</strong><br><small>Van foute boel tot happy hour, zie de aankondigingen.</small></td><td class="price">Concept</td></tr><tr><td><strong>Clubactiviteiten</strong><br><small>Vergaderingen, inschrijvingen en vieringen van verenigingen.</small></td><td class="price">Concept</td></tr></table></div>
+<p class="note">Concept: er is geen actuele drankkaart gevonden. Op de echte site hoort hier de kaart met prijzen en de kalender van wedstrijden en activiteiten.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Welke supporter ben jij?</h3><p class="sub">Kies je sport en je gezelschap. Wij zeggen waar je moet zijn. Spoiler: aan de toog van het Sportlokaal.</p>
+<label>Je sport</label><div class="chips" id="sport"><button class="chip on">Voetbal</button><button class="chip">Wielrennen</button><button class="chip">Motorcross</button><button class="chip">Mountainbike</button><button class="chip">Gewoon gezelligheid</button></div><label>Je komt met</label><div class="chips" id="who"><button class="chip on">De hele club</button><button class="chip">Enkele vrienden</button><button class="chip">Familie</button></div><div class="out" id="out">Voetbal met de hele club: groot scherm aan, pint in de hand. Kom op tijd voor een goede plek.</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over het café</p><h2>Twintig jaar Francine en Sven</h2>
+<p>In hun eigen woorden op de gemeentelijke site: wij, Francine en Sven, baten al twintig jaar café Sportlokaal uit. We zijn een ontmoetingsplaats voor tal van verenigingen en voorzien om alle grote sportmanifestaties te projecteren via een groot scherm en drie tv-toestellen.</p><p>Van de duivenbond tot de mountainbikers en van Rapide Wezemaal tot de Red Flames supportersclub: wie in Wezemaal iets met sport heeft, passeert hier. Er is een aparte verwarmde ruimte voor rokers en een muziekinstallatie voor wie wil feesten.</p>
+<div class="btns"><a class="btn btn-a" href="tel:+32486250804">Bel het café</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Verenigingen eerst</h3><p>Clubs vinden hier een thuis, geen huurzaal.</p></article><article class="card"><h3>Sport op groot scherm</h3><p>Niets missen van de grote wedstrijden.</p></article><article class="card"><h3>Voor jong en oud</h3><p>Actief of passief sporter, iedereen welkom.</p></article><article class="card"><h3>Feestjes kunnen</h3><p>Muziek, vrienden en een toog die meedoet.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Een avond in het Sportlokaal</h3><div class="steps"><div class="step"><b>1</b><h3>Kom binnen</h3><p>Langestraat 3, vlak in het dorp.</p></div><div class="step"><b>2</b><h3>Bestel aan de toog</h3><p>Francine en Sven kennen hun volk.</p></div><div class="step"><b>3</b><h3>Kijk mee</h3><p>Groot scherm en drie tv's, je mist niets.</p></div><div class="step"><b>4</b><h3>Blijf hangen</h3><p>Na de wedstrijd begint het echte nabespreken.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Voetbal</h3><p>Hier komt een echte foto van voetbal bij Sportlokaal Wezemaal. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Wielrennen</h3><p>Hier komt een echte foto van wielrennen bij Sportlokaal Wezemaal. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Motorcross</h3><p>Hier komt een echte foto van motorcross bij Sportlokaal Wezemaal. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Red Flames</h3><p>Hier komt een echte foto van red flames bij Sportlokaal Wezemaal. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>Grote sportwedstrijden op groot scherm en 3 tv's</li><li>Thuisbasis van tal van verenigingen</li><li>Muziekinstallatie voor feestjes</li><li>Aparte verwarmde ruimte voor rokers</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>Sportlokaal Wezemaal</strong><br>Langestraat 3, 3111 Wezemaal</p><p>Telefoon: <a href="tel:+32486250804">+32 486 25 08 04</a></p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>Het dorp kent de weg al</h2><p class="sub">Er is geen publieke score gevonden voor het Sportlokaal. Hieronder staan de troeven zoals de uitbaters ze zelf omschrijven, als concepttekst.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Ontmoetingsplaats</h3><p>Tal van verenigingen hebben hier hun vaste stek.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Alles op scherm</h3><p>Grote sportwedstrijden via groot scherm en drie tv's.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Warm onthaal</h3><p>Twintig jaar dezelfde uitbaters, dat zegt genoeg.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Rapide Wezemaal en de Red Flames: zo pak je het aan</h3><p>Supporters van KFC Rapide Wezemaal en de supportersclub van de Red Flames vinden hier hun vaste stek.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Sportlokaal Wezemaal het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>De Kaa Petaten: zo pak je het aan</h3><p>De mountainbikers vertrekken en eindigen graag waar de pint koud staat.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Sportlokaal Wezemaal het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Racing Team Cross 2000: zo pak je het aan</h3><p>Motorcrossfans volgen de wedstrijden samen op het grote scherm.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Sportlokaal Wezemaal het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van Sportlokaal Wezemaal. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>Wanneer is het café open?</summary><p>Online staat: elke dag open vanaf 10 uur, sluitingsdag maandag. Sluitingsuren verschillen per bron, dus bevestig ze bij het café.</p></details><details><summary>Kan ik een feestje geven in het café?</summary><p>Er is een muziekinstallatie ter beschikking. Bespreek datum en formule met Francine en Sven via +32 486 25 08 04.</p></details><details><summary>Welke wedstrijden worden uitgezonden?</summary><p>Alle grote sportmanifestaties kunnen geprojecteerd worden. Check de aankondigingen voor het programma.</p></details><details><summary>Is er een terras of petanque?</summary><p>Online vermeldingen spreken over petanqueactiviteiten met zomerterras in het lokale programma. Te bevestigen.</p></details><details><summary>Kan onze vereniging hier terecht?</summary><p>Dat is precies waar het Sportlokaal voor staat. Bel even om kennis te maken.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Tot aan de toog</h2>
+<p class="sub">Langestraat 3 in Wezemaal. Bel voor een feestje, een clubactiviteit of gewoon om te vragen wat er op tv is.</p>
+<p><strong>Sportlokaal Wezemaal</strong><br>Langestraat 3, 3111 Wezemaal</p>
+<p>Telefoon: <a href="tel:+32486250804">+32 486 25 08 04</a></p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=Sportlokaal+Wezemaal+Langestraat+3+3111+Wezemaal" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="tel:+32486250804">Bel het café</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag</td><td>Gesloten (te bevestigen)</td></tr><tr><td>Dinsdag tot zondag</td><td>Open vanaf 10.00 uur (sluitingsuur te bevestigen)</td></tr></table>
+<p class="note">Bronnen verschillen over het sluitingsuur, van 23.00 tot 4.00 uur. Bevestig de echte uren bij het café.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">SPORTLOKAAL <span>WEZEMAAL</span></a><p>Café en clublokaal in de Langestraat in Wezemaal, al 20 jaar Francine en Sven.</p></div>
+<div><h3>Contact</h3><p>Langestraat 3, 3111 Wezemaal<br>Telefoon: <a href="tel:+32486250804">+32 486 25 08 04</a></p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van Sportlokaal Wezemaal. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="tel:+32486250804">Bel het café</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var s=document.querySelector('#sport .on').textContent,w=document.querySelector('#who .on').textContent.toLowerCase();var m={'Voetbal':'groot scherm aan, pint in de hand. Kom op tijd voor een goede plek','Wielrennen':'klassieker op tv en daarna zelf de benen strekken rond Wezemaal','Motorcross':'samen met de supporters van Racing Team Cross 2000 naar het scherm kijken','Mountainbike':'eerst rijden met De Kaa Petaten, daarna bijtanken aan de toog','Gewoon gezelligheid':'een vaste plek aan de toog en verhalen die vanzelf komen'};document.getElementById('out').textContent=s+' met '+w+': '+m[s]+'. Langestraat 3, Wezemaal.'};
+</script></body></html>

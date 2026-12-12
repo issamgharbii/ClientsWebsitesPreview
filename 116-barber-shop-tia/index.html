@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barber shop TIA Bonheiden</title><meta name="description" content="Conceptwebsite voor Barber shop TIA in Bonheiden: herenknipbeurten, baardverzorging, openingsuren en contact."><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Arial Narrow',Arial,sans-serif;color:#ece5d8;background:#111;line-height:1.6;padding-bottom:56px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#111;border-bottom:1px solid #333;position:sticky;top:0;z-index:9}
+.logo{font-size:1.5rem;font-weight:900;letter-spacing:.14em}.logo span{color:#c9a24b}nav a{color:#ece5d8;text-decoration:none;margin-left:16px;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem}
+.hero{padding:84px 6vw;text-align:center;background:radial-gradient(ellipse at 50% -10%,#3a2f1a,#111 65%)}
+.hero h1{font-size:clamp(3rem,10vw,7rem);line-height:.92;margin:.15em 0;text-transform:uppercase;letter-spacing:.02em}
+.hero h1 span{color:#c9a24b}.pole{width:14px;height:110px;margin:0 auto 22px;border-radius:8px;background:repeating-linear-gradient(45deg,#c0392b 0 14px,#ece5d8 14px 28px,#2456a6 28px 42px)}
+.btn{display:inline-block;background:#c9a24b;color:#111;font-weight:900;padding:15px 30px;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;margin:8px 6px;border:0;cursor:pointer;font:inherit}
+.btn.line{background:transparent;color:#ece5d8;border:2px solid #ece5d8}
+.stars{color:#c9a24b;letter-spacing:.25em}section{padding:60px 6vw;max-width:1100px;margin:auto}
+h2{font-size:clamp(2rem,5vw,3.2rem);text-transform:uppercase;line-height:1;margin-top:0}h2 span{color:#c9a24b}
+.menu{background:#1a1a1a;border:1px solid #333;padding:10px 30px}
+.row{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px dashed #444}.row:last-child{border:0}
+.row b{font-size:1.25rem;text-transform:uppercase;letter-spacing:.05em}.price{color:#c9a24b;font-weight:900;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#1a1a1a;border-top:4px solid #c9a24b;padding:26px}
+.quiz button{display:block;width:100%;text-align:left;background:#1a1a1a;color:#ece5d8;border:1px solid #444;padding:16px 20px;margin:10px 0;cursor:pointer;font:inherit;font-size:1.05rem}
+.quiz button:hover{border-color:#c9a24b}.out{background:#241d10;border-left:5px solid #c9a24b;padding:22px;margin-top:16px}
+table{width:100%;border-collapse:collapse;background:#1a1a1a}td{padding:14px 20px;border-bottom:1px solid #333}tr.today{color:#c9a24b;font-weight:900}
+details{background:#1a1a1a;padding:18px 24px;margin:10px 0}summary{cursor:pointer;font-weight:700}
+footer{background:#0a0a0a;color:#9a917f;padding:38px 6vw}.concept{font-size:.85rem}
+.sticky{position:fixed;bottom:0;left:0;right:0;display:flex;z-index:9}.sticky a{flex:1;text-align:center;padding:15px;background:#c9a24b;color:#111;font-weight:900;text-decoration:none;text-transform:uppercase}
+@media(max-width:760px){nav{display:none}}
+</style></head><body>
+<header><div class="logo">BARBER SHOP <span>TIA</span></div><nav><a href="#diensten">Diensten</a><a href="#stijl">Stijltest</a><a href="#uren">Uren</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><div class="pole" aria-hidden="true"></div>
+<p style="letter-spacing:.3em;text-transform:uppercase;color:#c9a24b">Bonheiden, Dorp 80</p>
+<h1>Scherp haar.<br><span>Scherpe baard.</span><br>Geen gedoe.</h1>
+<p style="max-width:34em;margin:auto;font-size:1.15rem">Professionele en zorgvuldige behandeling van haar en baard, in een gastvrije en ontspannen sfeer. Er wordt geluisterd naar wat u wilt, u krijgt deskundig advies en een kop koffie erbij.</p>
+<p><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4,9 op 5</strong> uit 65 beoordelingen</p>
+<a class="btn" href="tel:+32465667005">Bel 0465 66 70 05</a><a class="btn line" href="#uren">Openingsuren</a>
+<p id="openNu" style="font-weight:900;color:#c9a24b"></p></div>
+
+<section id="diensten"><h2>Diensten <span>en prijzen</span></h2>
+<p>De diensten hieronder passen bij wat klanten beschrijven. De prijzen zijn online niet bevestigd en staan daarom als te bevestigen. Zodra de zaak de echte lijst doorgeeft, komt die hier te staan, want een barbershop zonder prijslijst online laat klanten gissen.</p>
+<div class="menu">
+<div class="row"><div><b>Knipbeurt heren</b><br>Klassiek of modern, afgewerkt en gestyled. Advies over wat bij uw haar en gezicht past inbegrepen.</div><div class="price">Te bevestigen</div></div>
+<div class="row"><div><b>Baard trimmen en vormen</b><br>Strakke lijnen, verzorgde baard, afgewerkt zoals het hoort.</div><div class="price">Te bevestigen</div></div>
+<div class="row"><div><b>Haar en baard samen</b><br>De volledige behandeling in een keer. U stapt buiten als herboren.</div><div class="price">Te bevestigen</div></div>
+<div class="row"><div><b>Zonder afspraak</b><br>Volgens klanten kunt u hier ook zonder afspraak terecht, tegen een goede prijs. Op drukke momenten kan wachten nodig zijn.</div><div class="price">Walk in</div></div>
+</div></section>
+
+<section><div class="grid">
+<div class="card"><h3>Er wordt geluisterd</h3><p>Klanten vermelden dat er goed naar hun wensen wordt geluisterd en dat het advies deskundig is. Geen standaardkapsel voor iedereen.</p></div>
+<div class="card"><h3>Ontspannen sfeer</h3><p>Vriendelijke ontvangst, verzorgde service en een kop koffie. Even een halfuur voor uzelf.</p></div>
+<div class="card"><h3>Ook op zondag open</h3><p>Zondagvoormiddag en vroege namiddag open, handig als de werkweek vol zit. Maandag is de rustdag.</p></div>
+</div></section>
+
+<section id="stijl"><h2>Welke stijl <span>past bij u?</span></h2>
+<p>Beantwoord drie vragen en krijg een suggestie om aan de barber te tonen. Het echte advies krijgt u natuurlijk in de stoel.</p>
+<div class="quiz" id="quiz"></div><div class="out" id="uit">Uw suggestie verschijnt hier na de laatste vraag.</div></section>
+
+<section id="uren"><h2>Openings<span>uren</span></h2>
+<table id="urenTabel">
+<tr data-d="1"><td>Maandag</td><td>Gesloten</td></tr>
+<tr data-d="2"><td>Dinsdag</td><td>9.00 tot 18.30 uur</td></tr>
+<tr data-d="3"><td>Woensdag</td><td>9.00 tot 18.30 uur</td></tr>
+<tr data-d="4"><td>Donderdag</td><td>9.00 tot 18.30 uur</td></tr>
+<tr data-d="5"><td>Vrijdag</td><td>9.00 tot 18.30 uur</td></tr>
+<tr data-d="6"><td>Zaterdag</td><td>9.00 tot 18.30 uur</td></tr>
+<tr data-d="0"><td>Zondag</td><td>9.00 tot 15.00 uur</td></tr></table>
+<p style="font-size:.9rem">Uren volgens online vermeldingen, te bevestigen door de zaak. Feestdagen kunnen afwijken.</p></section>
+
+<section><h2>Veelgestelde vragen</h2>
+<details><summary>Moet ik reserveren?</summary><p>Klanten zeggen dat u zonder afspraak terechtkunt. Wilt u zeker zijn van uw moment, bel dan even op 0465 66 70 05. Een boekingsplatform vermeldt de zaak, maar geeft zelf aan dat ze er niet bij aangesloten is, dus online boeken beloven wij hier niet.</p></details>
+<details><summary>Waar vind ik foto's van het werk?</summary><p>Op Instagram onder barbershop_tia. Op de echte site horen de beste foto's hier te staan, zodat u niet hoeft door te klikken.</p></details>
+<details><summary>Is er nog een vestiging?</summary><p>Een andere vermelding noemt een adres aan de Mechelsesteenweg in Bonheiden. Of dat een tweede vestiging, een oud adres of een fout is, moet de zaak bevestigen voor het hier komt te staan.</p></details>
+<details><summary>Kan ik met kaart betalen?</summary><p>Betaalmogelijkheden zijn online niet bevestigd. Vraag het gerust bij aankomst of aan de telefoon.</p></details>
+</section>
+
+<section id="contact"><h2>Contact</h2><div class="grid">
+<div class="card"><h3>Adres</h3><p>Dorp 80<br>2820 Bonheiden</p></div>
+<div class="card"><h3>Telefoon</h3><p><a href="tel:+32465667005" style="color:#c9a24b">0465 66 70 05</a></p></div>
+<div class="card"><h3>Instagram</h3><p>barbershop_tia<br>Voor recente foto's en updates van de zaak zelf.</p></div>
+</div></section>
+
+<section class="extra-sectie"><h2>Meer over Barber shop TIA</h2>
+<p>Een goede website doet meer dan een adres tonen. Ze neemt twijfel weg, beantwoordt de vragen die klanten anders aan de telefoon stellen en laat zien waarom mensen hier terugkomen. Hieronder staat hoe dat er voor Barber shop TIA uitziet, met aandacht voor uw stijl en voor de details die in de praktijk het verschil maken. Alle concrete gegevens in dit concept, zoals uren, prijzen en diensten, worden voor publicatie door de eigenaar nagekeken en waar nodig gecorrigeerd.</p>
+<div class="grid"><div class="card"><h3>Luisteren voor er geknipt wordt</h3><p>Klanten benadrukken dat er goed naar hun wensen wordt geluisterd. Dat klinkt vanzelfsprekend, maar het is precies waar veel barbershops het laten liggen.</p></div><div class="card"><h3>Advies dat bij u past</h3><p>Deskundig advies over haar en baard, afgestemd op uw gezicht, haarstructuur en hoe u het thuis wilt bijhouden.</p></div><div class="card"><h3>Zorgvuldig vakwerk</h3><p>Een professionele en zorgvuldige behandeling, zo beschrijven bezoekers het. Strakke lijnen en een afwerking die klopt.</p></div><div class="card"><h3>Sfeer om te blijven</h3><p>Gastvrij en ontspannen, met een vriendelijke ontvangst en een kop koffie. Een barbershop waar u graag binnenstapt.</p></div><div class="card"><h3>Eerlijke prijs</h3><p>Bezoekers noemen de prijs goed. De exacte prijslijst hoort op de echte site te staan, zodat u vooraf weet waar u aan toe bent.</p></div><div class="card"><h3>Zonder afspraak welkom</h3><p>Volgens klanten kunt u ook zonder afspraak terecht. Handig als uw agenda onvoorspelbaar is, al kan er op piekmomenten wachttijd zijn.</p></div><div class="card"><h3>Zondag open</h3><p>Open op zondag tot 15 uur, gesloten op maandag. Wie in de week geen tijd vindt, heeft in het weekend een extra kans.</p></div><div class="card"><h3>Sterke score</h3><p>4,9 op 5 uit 65 beoordelingen is een score waar een zaak trots op mag zijn, en een reden om ze zichtbaar op de site te zetten.</p></div></div></section>
+<section><h2>Goed voorbereid komen</h2>
+<p>Vink af wat u al klaar heeft. Hoe vollediger uw vraag, hoe sneller en juister het antwoord. Dit lijstje blijft in uw browser, er wordt niets verzonden of bewaard.</p>
+<ul style="list-style:none;padding:0"><li><label><input type="checkbox" class="xck" style="width:auto"> Foto van de stijl die u wilt</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Vertel hoe u uw haar thuis draagt</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Meld gevoelige huid bij baardwerk</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Kom op tijd als u gereserveerd heeft</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Vraag advies over bijhouden thuis</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Betaalwijze vooraf even checken</label></li></ul>
+<p><strong class="xscore">0 van 6 afgevinkt.</strong></p></section>
+<section><h2>Nog meer vragen, eerlijke antwoorden</h2><details><summary>Hoe lang duurt een knipbeurt?</summary><p>Reken op een halfuur voor haar alleen, langer met baard erbij. Exacte tijden bevestigt de zaak bij de prijslijst.</p></details><details><summary>Knippen jullie ook kinderen?</summary><p>Dat is online niet bevestigd. Bel even om te vragen vanaf welke leeftijd kinderen welkom zijn.</p></details><details><summary>Kan ik een foto tonen van wat ik wil?</summary><p>Graag zelfs. Een foto zegt meer dan tien woorden over lengte en stijl.</p></details><details><summary>Verkopen jullie producten voor thuis?</summary><p>Dat is online niet vermeld. Vraag in de shop wat bij uw haar of baard past.</p></details>
+<p style="font-size:.92rem">Staat uw vraag er niet bij? Bel gerust. Een kort telefoontje voorkomt misverstanden en u weet meteen waar u aan toe bent. En als eigenaar van deze zaak: dit concept toont hoe uw echte website eruit kan zien, met uw eigen foto's, uw echte prijzen en uw bevestigde openingsuren op de plekken waar hier nu te bevestigen staat.</p></section>
+<script>document.querySelectorAll('.xck').forEach(function(c){c.onchange=function(){var n=document.querySelectorAll('.xck:checked').length;document.querySelector('.xscore').textContent=n+' van 6 afgevinkt.'+(n===6?' Helemaal klaar.':'');}});</script>
+
+<section class="overzicht-sectie"><h2>Overzicht in een oogopslag</h2>
+<p>Een barbershop leeft van vertrouwen: u geeft uw haar en baard in handen van iemand anders en wilt scherp weer buiten stappen. Bij Barber shop TIA in Bonheiden beschrijven klanten precies dat: professioneel en zorgvuldig werk, goed luisteren, deskundig advies, een ontspannen sfeer en een kop koffie. De score van 4,9 op 5 uit 65 beoordelingen zegt de rest. Wat ontbreekt, is een eigen site met prijslijst en uren, in plaats van alleen Instagram. Dit concept toont hoe dat eruit kan zien, stoer en duidelijk.</p>
+<table style="width:100%;border-collapse:collapse"><tr><td><strong>Onderdeel</strong></td><td><strong>Wat het inhoudt</strong></td><td><strong>Handig om klaar te hebben</strong></td></tr><tr><td><strong>Knipbeurt heren</strong></td><td>Klassiek of modern, afgewerkt en gestyled</td><td>Foto van gewenste stijl</td></tr><tr><td><strong>Baard trimmen</strong></td><td>Vormen en strakke lijnen</td><td>Gewenste lengte</td></tr><tr><td><strong>Haar en baard</strong></td><td>Volledige behandeling in een keer</td><td>Extra tijd voorzien</td></tr><tr><td><strong>Advies</strong></td><td>Wat past bij haar, gezicht en leven</td><td>Hoe u het thuis draagt</td></tr><tr><td><strong>Walk in</strong></td><td>Zonder afspraak volgens klanten</td><td>Reken op mogelijke wachttijd</td></tr><tr><td><strong>Reserveren</strong></td><td>Telefonisch op 0465 66 70 05</td><td>Gewenst moment</td></tr><tr><td><strong>Zondag</strong></td><td>Open tot 15 uur volgens vermeldingen</td><td>Vroeg komen is slim</td></tr><tr><td><strong>Foto's</strong></td><td>Recent werk op Instagram</td><td>Account barbershop_tia</td></tr></table>
+<p style="font-size:.92rem">Dit overzicht is een concept. Diensten, uren en prijzen worden voor publicatie door de eigenaar bevestigd, aangevuld met eigen foto's en waar nodig gecorrigeerd. Zo wordt deze pagina van een voorbeeld een echte website waar klanten op kunnen vertrouwen en waar de zaak trots op kan zijn.</p></section>
+
+<section class="buurt-sectie"><h2>Thuis in Bonheiden centrum</h2><p>Op Dorp 80 zit Barber shop TIA midden in Bonheiden, op wandelafstand voor wie in het centrum woont en makkelijk te vinden voor wie van Rijmenam of Muizen komt. Met uren tot 18.30 uur en zondagopening past de shop bij werkende klanten. Een eigen site naast Instagram zorgt dat ook wie geen sociale media gebruikt de prijslijst, uren en het telefoonnummer vindt.</p>
+<p>Deze conceptwebsite is gemaakt als voorbeeld van hoe een eigen, moderne site eruit kan zien: snel op de gsm, duidelijk over diensten en uren, met een belknop die altijd binnen duimbereik is en zonder verzonnen prijzen of beloftes. Wat hier als te bevestigen staat, wordt in de echte versie vervangen door de gegevens van de eigenaar zelf, aangevuld met eigen foto's. Zo blijft de site eerlijk voor klanten en makkelijk bij te houden voor de zaak.</p></section>
+<footer><p><strong>Barber shop TIA, Bonheiden</strong></p><p class="concept">Concept en voorbeeldwebsite, niet de officiele website van deze zaak. Gegevens, uren en prijzen moeten door de eigenaar bevestigd worden voor publicatie.</p></footer>
+<div class="sticky"><a href="tel:+32465667005">Bel de barbershop</a></div>
+
+<script>
+const uren={0:[9,15],1:null,2:[9,18.5],3:[9,18.5],4:[9,18.5],5:[9,18.5],6:[9,18.5]};
+const nu=new Date(),d=nu.getDay(),t=nu.getHours()+nu.getMinutes()/60;
+const rij=document.querySelector('#urenTabel tr[data-d="'+d+'"]');if(rij)rij.classList.add('today');
+document.getElementById('openNu').textContent=uren[d]&&t>=uren[d][0]&&t<uren[d][1]?'Volgens de vermelde uren nu open.':'Volgens de vermelde uren nu gesloten. Bel gerust voor de zekerheid.';
+const vragen=[['Hoeveel tijd wilt u thuis aan uw haar besteden?',['Zo weinig mogelijk','Een paar minuten is prima','Ik style graag']],
+['Wat past bij uw werk en leven?',['Strak en verzorgd','Casual en makkelijk','Ik mag opvallen']],
+['En de baard?',['Geen baard','Kort en strak','Volle baard, goed gevormd']]];
+let stap=0,keuzes=[];const quiz=document.getElementById('quiz');
+function toon(){if(stap>=vragen.length){document.getElementById('uit').textContent='Suggestie om te bespreken: '+(keuzes[0]===0?'een korte, onderhoudsarme snit met nette contouren':keuzes[0]===1?'een snit met wat lengte bovenop die u snel in model brengt':'een snit met structuur en lengte om mee te spelen')+', '+(keuzes[1]===0?'strak afgewerkt':keuzes[1]===1?'natuurlijk en los':'met een duidelijk eigen karakter')+(keuzes[2]===0?'.':' en de baard '+(keuzes[2]===1?'kort en strak bijgewerkt.':'vol gehouden en zorgvuldig gevormd.'))+' Toon dit aan de barber en verfijn samen.';quiz.innerHTML='';return}
+quiz.innerHTML='<p style="font-size:1.2rem;font-weight:700">'+vragen[stap][0]+'</p>'+vragen[stap][1].map((a,i)=>'<button data-i="'+i+'">'+a+'</button>').join('');
+quiz.querySelectorAll('button').forEach(b=>b.onclick=()=>{keuzes.push(+b.dataset.i);stap++;toon()})}
+toon();
+</script></body></html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garage Verbelen Aarschot, avond en weekendgarage</title><meta name="description" content="Conceptwebsite voor Garage Verbelen in Aarschot: alle merken, computerdiagnose, carrosserie, aanhangers en bandenservice, open tot middernacht op weekdagen."><style>
+*{box-sizing:border-box}body{margin:0;font-family:Verdana,Geneva,sans-serif;color:#e8ecdf;background:#161a14;line-height:1.65;padding-bottom:56px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#161a14;border-bottom:1px solid #2c332a;position:sticky;top:0;z-index:9}
+.logo{font-weight:900;letter-spacing:.1em;font-size:1.25rem}.logo span{color:#a8d93a}nav a{color:#e8ecdf;text-decoration:none;margin-left:16px;font-size:.88rem}
+.hero{padding:80px 6vw;background:linear-gradient(180deg,#0e120d,#1e2a1a 70%,#161a14)}
+.hero h1{font-size:clamp(2.6rem,7.5vw,5.2rem);line-height:1.02;margin:.2em 0;max-width:13em}
+.hero h1 span{color:#a8d93a}.kicker{letter-spacing:.28em;text-transform:uppercase;color:#a8d93a;font-size:.76rem;font-weight:800}
+.btn{display:inline-block;background:#a8d93a;color:#161a14;font-weight:900;padding:15px 26px;border-radius:6px;text-decoration:none;margin:8px 8px 8px 0;border:0;cursor:pointer;font:inherit}
+.btn.line{background:transparent;color:#e8ecdf;border:2px solid #e8ecdf}
+.stars{color:#f2c14e;letter-spacing:.2em}section{padding:60px 6vw;max-width:1120px;margin:auto}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem);line-height:1.1;margin-top:0}h2 span{color:#a8d93a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#1e241c;border:1px solid #2c332a;border-radius:12px;padding:26px}
+.clock{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.slot{background:#1e241c;border:1px solid #3a4636;border-radius:12px;padding:18px 22px}.slot b{color:#a8d93a;font-size:1.3rem;display:block}
+table{width:100%;border-collapse:collapse;background:#1e241c;border-radius:12px;overflow:hidden}td{padding:14px 20px;border-bottom:1px solid #2c332a}tr.today{color:#a8d93a;font-weight:900}
+.sym{display:flex;flex-wrap:wrap;gap:10px}.sym button{padding:12px 18px;border-radius:30px;border:2px solid #a8d93a;background:transparent;color:#e8ecdf;font-weight:700;cursor:pointer}
+.sym button.on{background:#a8d93a;color:#161a14}.out{background:#1e241c;border-left:5px solid #a8d93a;padding:22px;margin-top:18px;white-space:pre-wrap}
+label{display:block;font-weight:800;margin:16px 0 6px}input,select,textarea{width:100%;padding:13px;border:1px solid #3a4636;border-radius:8px;background:#1e241c;color:#e8ecdf;font:inherit}
+details{background:#1e241c;border-radius:10px;padding:18px 24px;margin:10px 0}summary{cursor:pointer;font-weight:800}
+footer{background:#0e120d;color:#9aa78f;padding:38px 6vw}.concept{font-size:.85rem}
+.sticky{position:fixed;bottom:0;left:0;right:0;display:flex;z-index:9}.sticky a{flex:1;text-align:center;padding:15px;background:#a8d93a;color:#161a14;font-weight:900;text-decoration:none}.sticky a:last-child{background:#25d366}
+@media(max-width:760px){nav{display:none}}
+</style></head><body>
+<header><div class="logo">GARAGE <span>VERBELEN</span></div><nav><a href="#diensten">Diensten</a><a href="#uren">Uren</a><a href="#vraag">Vraag stellen</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><p class="kicker">Aarschot, Steenweg op Sint-Joris-Winge 69</p>
+<h1>Overdag werken.<br><span>'s Avonds uw auto laten herstellen.</span></h1>
+<p style="max-width:38em;font-size:1.15rem">Garage Verbelen onderhoudt en herstelt alle merken, met moderne computerdiagnose en tegen betaalbare prijzen. Bijzonder aan deze garage: de uren. Op weekdagen open vanaf 17 uur tot middernacht, in het weekend de hele dag.</p>
+<p><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>4,7 op 5</strong> uit 23 beoordelingen</p>
+<a class="btn" href="tel:+32479022685">Bel 0479 02 26 85</a><a class="btn line" href="#vraag">Stel uw vraag</a>
+<p id="openNu" style="font-weight:900;color:#a8d93a"></p>
+<div class="clock"><div class="slot"><b>Ma tot vr</b>17.00 tot 24.00 uur</div><div class="slot"><b>Za en zo</b>8.00 tot 22.00 uur</div><div class="slot"><b>Alle merken</b>onderhoud en herstelling</div></div></div>
+
+<section id="diensten"><h2>Wat wij <span>voor u doen</span></h2>
+<div class="grid">
+<div class="card"><h3>Onderhoud en herstelling</h3><p>Alle merken, van klein onderhoud tot grotere herstellingen. Eerst diagnose, dan pas onderdelen vervangen.</p></div>
+<div class="card"><h3>Moderne computerdiagnose</h3><p>Waarschuwingslampje of elektronische storing? De diagnoseapparatuur leest uit wat de auto zelf vertelt.</p></div>
+<div class="card"><h3>Carrosserie en laswerk</h3><p>Schade of roest die gelast moet worden? Laat het inschatten, ook voor oudere wagens waar een merkdealer snel afhaakt.</p></div>
+<div class="card"><h3>Aanhangers</h3><p>Onderhoud en herstelling van aanhangers, zodat u veilig de baan op kunt met uw lading.</p></div>
+<div class="card"><h3>Bandenservice</h3><p>Controle, wisselen en advies over uw banden, ook 's avonds na het werk.</p></div>
+<div class="card"><h3>Betaalbare prijzen</h3><p>Zo omschrijft de garage zichzelf, en de beoordelingen spreken dat niet tegen. Vraag vooraf naar een inschatting.</p></div>
+</div></section>
+
+<section><h2>Wat scheelt er <span>aan uw auto?</span></h2>
+<p>Klik op uw probleem en lees wat u best noteert voor u belt of appt. Dat maakt de diagnose sneller en goedkoper.</p>
+<div class="sym"><button data-s="0">Lampje op dashboard</button><button data-s="1">Vreemd geluid</button><button data-s="2">Start niet of moeilijk</button><button data-s="3">Roest of schade</button><button data-s="4">Aanhanger probleem</button><button data-s="5">Banden</button></div>
+<div class="out" id="uit">Kies hierboven wat er speelt.</div></section>
+
+<section id="uren"><h2>Openings<span>uren</span></h2>
+<p>Deze uren zijn de troef van Garage Verbelen: wie overdag werkt, kan 's avonds en in het weekend terecht.</p>
+<table id="urenTabel">
+<tr data-d="1"><td>Maandag</td><td>17.00 tot 24.00 uur</td></tr>
+<tr data-d="2"><td>Dinsdag</td><td>17.00 tot 24.00 uur</td></tr>
+<tr data-d="3"><td>Woensdag</td><td>17.00 tot 24.00 uur</td></tr>
+<tr data-d="4"><td>Donderdag</td><td>17.00 tot 24.00 uur</td></tr>
+<tr data-d="5"><td>Vrijdag</td><td>17.00 tot 24.00 uur</td></tr>
+<tr data-d="6"><td>Zaterdag</td><td>8.00 tot 22.00 uur</td></tr>
+<tr data-d="0"><td>Zondag</td><td>8.00 tot 22.00 uur</td></tr></table>
+<p style="font-size:.9rem">Uren volgens online vermeldingen en de Facebookpagina, te bevestigen door de garage. Een afspraak maken blijft aangeraden, zeker laat op de avond.</p></section>
+
+<section id="vraag"><h2>Stel uw vraag <span>in een minuut</span></h2>
+<label>Uw naam</label><input id="naam" placeholder="Naam">
+<label>Merk, model en bouwjaar</label><input id="auto" placeholder="Bijvoorbeeld Volkswagen Golf, 2016">
+<label>Wat is er aan de hand?</label><textarea id="probleem" rows="4" placeholder="Beschrijf kort het probleem en sinds wanneer..."></textarea>
+<label>Wanneer past het u?</label><select id="wanneer"><option>Een weekdagavond</option><option>Zaterdag</option><option>Zondag</option><option>Zo snel mogelijk, het is dringend</option></select>
+<button class="btn" id="maak">Zet mijn bericht klaar</button>
+<div class="out" id="tekst">Uw bericht verschijnt hier, klaar voor WhatsApp of e-mail.</div>
+<p><a class="btn" id="wa" href="https://wa.me/32479022685" target="_blank" rel="noopener">Stuur via WhatsApp</a>
+<a class="btn line" id="mail" href="mailto:verbelen_sven@hotmail.com">Mail naar de garage</a></p>
+<p style="font-size:.9rem">WhatsApp wordt door de garage zelf als contactkanaal vermeld. U verstuurt het bericht zelf, er wordt niets automatisch verzonden.</p></section>
+
+<section><h2>Veelgestelde vragen</h2>
+<details><summary>Echt open tot middernacht?</summary><p>Volgens de online vermeldingen wel, op weekdagen van 17 tot 24 uur. Maak wel een afspraak, dan staat de brug voor u klaar en rijdt u niet voor niets.</p></details>
+<details><summary>Werken jullie op alle merken?</summary><p>Ja, onderhoud en herstelling van alle merken, met moderne computerdiagnose.</p></details>
+<details><summary>Kan ik ook met een aanhanger terecht?</summary><p>Ja, aanhangers staan expliciet in het aanbod. Beschrijf in uw bericht wat er scheelt, dan wordt de juiste tijd voorzien.</p></details>
+<details><summary>Hoe bereik ik de garage het snelst?</summary><p>Bel op 0479 02 26 85 of stuur een WhatsApp. Mailen kan naar verbelen_sven@hotmail.com. Updates verschijnen ook op de Facebookpagina.</p></details>
+</section>
+
+<section id="contact"><h2>Contact</h2><div class="grid">
+<div class="card"><h3>Adres</h3><p>Steenweg op Sint-Joris-Winge 69<br>3200 Aarschot</p></div>
+<div class="card"><h3>Telefoon en WhatsApp</h3><p><a href="tel:+32479022685" style="color:#a8d93a">0479 02 26 85</a></p></div>
+<div class="card"><h3>E-mail en Facebook</h3><p><a href="mailto:verbelen_sven@hotmail.com" style="color:#a8d93a">verbelen_sven@hotmail.com</a><br>Facebook: Garage Verbelen</p></div>
+</div></section>
+
+<section class="extra-sectie"><h2>Meer over Garage Verbelen</h2>
+<p>Een goede website doet meer dan een adres tonen. Ze neemt twijfel weg, beantwoordt de vragen die klanten anders aan de telefoon stellen en laat zien waarom mensen hier terugkomen. Hieronder staat hoe dat er voor Garage Verbelen uitziet, met aandacht voor uw auto en voor de details die in de praktijk het verschil maken. Alle concrete gegevens in dit concept, zoals uren, prijzen en diensten, worden voor publicatie door de eigenaar nagekeken en waar nodig gecorrigeerd.</p>
+<div class="grid"><div class="card"><h3>Uren die bij uw leven passen</h3><p>De meeste garages sluiten als u thuiskomt van het werk. Garage Verbelen opent dan pas: weekdagen van 17 tot 24 uur, weekend van 8 tot 22 uur. Dat is het hele concept, en het werkt.</p></div><div class="card"><h3>Diagnose voor vervanging</h3><p>Moderne computerdiagnose leest de auto uit voor er onderdelen vervangen worden. Dat voorkomt dure gokken en onnodige stukken.</p></div><div class="card"><h3>Alle merken, een adres</h3><p>Of u nu met een kleine stadsauto of een gezinswagen rijdt, onderhoud en herstelling gebeuren hier voor alle merken.</p></div><div class="card"><h3>Laswerk en carrosserie</h3><p>Roest aan dorpels of schade aan de carrosserie hoeft niet het einde van uw wagen te betekenen. Laat inschatten wat herstelbaar is.</p></div><div class="card"><h3>Aanhangers erbij</h3><p>Wie een aanhanger heeft, weet dat verlichting, remmen en lagers aandacht vragen. Hier kunt u er ook mee terecht.</p></div><div class="card"><h3>Bandenservice in de avond</h3><p>Banden wisselen of controleren na het werk, in plaats van een halve dag verlof te nemen voor een klus van een halfuur.</p></div><div class="card"><h3>Betaalbaar als uitgangspunt</h3><p>De garage omschrijft zichzelf als betaalbaar en de score van 4,7 op 5 uit 23 beoordelingen suggereert dat klanten dat zo ervaren.</p></div><div class="card"><h3>Bereikbaar zoals u wilt</h3><p>Bellen, WhatsApp of mail: u kiest het kanaal dat u het best past. Updates en nieuws verschijnen op Facebook.</p></div></div></section>
+<section><h2>Goed voorbereid komen</h2>
+<p>Vink af wat u al klaar heeft. Hoe vollediger uw vraag, hoe sneller en juister het antwoord. Dit lijstje blijft in uw browser, er wordt niets verzonden of bewaard.</p>
+<ul style="list-style:none;padding:0"><li><label><input type="checkbox" class="xck" style="width:auto"> Merk, model en bouwjaar</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Beschrijving van het probleem</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Foto van dashboardlampjes</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Onderhoudsboekje als u dat heeft</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Wanneer het u past, avond of weekend</label></li><li><label><input type="checkbox" class="xck" style="width:auto"> Uw telefoonnummer voor terugkoppeling</label></li></ul>
+<p><strong class="xscore">0 van 6 afgevinkt.</strong></p></section>
+<section><h2>Nog meer vragen, eerlijke antwoorden</h2><details><summary>Moet ik altijd een afspraak maken?</summary><p>Aangeraden, zeker laat op de avond. Zo staat de brug klaar en wordt uw auto niet half afgewerkt achtergelaten.</p></details><details><summary>Doen jullie ook onderhoud volgens fabrieksschema?</summary><p>Vraag dat bij uw afspraak en breng het onderhoudsboekje mee. Dan wordt besproken wat er nodig is voor uw wagen en kilometerstand.</p></details><details><summary>Kan ik wachten tijdens de herstelling?</summary><p>Dat hangt af van het werk. Vraag vooraf hoe lang het duurt, dan plant u uw avond er rond.</p></details><details><summary>Wat als mijn auto niet meer rijdt?</summary><p>Bel of app eerst. Samen wordt bekeken hoe de wagen veilig tot bij de garage raakt, in plaats van te blijven doorrijden met schade.</p></details>
+<p style="font-size:.92rem">Staat uw vraag er niet bij? Bel gerust. Een kort telefoontje voorkomt misverstanden en u weet meteen waar u aan toe bent. En als eigenaar van deze zaak: dit concept toont hoe uw echte website eruit kan zien, met uw eigen foto's, uw echte prijzen en uw bevestigde openingsuren op de plekken waar hier nu te bevestigen staat.</p></section>
+<script>document.querySelectorAll('.xck').forEach(function(c){c.onchange=function(){var n=document.querySelectorAll('.xck:checked').length;document.querySelector('.xscore').textContent=n+' van 6 afgevinkt.'+(n===6?' Helemaal klaar.':'');}});</script>
+
+<section class="overzicht-sectie"><h2>Overzicht in een oogopslag</h2>
+<p>De meeste garages zijn open als u werkt en gesloten als u vrij bent. Garage Verbelen in Aarschot draait dat om: op weekdagen open van 17 uur tot middernacht, in het weekend van 8 tot 22 uur. Onderhoud en herstelling van alle merken, moderne computerdiagnose, carrosserie en laswerk, aanhangers en bandenservice, tegen betaalbare prijzen. Met een score van 4,7 op 5 uit 23 beoordelingen is de reputatie er al. Deze conceptsite maakt de bijzondere uren en het aanbod zichtbaar voor iedereen die overdag geen tijd heeft voor de garage.</p>
+<table style="width:100%;border-collapse:collapse"><tr><td><strong>Onderdeel</strong></td><td><strong>Wat het inhoudt</strong></td><td><strong>Handig om klaar te hebben</strong></td></tr><tr><td><strong>Onderhoud</strong></td><td>Alle merken, klein en groot</td><td>Kilometerstand en boekje</td></tr><tr><td><strong>Herstellingen</strong></td><td>Diagnose en herstel van defecten</td><td>Beschrijving van het probleem</td></tr><tr><td><strong>Computerdiagnose</strong></td><td>Foutcodes uitlezen in plaats van gokken</td><td>Foto van dashboardlampjes</td></tr><tr><td><strong>Carrosserie</strong></td><td>Schade inschatten en herstellen</td><td>Foto's bij daglicht</td></tr><tr><td><strong>Laswerk</strong></td><td>Roest aan dorpels, kasten of bodem</td><td>Waar zit de roest</td></tr><tr><td><strong>Aanhangers</strong></td><td>Onderhoud en herstelling</td><td>Type en probleem</td></tr><tr><td><strong>Bandenservice</strong></td><td>Controle, wisselen en advies</td><td>Bandenmaat op de zijkant</td></tr><tr><td><strong>Avondafspraak</strong></td><td>Weekdagen vanaf 17 uur</td><td>Gewenst moment doorgeven</td></tr></table>
+<p style="font-size:.92rem">Dit overzicht is een concept. Diensten, uren en prijzen worden voor publicatie door de eigenaar bevestigd, aangevuld met eigen foto's en waar nodig gecorrigeerd. Zo wordt deze pagina van een voorbeeld een echte website waar klanten op kunnen vertrouwen en waar de zaak trots op kan zijn.</p></section>
+
+<section class="buurt-sectie"><h2>Thuis in Aarschot en Sint-Joris-Winge</h2><p>Aan de Steenweg op Sint-Joris-Winge, op de grens van Aarschot en Tielt-Winge, is Garage Verbelen bereikbaar voor een ruime regio. De avond en weekenduren maken de garage extra interessant voor pendelaars richting Leuven en Diest, die overdag nooit bij een garage raken. Een eigen site met die uren groot in beeld is de beste reclame die deze zaak kan hebben.</p>
+<p>Deze conceptwebsite is gemaakt als voorbeeld van hoe een eigen, moderne site eruit kan zien: snel op de gsm, duidelijk over diensten en uren, met een belknop die altijd binnen duimbereik is en zonder verzonnen prijzen of beloftes. Wat hier als te bevestigen staat, wordt in de echte versie vervangen door de gegevens van de eigenaar zelf, aangevuld met eigen foto's. Zo blijft de site eerlijk voor klanten en makkelijk bij te houden voor de zaak.</p></section>
+<footer><p><strong>Garage Verbelen, Aarschot</strong></p><p class="concept">Concept en voorbeeldwebsite, niet de officiele website van deze zaak. Gegevens, uren en prijzen moeten door de eigenaar bevestigd worden voor publicatie.</p></footer>
+<div class="sticky"><a href="tel:+32479022685">Bel de garage</a><a href="https://wa.me/32479022685" target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+const uren={0:[8,22],1:[17,24],2:[17,24],3:[17,24],4:[17,24],5:[17,24],6:[8,22]};
+const nu=new Date(),d=nu.getDay(),t=nu.getHours()+nu.getMinutes()/60;
+const rij=document.querySelector('#urenTabel tr[data-d="'+d+'"]');if(rij)rij.classList.add('today');
+document.getElementById('openNu').textContent=(t>=uren[d][0]&&t<uren[d][1])?'Volgens de vermelde uren nu open.':'Volgens de vermelde uren nu gesloten. '+(d>=1&&d<=5?'Vanavond open vanaf 17 uur.':'In het weekend open vanaf 8 uur.');
+const info=[
+'Fotografeer het dashboard met het lampje erop en noteer of de auto anders rijdt. Met computerdiagnose wordt de foutcode uitgelezen in plaats van geraden.',
+'Noteer wanneer het geluid optreedt: bij remmen, sturen, optrekken of over drempels. Dat scheelt zoektijd en dus geld.',
+'Vertel of de motor nog rondgaat bij het starten en of de lampjes fel branden. Dat onderscheid wijst meteen naar batterij, startmotor of iets anders.',
+'Maak foto\'s bij daglicht, ook vanop afstand. Voor laswerk telt vooral waar de roest zit: dorpels, wielkasten of bodem.',
+'Noteer het merk en type aanhanger en wat er scheelt: verlichting, remmen, lagers of koppeling. Dan ligt het juiste materiaal klaar.',
+'Kijk naar profiel en leeftijd van de banden en noteer de maat op de zijkant, bijvoorbeeld 205/55 R16. Dan kan er meteen prijs gemaakt worden.'];
+document.querySelectorAll('.sym button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.sym button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('uit').textContent=info[b.dataset.s]});
+document.getElementById('maak').onclick=()=>{const t='Dag Garage Verbelen, ik ben '+(document.getElementById('naam').value||'...')+'. Mijn auto: '+(document.getElementById('auto').value||'...')+'. Probleem: '+(document.getElementById('probleem').value||'...')+'. Het past mij het best: '+document.getElementById('wanneer').value.toLowerCase()+'. Wanneer kan ik langskomen? Alvast bedankt.';
+document.getElementById('tekst').textContent=t;
+document.getElementById('wa').href='https://wa.me/32479022685?text='+encodeURIComponent(t);
+document.getElementById('mail').href='mailto:verbelen_sven@hotmail.com?subject='+encodeURIComponent('Vraag aan Garage Verbelen')+'&body='+encodeURIComponent(t)};
+</script></body></html>

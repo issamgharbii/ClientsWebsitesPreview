@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frituur Gauthier in Rijmenam | Conceptwebsite</title>
+<meta name="description" content="Conceptwebsite voor Frituur Gauthier in Rijmenam. Frieten, verse cervela en Bicky aan de Weynesbaan.">
+<style>:root{--bg:#faf6ee;--ink:#211a12;--muted:#71624e;--card:#ffffff;--line:#e8dcc4;--soft:#f3e9d2;--acc:#c98a12;--onacc:#2a1e05;--acc2:#8a5a0a;--nav:#211a12;--navink:#faf0da;--hero:linear-gradient(150deg,#211a12,#3a2c17 60%,#57401c);--heroink:#faf0da;--band:#211a12;--bandink:#faf0da;--rad:8px;--font:Verdana,Geneva,sans-serif;--display:'Courier New',monospace}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit}img,svg{max-width:100%}
+.top{position:sticky;top:0;z-index:50;background:var(--nav);color:var(--navink);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;display:flex;align-items:center;gap:18px;padding:12px 20px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--acc)}
+nav{margin-left:auto;display:flex;gap:16px;font-size:.92rem}nav a{text-decoration:none;opacity:.92}nav a:hover{opacity:1;text-decoration:underline}
+.callbtn{background:var(--acc);color:var(--onacc);padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:var(--hero);color:var(--heroink)}
+.heroin{max-width:1180px;margin:auto;padding:72px 20px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;position:relative;z-index:2}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:800;color:var(--acc2)}
+h1{font-family:var(--display);font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:.25em 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.1;margin:.2em 0 .4em}
+h3{font-family:var(--display);margin:.2em 0}
+.lead{font-size:1.13rem;max-width:36em;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:var(--rad);font-weight:800;text-decoration:none;border:2px solid transparent;cursor:pointer;font:inherit}
+.btn-a{background:var(--acc);color:var(--onacc)}.btn-b{background:transparent;color:inherit;border-color:currentColor}
+.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.92rem}
+.art{background:var(--card);color:var(--ink);border-radius:calc(var(--rad)*1.6);padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.art h3{font-size:1.3rem}.art ul{margin:10px 0;padding-left:20px}
+.marquee{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap;font-weight:800;padding:10px 0}
+.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+section{max-width:1180px;margin:auto;padding:64px 20px}
+.sub{max-width:44em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.card .ic{font-size:1.9rem;line-height:1}.card p{color:var(--muted)}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--acc);background:var(--soft);padding:4px 10px;border-radius:999px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.band{background:var(--band);color:var(--bandink)} .band .sub{color:inherit;opacity:.85}
+.band .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);color:inherit;box-shadow:none}.band .card p{color:inherit;opacity:.85}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.panel{display:none}.panel.on{display:block}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--rad);overflow:hidden}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--soft)}
+.price{font-weight:800;color:var(--acc);white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:16px 20px;margin:10px 0}
+summary{font-weight:800;cursor:pointer;font-family:var(--display)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:s;margin-top:24px}
+.step{background:var(--card);border-radius:var(--rad);padding:22px;border:1px solid var(--line)}
+.step b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:var(--onacc);font-size:1.1rem;margin-bottom:10px}
+.tool{background:var(--card);border:2px dashed var(--acc);border-radius:calc(var(--rad)*1.4);padding:28px;margin-top:26px}
+.tool label{display:block;font-weight:700;margin:14px 0 6px}
+.tool select,.tool input,.tool textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+.chip{border:1.5px solid var(--line);background:var(--bg);padding:8px 15px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.out{background:var(--soft);border-radius:12px;padding:16px 20px;margin-top:18px;font-weight:600;white-space:pre-line}
+.stars{color:#e8a020;letter-spacing:2px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted);background:var(--soft);border-radius:12px;padding:14px 18px;margin-top:18px}
+footer{background:var(--nav);color:var(--navink);padding:44px 20px 96px}
+.footin{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:10px}
+.stickycta a{flex:1;text-align:center;background:var(--acc);color:var(--onacc);font-weight:800;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.stickycta a.alt{background:var(--nav);color:var(--navink)}
+.tile{min-height:170px;background:linear-gradient(150deg,var(--soft),var(--card))}
+.card ul{padding-left:20px}.card li{margin:6px 0}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}html{scroll-behavior:auto}}
+@media(max-width:820px){.heroin,.split{grid-template-columns:1fr}nav{display:none}.stickycta{display:flex}.heroin{padding:48px 20px}section{padding:46px 18px}}
+
+h1 em{color:#e8b84b;font-style:normal}.card{border:2px solid #211a12;box-shadow:5px 5px 0 #e8dcc4}table{border:2px solid #211a12}
+</style></head><body>
+<header class="top"><div class="topin"><a class="logo" href="#top">FRITUUR <span>GAUTHIER</span></a>
+<nav><a href="#aanbod">Aanbod</a><a href="#over">Over ons</a><a href="#reviews">Reviews</a><a href="#faq">Vragen</a><a href="#contact">Contact</a></nav>
+<a class="callbtn" href="#contact">Contact</a></div></header>
+<main id="top">
+<div class="hero"><div class="heroin"><div>
+<span class="pill">★ 4,7 op 5 uit 47 reviews</span>
+<p class="eyebrow">Frituur aan de Weynesbaan in Rijmenam</p><h1>Kleintje met speciaal?<br><em>Kom maar af.</em></h1>
+<p class="lead">Bij Frituur Gauthier aan de Weynesbaan krijg je de klassiekers zoals ze horen: goudgele frieten uit proper vet, een verse cervela die mooi openkrult en een Bicky Cheese met saus zoals het moet. Niet te weinig, niet te veel.</p>
+<div class="btns"><a class="btn btn-a" href="#aanbod">Bekijk het menu</a><a class="btn btn-b" href="#aanbod">Bekijk het aanbod</a></div>
+<p style="opacity:.85;font-size:.95rem">Maandag tot woensdag en zondag 17.00 tot 22.00 uur, vrijdag ook over de middag, donderdag gesloten. Te bevestigen.</p></div>
+<aside class="art"><svg viewBox="0 0 320 150" role="img" aria-label="Burger en frieten"><ellipse cx="110" cy="118" rx="72" ry="16" fill="#e8dcc4"/><path d="M45 95 Q110 45 175 95Z" fill="#e0a84e"/><rect x="45" y="95" width="130" height="12" rx="6" fill="#7a4a21"/><rect x="50" y="107" width="120" height="12" rx="6" fill="#f0c46a"/><g fill="#f5c04e"><rect x="225" y="35" width="12" height="70" rx="5"/><rect x="245" y="28" width="12" height="77" rx="5"/><rect x="265" y="38" width="12" height="67" rx="5"/></g><path d="M218 85 L292 85 L280 140 L230 140Z" fill="#c98a12"/></svg><h3>Waarom Gauthier</h3><ul><li>4,7 op 5 uit 47 reviews</li><li>Verse cervela, netjes ingesneden</li><li>Royale saus, zonder je burger te verdrinken</li><li>24 zitplaatsen binnen volgens een reviewsite</li></ul><p><strong>Weynesbaan 92, 2820 Rijmenam (Bonheiden)</strong></p></aside>
+</div></div>
+<div class="marquee"><div>Verse cervela &nbsp;✦&nbsp; Bicky Cheese &nbsp;✦&nbsp; Satékruiden &nbsp;✦&nbsp; Speciaalsaus &nbsp;✦&nbsp; Kipcorn &nbsp;✦&nbsp; GarnaalkroketVerse cervela &nbsp;✦&nbsp; Bicky Cheese &nbsp;✦&nbsp; Satékruiden &nbsp;✦&nbsp; Speciaalsaus &nbsp;✦&nbsp; Kipcorn &nbsp;✦&nbsp; Garnaalkroket &nbsp;✦&nbsp; Verse cervela &nbsp;✦&nbsp; Bicky Cheese &nbsp;✦&nbsp; Satékruiden &nbsp;✦&nbsp; Speciaalsaus &nbsp;✦&nbsp; Kipcorn &nbsp;✦&nbsp; GarnaalkroketVerse cervela &nbsp;✦&nbsp; Bicky Cheese &nbsp;✦&nbsp; Satékruiden &nbsp;✦&nbsp; Speciaalsaus &nbsp;✦&nbsp; Kipcorn &nbsp;✦&nbsp; Garnaalkroket</div></div>
+
+<section id="aanbod"><p class="eyebrow">Van de kaart</p><h2>Eenvoudig menu, netjes uitgevoerd</h2><p class="sub">Een recensent noemde het menu bewust eenvoudig, met alle gekende klassiekers, en prees de nauwkeurige bereiding. Hieronder het aanbod zoals het op de externe bestelpagina staat, als concept.</p>
+<div class="grid"><article class="card"><div class="ic">🍟</div><span class="tag">Frieten</span><h3>Kleintje, middel, groot</h3><p>Goudgeel en krokant, zacht vanbinnen, met satékruiden en speciaalsaus als je wil.</p></article><article class="card"><div class="ic">🌭</div><span class="tag">Vers</span><h3>Verse cervela</h3><p>Netjes ingesneden zodat ze mooi opengaat in het vet, sappig vanbinnen.</p></article><article class="card"><div class="ic">🍔</div><span class="tag">Burgers</span><h3>Bicky in alle varianten</h3><p>Bicky burger, cheese, chicken, crispy en zelfs vegetarisch.</p></article><article class="card"><div class="ic">🐔</div><span class="tag">Kip</span><h3>Kipcorn, nuggets en tenders</h3><p>Van chicken rings tot chick n chili voor wie pit wil.</p></article><article class="card"><div class="ic">🦐</div><span class="tag">Kroketten</span><h3>Garnaal en goulash</h3><p>Garnaalkroket en goulashkroket voor de liefhebbers.</p></article><article class="card"><div class="ic">🌱</div><span class="tag">Veggie</span><h3>Vegetarische opties</h3><p>Vegetarische curryworst en Bicky burger op de kaart.</p></article></div>
+<div style="margin-top:44px"><h3 style="font-size:1.6rem">Menukaart met richtprijzen</h3><p class="sub">Enkele prijzen komen van de externe bestelpagina en een bezoekverslag uit juni 2026. Ze zijn indicatief en te bevestigen door de frituur.</p>
+<div class="tabs"><button class="tab on" data-p="p0">Frieten en snacks</button><button class="tab" data-p="p1">Burgers en kip</button><button class="tab" data-p="p2">Kroketten en drank</button></div><div class="panel on" id="p0"><table><tr><th>Frieten en snacks</th><th></th></tr><tr><td><strong>Kleintje friet</strong><br><small>Met satékruiden als je wil.</small></td><td class="price">€ 3,50 (indicatief)</td></tr><tr><td><strong>Speciaalsaus</strong><br><small>Curryketchup, royaal gedoseerd.</small></td><td class="price">€ 1,20 (indicatief)</td></tr><tr><td><strong>Verse cervela</strong><br><small>De specialiteit van het huis.</small></td><td class="price">€ 3,30 (indicatief)</td></tr><tr><td><strong>Curryworst</strong><br><small>Ook XXL en special verkrijgbaar.</small></td><td class="price">€ 2,30 (indicatief)</td></tr><tr><td><strong>Boulet</strong><br><small>Klassieker van elke frituur.</small></td><td class="price">€ 2,50 (indicatief)</td></tr></table></div><div class="panel" id="p1"><table><tr><th>Burgers en kip</th><th></th></tr><tr><td><strong>Bicky Cheese</strong><br><small>Gesmolten kaas, uitjes en augurk.</small></td><td class="price">€ 5,00 (indicatief)</td></tr><tr><td><strong>Chicken tenders</strong><br><small>Krokante kipreepjes.</small></td><td class="price">€ 4,50 (indicatief)</td></tr><tr><td><strong>Chicken nuggets</strong><br><small>Voor klein en groot.</small></td><td class="price">Vanaf € 3,50 (indicatief)</td></tr><tr><td><strong>Lookworst XL special</strong><br><small>Voor de grote honger.</small></td><td class="price">€ 6,70 (indicatief)</td></tr></table></div><div class="panel" id="p2"><table><tr><th>Kroketten en drank</th><th></th></tr><tr><td><strong>Garnaalkroket</strong><br><small>Met echte garnaal.</small></td><td class="price">€ 4,30 (indicatief)</td></tr><tr><td><strong>Goulashkroket</strong><br><small>Pittig en hartig.</small></td><td class="price">€ 3,10 (indicatief)</td></tr><tr><td><strong>Fishstick</strong><br><small>Krokant visje.</small></td><td class="price">€ 3,50 (indicatief)</td></tr><tr><td><strong>Blikje fris of bier</strong><br><small>Cola, Ice Tea, Jupiler en meer.</small></td><td class="price">€ 2,80 (indicatief)</td></tr></table></div>
+<p class="note">Concept: prijzen zijn overgenomen van externe pagina's en kunnen gewijzigd zijn. De frituur bevestigt de actuele kaart voor de echte site.</p></div>
+<div class="tool"><p class="eyebrow">Interactief concept</p><h3 style="font-size:1.55rem">Bouw je frietje</h3><p class="sub">Stel je bestelling samen en schat de prijs met de indicatieve tarieven hierboven. Bestellen doe je aan de toog of via de bestaande bestelpagina.</p>
+<label>Formaat</label><div class="chips" id="size"><button class="chip on" data-p="3.5">Kleintje € 3,50</button><button class="chip" data-p="4.5">Middel (schatting)</button><button class="chip" data-p="5.5">Groot (schatting)</button></div><label>Erbij (meerdere mogelijk)</label><div class="chips" id="extra" data-multi="1"><button class="chip on" data-p="3.3">Verse cervela</button><button class="chip" data-p="5">Bicky Cheese</button><button class="chip" data-p="1.2">Speciaalsaus</button><button class="chip" data-p="2.8">Blikje drank</button></div><div class="out" id="out">Je bestelling: kleintje friet met verse cervela. Indicatief totaal: € 6,80.</div></div>
+</section>
+
+<div class="band"><section id="over"><div class="split"><div>
+<p class="eyebrow">Over Frituur Gauthier</p><h2>Aan de Weynesbaan, met zorg voor het vak</h2>
+<p>Frituur Gauthier vind je aan de Weynesbaan 92 in Rijmenam. Uitbaatster Merel Gauthier houdt de kaart bewust overzichtelijk, met alle gekende klassiekers. Volgens een bezoekverslag uit 2026 komt er op termijn een nieuwe keuken, met ruimte voor meer huisbereide items.</p><p>Vandaag loopt alles via externe bestelpagina's, zonder eigen domein. Een eigen site met menu, uren en verhaal geeft de frituur een gezicht dat van haarzelf is. Dit concept toont hoe dat kan, in retro stijl met een knipoog naar de klassieke frietkotkaart.</p>
+<div class="btns"><a class="btn btn-a" href="#aanbod">Bekijk het menu</a></div></div>
+<div class="grid" style="grid-template-columns:1fr 1fr;margin-top:0"><article class="card"><h3>Proper vet</h3><p>Frieten mooi goudgeel, dat proef je meteen.</p></article><article class="card"><h3>Saus met gevoel</h3><p>Royaal zonder te overdrijven, precies goed.</p></article><article class="card"><h3>Verse cervela</h3><p>Netjes ingesneden, sappig vanbinnen.</p></article><article class="card"><h3>Zitplaatsen binnen</h3><p>Rustig eten kan ook, met 24 plaatsen volgens een reviewsite.</p></article></div>
+</div>
+<h3 style="font-size:1.6rem;margin-top:48px">Honger? Zo geregeld</h3><div class="steps"><div class="step"><b>1</b><h3>Check de uren</h3><p>Donderdag gesloten, vrijdag ook over de middag open.</p></div><div class="step"><b>2</b><h3>Bestel</h3><p>Aan de toog of via de bestaande bestelpagina.</p></div><div class="step"><b>3</b><h3>Wacht even</h3><p>Vers gebakken vraagt een paar minuten.</p></div><div class="step"><b>4</b><h3>Eet smakelijk</h3><p>Binnen aan tafel of mee naar huis.</p></div></div>
+</section></div>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Sfeer en praktisch</p><h2>Even binnenkijken, alvast in woorden</h2>
+<p class="sub">Op de echte website horen hier foto's van de zaak, het team en afgewerkt werk. In dit concept vervangen kleurvlakken en woorden de beelden, zodat de eigenaar ziet waar foto's het meeste verschil maken.</p>
+<div class="grid"><article class="card tile"><span class="tag">Conceptfoto</span><h3>Verse cervela</h3><p>Hier komt een echte foto van verse cervela bij Frituur Gauthier. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Bicky Cheese</h3><p>Hier komt een echte foto van bicky cheese bij Frituur Gauthier. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Satékruiden</h3><p>Hier komt een echte foto van satékruiden bij Frituur Gauthier. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article><article class="card tile"><span class="tag">Conceptfoto</span><h3>Speciaalsaus</h3><p>Hier komt een echte foto van speciaalsaus bij Frituur Gauthier. Een beeld zegt meer dan een alinea, zeker op mobiel.</p></article></div>
+<div class="split" style="margin-top:36px"><div class="card"><h3>Goed om te weten</h3><ul><li>4,7 op 5 uit 47 reviews</li><li>Verse cervela, netjes ingesneden</li><li>Royale saus, zonder je burger te verdrinken</li><li>24 zitplaatsen binnen volgens een reviewsite</li><li>Gegevens op deze conceptpagina zijn te bevestigen bij de zaak zelf.</li><li>Bel vooraf voor de snelste en zekerste afspraak of bestelling.</li></ul></div>
+<div class="card"><h3>Zo bereik je ons</h3><p><strong>Frituur Gauthier</strong><br>Weynesbaan 92, 2820 Rijmenam (Bonheiden)</p><p>E-mail: <a href="mailto:merelgauthier@gmail.com">merelgauthier@gmail.com</a><br>Telefoon: niet gevonden, te bevestigen.</p><p class="sub">Plan je route met de knop onderaan deze pagina en check altijd even de uren voor je vertrekt, zeker rond feestdagen en vakantieperiodes.</p></div></div>
+</section>
+<section id="reviews"><p class="eyebrow">Wat klanten waarderen</p><h2>4,7 op 5, Rijmenam is overtuigd</h2><p class="sub">Score uit de aangeleverde gegevens (47 reviews). De thema's hieronder komen uit een gepubliceerd bezoekverslag, samengevat als concept.</p>
+<div class="grid"><article class="card"><div class="stars">★★★★★</div><h3>Frieten zoals het hoort</h3><p>Correct gebakken in proper vet, goudgeel en krokant met zachte binnenkant.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Cervela met lof</h3><p>Bijzonder netjes ingesneden, mooi opengekruld en heerlijk sappig.</p></article><article class="card"><div class="stars">★★★★★</div><h3>Bicky perfect besausd</h3><p>Saus royaal gedoseerd zonder de burger te verdrinken, kaas mooi gesmolten.</p></article></div></section>
+
+
+<section style="padding-top:10px"><p class="eyebrow">Tips van het huis</p><h2>Handig om vooraf te weten</h2>
+<p class="sub">Drie korte tips die klanten het vaakst helpen. Op de echte site kan de eigenaar hier eigen advies, seizoensacties of veelgestelde onderwerpen kwijt, in eigen woorden.</p>
+<div class="grid"><article class="card"><span class="tag">Tip 1</span><h3>Kleintje, middel, groot: zo pak je het aan</h3><p>Goudgeel en krokant, zacht vanbinnen, met satékruiden en speciaalsaus als je wil.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Frituur Gauthier het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 2</span><h3>Verse cervela: zo pak je het aan</h3><p>Netjes ingesneden zodat ze mooi opengaat in het vet, sappig vanbinnen.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Frituur Gauthier het werk meteen goed inplannen.</p></article><article class="card"><span class="tag">Tip 3</span><h3>Bicky in alle varianten: zo pak je het aan</h3><p>Bicky burger, cheese, chicken, crispy en zelfs vegetarisch.</p><p>Bespreek vooraf wat je verwacht, wat het ongeveer kost en hoeveel tijd het vraagt. Zo kom je nooit voor verrassingen te staan en kan Frituur Gauthier het werk meteen goed inplannen.</p></article></div>
+<p class="note">Deze tips zijn concepttekst. Ze vervangen geen persoonlijk advies van Frituur Gauthier. Bij twijfel bel je best even, dan krijg je antwoord op maat van je situatie, je budget en je timing.</p></section>
+<section id="faq" style="padding-top:10px"><p class="eyebrow">Veelgestelde vragen</p><h2>Eerst even dit, dan bellen</h2><details><summary>Wanneer is Frituur Gauthier open?</summary><p>Maandag tot woensdag en zondag 17.00 tot 22.00 uur, vrijdag 11.30 tot 14.00 en 17.00 tot 23.00 uur, zaterdag 17.00 tot 23.00 uur. Donderdag gesloten. Te bevestigen.</p></details><details><summary>Kan ik online bestellen?</summary><p>Er bestaan externe bestelpagina's voor de frituur. Dit concept neemt zelf geen bestellingen aan.</p></details><details><summary>Is er een telefoonnummer?</summary><p>Er is geen telefoonnummer gevonden. Mailen kan volgens de bestelpagina naar merelgauthier@gmail.com.</p></details><details><summary>Zijn er vegetarische opties?</summary><p>Ja, op de externe kaart staan onder meer vegetarische curryworst en een vegetarische Bicky burger.</p></details><details><summary>Kan ik ter plaatse eten?</summary><p>Volgens een reviewsite zijn er 24 zitplaatsen binnen. Te bevestigen bij je bezoek.</p></details></section>
+
+<section id="contact" style="padding-top:10px"><div class="split"><div>
+<p class="eyebrow">Bezoek ons</p><h2>Tot aan de Weynesbaan</h2>
+<p class="sub">Weynesbaan 92 in Rijmenam, vlak bij bushalte Rijmenam Mart volgens online info. Kom langs tijdens de openingsuren.</p>
+<p><strong>Frituur Gauthier</strong><br>Weynesbaan 92, 2820 Rijmenam (Bonheiden)</p>
+<p>E-mail: <a href="mailto:merelgauthier@gmail.com">merelgauthier@gmail.com</a><br>Telefoon: niet gevonden, te bevestigen.</p>
+<div class="btns"><a class="btn btn-a" href="https://www.google.com/maps/search/?api=1&amp;query=Frituur+Gauthier+Weynesbaan+92+2820+Rijmenam" target="_blank" rel="noopener">Route plannen</a><a class="btn btn-a" href="#aanbod">Bekijk het menu</a></div>
+</div><div><h3 style="font-size:1.4rem">Openingsuren</h3><table><tr><td>Maandag tot woensdag</td><td>17.00 tot 22.00 uur</td></tr><tr><td>Donderdag</td><td>Gesloten</td></tr><tr><td>Vrijdag</td><td>11.30 tot 14.00 en 17.00 tot 23.00 uur</td></tr><tr><td>Zaterdag</td><td>17.00 tot 23.00 uur</td></tr><tr><td>Zondag</td><td>17.00 tot 22.00 uur</td></tr></table>
+<p class="note">Uren volgens meerdere online vermeldingen, onderling consistent. Een bron geeft vrijdagmiddag iets andere uren, bevestig dus even.</p></div></div></section>
+</main>
+<footer><div class="footin"><div><a class="logo" href="#top">FRITUUR <span>GAUTHIER</span></a><p>Frituur aan de Weynesbaan in Rijmenam. Klassiekers, netjes gebakken.</p></div>
+<div><h3>Contact</h3><p>Weynesbaan 92, 2820 Rijmenam (Bonheiden)<br>E-mail: <a href="mailto:merelgauthier@gmail.com">merelgauthier@gmail.com</a><br>Telefoon: niet gevonden, te bevestigen.</p></div>
+<div><h3>Snel naar</h3><p><a href="#aanbod">Aanbod</a><br><a href="#over">Over ons</a><br><a href="#faq">Vragen</a><br><a href="#contact">Contact en uren</a></p></div></div>
+<p style="max-width:1180px;margin:28px auto 0;opacity:.75;font-size:.88rem">Conceptwebsite als voorbeeld. Dit is niet de officiële website van Frituur Gauthier. Gegevens, uren en prijzen zijn te bevestigen bij de zaak zelf.</p></footer>
+<div class="stickycta"><a href="#aanbod">Bekijk het menu</a><a class="alt" href="#contact">Route en uren</a></div>
+<script>
+document.querySelectorAll('.tabs').forEach(function(t){var btns=t.querySelectorAll('.tab');btns.forEach(function(b){b.addEventListener('click',function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var wrap=t.parentElement;wrap.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});});});});
+document.querySelectorAll('.chips').forEach(function(c){c.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){if(c.dataset.multi){ch.classList.toggle('on')}else{c.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});ch.classList.add('on')} if(window.onChips)window.onChips();});});});
+
+window.onChips=function(){var s=document.querySelector('#size .on');var ex=[...document.querySelectorAll('#extra .on')];var total=parseFloat(s.dataset.p)+ex.reduce(function(a,e){return a+parseFloat(e.dataset.p)},0);var names=ex.map(function(e){return e.textContent.toLowerCase()}).join(', ')||'niets extra';document.getElementById('out').textContent='Je bestelling: '+s.textContent.split(' €')[0].toLowerCase()+' friet met '+names+'. Indicatief totaal: € '+total.toFixed(2).replace('.',',')+'. Prijzen te bevestigen aan de toog.'};
+</script></body></html>
